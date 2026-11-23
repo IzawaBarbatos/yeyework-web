@@ -832,5 +832,173 @@ YYJYJJ_SPEC = dict(
 )
 
 
+# ══════════════════════════════════════════════════════════════════════════
+#  五、椰椰工坊：水果店（yysgd）
+# ══════════════════════════════════════════════════════════════════════════
+
+def yysgd_norm_id(s):
+    """统一小写、去命名空间前缀、合并重复 yysgd_ 前缀。"""
+    s = str(s).strip().lower()
+    s = re.sub(r"^(?:yysgd|minecraft):", "", s)
+    s = s.replace("yysgd_yysgd_", "yysgd_")
+    return s
+
+
+# 装饰性后缀（长后缀优先，避免 _hand 抢在 _small_hand 之前命中）
+YYSGD_DECOR_SUFFIXES = ("_small_hand", "_big_hand", "_hand", "_arm", "_hold", "_bind", "_icon")
+
+
+def yysgd_label_group(name):
+    """由文件名/标识符推导资源所属形态组：hold / display / hand / block。"""
+    s = yysgd_norm_id(name)
+    for ext in (".geo.json", ".animation.json", ".json", ".png"):
+        if s.endswith(ext):
+            s = s[: -len(ext)]
+            break
+    if "_hold" in s:
+        return "hold"
+    if "_display" in s or s.startswith("yysgd_display_"):
+        return "display"
+    if any(s.endswith(suf) for suf in ("_small_hand", "_big_hand", "_hand", "_arm")):
+        return "hand"
+    return "block"
+
+
+def yysgd_anim_group(fname, anim_ids):
+    """动画形态分组：display 归 display；hold 归 hold；进食/手持归 hand；其余归 block。"""
+    s = yysgd_norm_id(fname)
+    if "_hold" in s:
+        return "hold"
+    if "_display" in s or s.startswith("yysgd_display_"):
+        return "display"
+    if any(k in s for k in ("_hand", "_arm", "_eat", "_drink", "drink", "eat")) or \
+       any(any(k in aid for k in ("hand", "arm", "eat", "drink")) for aid in anim_ids):
+        return "hand"
+    return "block"
+
+
+def yysgd_group_stem(name):
+    """由文件名/标识符推导「条目主键 stem」（同一内容的多套资源归到一组）。"""
+    s = yysgd_norm_id(name)
+    for ext in (".geo.json", ".animation.json", ".json", ".png"):
+        if s.endswith(ext):
+            s = s[: -len(ext)]
+            break
+    if s.endswith("_item"):
+        s = s[:-5]
+    if s.endswith("_icon"):
+        s = s[:-5]
+    for suf in YYSGD_DECOR_SUFFIXES:
+        if s.endswith(suf):
+            s = s[: -len(suf)]
+            break
+    s = re.sub(r"^yysgd_display_", "yysgd_", s)      # 货架展示模型并入本体
+    s = re.sub(r"_(?:kai|guan|closed|open)$", "", s)  # 开关/门状态态
+    return s
+
+
+def yysgd_build_stem_cn(rp_dir):
+    """语言包中文名池（tile/item/entity 三类键），去除 § 颜色符。"""
+    key_to_cn = {}
+    lang_file = os.path.join(rp_dir, "texts", "zh_CN.lang")
+    if os.path.exists(lang_file):
+        with open(lang_file, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                m = re.match(r"^(?:tile|item|entity)\.(?:[a-z_]+:)?(.+?)\.name$", k.strip())
+                if m:
+                    key_to_cn[yysgd_norm_id(m.group(1))] = re.sub(r"§[0-9a-fk-or]", "", v.strip())
+    return key_to_cn
+
+
+def yysgd_parse_authoritative(bp_dir, rp_dir, env):
+    """水果店暂无脚本级资源映射，返回空权威表。"""
+    return set(), {}, {"models": {}, "textures": {}}
+
+
+YYSGD_CATEGORIES = [
+    ("fruit", "水果商品", "水果 / 生鲜等可交易商品资源链"),
+    ("food", "食品饮料", "带第一人称吃喝动画的食品 / 饮品资源链"),
+    ("facility", "店内设备与陈列", "货架 / 冰柜 / 收银 / 称重 / 购物车等"),
+    ("decor", "装饰与建筑", "招牌 / 灯 / 地板 / 墙 / 天花 / 栏杆等"),
+    ("prop", "物品道具", "刀具 / 托盘 / 标定棒 / 清理棒 / 介绍书 / 纪念币等"),
+]
+
+# 分类识别词（资源 stem 级，避免依赖中文名）
+YYSGD_FRUIT_KEYS = ("shuiguo", "pingguo", "xiangjiao", "putao", "juzi", "chengzi",
+                    "caomei", "xigua", "mangguo", "shengxian", "guoshu", "shuili")
+YYSGD_FOOD_KEYS = ("guozhi", "yinliao", "niunai", "suannei", "kuoluo", "shiwan")
+YYSGD_FACILITY_KEYS = ("huojia", "binggui", "lenggui", "lengcang", "shouyin", "chengzhong",
+                       "bangcheng", "gouwuche", "zhanlan", "xianshiqi", "tijian")
+YYSGD_DECOR_KEYS = ("zhaopai", "guanggaopai", "xidingdeng", "guandeng", "denglong",
+                    "diban", "baiqiang", "tianhua", "langan", "bolichuang", "yupeng")
+YYSGD_PROP_KEYS = ("jinianbi", "jieshaoshu", "calibration_stick", "qinglijibang",
+                   "shuiguodao", "chazi", "tuopan_")
+
+
+def yysgd_classify(stem, ctx):
+    """单归类：水果商品 > 食品饮料 > 道具 > 装饰 > 设备 > 普通方块。"""
+    s = stem[len("yysgd_"):] if stem.startswith("yysgd_") else stem
+    if any(k in s for k in YYSGD_FRUIT_KEYS):
+        return "fruit"
+    if stem in ctx["food"] or any(k in s for k in YYSGD_FOOD_KEYS):
+        return "food"
+    if stem in ctx["item"] or any(k in s for k in YYSGD_PROP_KEYS):
+        return "prop"
+    if any(k in s for k in YYSGD_DECOR_KEYS):
+        return "decor"
+    if stem in ctx["block_entity"] or stem in ctx["entity"] or any(k in s for k in YYSGD_FACILITY_KEYS):
+        return "facility"
+    if stem in ctx["block"]:
+        return "decor"
+    return "decor"
+
+
+YYSGD_SPEC = {
+    "key": "yysgd",
+    "name": "椰椰工坊：水果店",
+    "rel_dir": r"QuModProject\椰椰工坊：水果店",
+    "norm_id": yysgd_norm_id,
+    "label_group": yysgd_label_group,
+    "anim_group": yysgd_anim_group,
+    "group_stem": yysgd_group_stem,
+    "tex_group": yysgd_label_group,
+    "build_stem_cn": yysgd_build_stem_cn,
+    "parse_authoritative": yysgd_parse_authoritative,
+    "categories": YYSGD_CATEGORIES,
+    "classify": yysgd_classify,
+    "cn_fallback": "水果店资产-",
+    "share_model_field": "file_stem",
+    "anim_self_include": False,
+    "entity_def_via_group_stem": True,
+    "protected_stems": set(),
+    # 创造模式物品栏口径：无使用者的通用动画不单独成条
+    "dissolve_anim_only": True,
+    "scan_tex_dirs": ["items", "entity", "blocks"],
+    "def_labels": {
+        "client_entity": "客户端实体定义",
+        "block_entity": "方块实体定义",
+        "block": "方块配置",
+        "item": "物品配置",
+        "food": "食品/饮品配置（动画映射）",
+    },
+    "head": {
+        "title": "椰椰工坊：水果店 内容索引",
+        "sub": "Model / Animation / Texture / Name",
+        "desc": "水果店项目内全部已实装的模型、动画与贴图资源；点击任一条目可展开对应的资源树状图。点任意文件可查看其相对路径与关联配置。",
+    },
+    "chains": [
+        {"key": "block", "name": "方块", "en": "Block", "tag": "无标注", "num": "01"},
+        {"key": "display", "name": "货架上（display）", "en": "Display", "tag": "display标注", "num": "02"},
+        {"key": "hand", "name": "第一人称（hand）", "en": "Hand", "tag": "hand标注", "num": "03"},
+        {"key": "hold", "name": "第三人称（hold）", "en": "Hold", "tag": "hold标注", "num": "04"},
+    ],
+    "chain_categories": ["fruit", "food"],
+}
+
+
 # 全部项目规格（顺序即页面项目列表顺序）
-SPECS = [YYBLD_SPEC, YYZCT_SPEC, YYCORE_SPEC, YYJYJJ_SPEC]
+SPECS = [YYBLD_SPEC, YYZCT_SPEC, YYCORE_SPEC, YYJYJJ_SPEC, YYSGD_SPEC]
