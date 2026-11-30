@@ -777,7 +777,20 @@
         // 参与资产对照的项目顺序（排除文档类），首个作为默认项目
         var SPEC_KEYS = PROJ_LIST.filter(function (p) { return p.type !== 'doc'; })
           .map(function (p) { return p.key; });
+        // 主栏「模组项目」大项：合并所有资产项目，计数为各项目条目数之和
+        var MODS_ENTRY = { key: 'mods', name: '模组项目', type: 'group', count: SPEC_KEYS.reduce(function (n, k) {
+          var p = PROJ_LIST.filter(function (x) { return x.key === k; })[0];
+          return n + (p && typeof p.count === 'number' ? p.count : 0);
+        }, 0) };
+        // 主栏只保留大项（首页 / 模组项目 / 里程碑 / 计划 / 征集 / 规范）
+        var TOP_LIST = PROJ_LIST.filter(function (p) { return (p.type || 'asset') !== 'asset'; });
+        (function () {
+          var homeIdx = -1;
+          TOP_LIST.forEach(function (p, i) { if (p.key === 'home') homeIdx = i; });
+          TOP_LIST.splice(homeIdx + 1, 0, MODS_ENTRY);
+        })();
         var projNavEl = document.getElementById('ef-projects');
+        var projSubnavEl = document.getElementById('ef-proj-subnav');
         var viewMain = document.getElementById('proj-view-main');
         var viewSpec = document.getElementById('proj-view-spec');
         var viewMs = document.getElementById('proj-view-milestones');
@@ -792,7 +805,7 @@
         var NOTES_IDS = { yybld: 'ef-notes', yyzct: 'ef-z-notes', yycore: 'ef-c-notes' };
         // 规范文档章节目录（侧边栏 spec 分组）
         var SIDENAV_DOC = [['doc-sec-00', '全局铁律'], ['doc-sec-01', '资源链清单'],
-          ['doc-sec-02', '动画规范'], ['doc-sec-03', '自检表']];
+          ['doc-sec-02', '动画规范'], ['doc-sec-03', '音效规范'], ['doc-sec-04', '自检表'], ['doc-sec-05', '名词小抄']];
 
         /* ---------- 8.0 访问控制：仓库协作者 / 访客 ---------- */
         // 访客可浏览条目，但不可展开/查看明细；小纸条、规范栏、模型表与搜索不展示
@@ -802,13 +815,18 @@
 
         // 项目胶囊：访客不生成「美术资产规范」入口；首页独立呈现为「首页」，不带次要徽章
         function renderProjectNav() {
-          projNavEl.innerHTML = PROJ_LIST.filter(function (p) {
+          projNavEl.innerHTML = TOP_LIST.filter(function (p) {
             return isMember() || p.key !== 'spec';
           }).map(function (p) {
             if (p.key === 'home') {
               return '<button class="ef-chip" type="button" data-type="doc" data-proj="' + esc(p.key) + '" aria-pressed="' +
                 (p.key === state.proj ? 'true' : 'false') + '">' +
                 esc(p.name) + '</button>';
+            }
+            if (p.key === 'mods') {
+              return '<button class="ef-chip" type="button" data-type="group" data-proj="mods" aria-pressed="' +
+                (SPEC_KEYS.indexOf(state.proj) >= 0 ? 'true' : 'false') + '">' +
+                esc(p.name) + ' <span class="n">' + p.count + '</span></button>';
             }
             var n = (p.type === 'doc' && p.key !== 'milestones' && p.key !== 'plan' && p.key !== 'suggest')
               ? '资料'
@@ -817,6 +835,32 @@
               (p.key === state.proj ? 'true' : 'false') + '">' +
               esc(p.name) + ' <span class="n">' + n + '</span></button>';
           }).join('');
+          renderProjSubnav();
+        }
+
+        // 二级导航：仅「模组项目」大项下显示，逐项切换具体模组
+        function renderProjSubnav() {
+          if (!projSubnavEl) return;
+          projSubnavEl.innerHTML = '<span class="proj-subnav-label"><span class="en">// Modules</span><span class="zh">模组项目</span></span>' +
+            SPEC_KEYS.map(function (k) {
+              var p = PROJ_LIST.filter(function (x) { return x.key === k; })[0] || { key: k, name: k, count: 0 };
+              return '<button class="ef-chip" type="button" data-proj="' + esc(k) + '" aria-pressed="' +
+                (k === state.proj ? 'true' : 'false') + '">' + esc(String(p.name).split('：').pop()) +
+                ' <span class="n">' + p.count + '</span></button>';
+            }).join('');
+        }
+
+        // 导航高亮同步：大项（模组项目随当前项目点亮）与二级项目行
+        function syncNavPressed() {
+          [projNavEl, projSubnavEl].forEach(function (el) {
+            if (!el) return;
+            el.querySelectorAll('[data-proj]').forEach(function (b) {
+              b.setAttribute('aria-pressed', b.dataset.proj === state.proj ? 'true' : 'false');
+            });
+          });
+          var modsBtn = projNavEl.querySelector('[data-proj="mods"]');
+          if (modsBtn) modsBtn.setAttribute('aria-pressed', SPEC_KEYS.indexOf(state.proj) >= 0 ? 'true' : 'false');
+          if (projSubnavEl) projSubnavEl.hidden = SPEC_KEYS.indexOf(state.proj) < 0;
         }
 
         // 访问状态变化后：导航 / 受限面板 / 侧栏 / 条目渲染全部对齐
@@ -1251,9 +1295,7 @@
           if (viewPlan) viewPlan.hidden = !isPlan;
           if (viewHome) viewHome.hidden = !isHome;
           if (viewSuggest) viewSuggest.hidden = !isSuggest;
-          projNavEl.querySelectorAll('[data-proj]').forEach(function (b) {
-            b.setAttribute('aria-pressed', b.dataset.proj === key ? 'true' : 'false');
-          });
+          syncNavPressed();
           // 各项目留言板：仅协作者可见，且只显示当前项目的留言板
           SPEC_KEYS.forEach(function (k) {
             var el = document.getElementById(NOTES_IDS[k] || '');
@@ -1313,9 +1355,23 @@
         projNavEl.addEventListener('click', function (ev) {
           var btn = ev.target.closest('[data-proj]');
           if (!btn || btn.disabled) return;
-          setProj(btn.dataset.proj);
+          // 「模组项目」大项：回到最近停留的项目，否则回到首个项目
+          var key = btn.dataset.proj === 'mods'
+            ? ((active && active.key) || SPEC_KEYS[0] || 'yybld')
+            : btn.dataset.proj;
+          setProj(key);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         });
+
+        // 二级导航：直接切换具体模组项目
+        if (projSubnavEl) {
+          projSubnavEl.addEventListener('click', function (ev) {
+            var btn = ev.target.closest('[data-proj]');
+            if (!btn || btn.disabled) return;
+            setProj(btn.dataset.proj);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
 
         // 底部标签栏：资料库回到最近一次资产项目，其余为一级栏目
         if (appTabbar) {
@@ -1374,16 +1430,33 @@
 
         /* ---------- 10. 规范文档：自检清单（可勾选 · 本地持久化） ---------- */
         var CHECK_ITEMS = [
+          ['名字前缀三处一致', '文件名、模型内部名字（<code>geometry.xxx</code>）、动画名字都带对应工程前缀（<code>yyzct_</code> / <code>yybld_</code> / <code>yybldty_</code> / <code>yysgd_</code> / <code>yycore_</code> / <code>yyjyjj_</code>）。'],
+          ['全小写无空格', '没有大写、中文、空格和 <code>_final</code> 这类临时后缀。'],
+          ['贴图尺寸合规', '都是 2 的倍数档（<code>64×64</code> / <code>128×128</code> 等）。'],
+          ['物品图标对齐', '2D 物品图标全部 <code>64×64</code>。'],
+          ['手模防花屏（64×64）', '第一人称手模（<code>_hand</code>）贴图严格 <code>64×64</code>，手臂 UV 保持原版不动（严禁 16×16 / 32×32）。'],
+          ['UV 留边', '模型 UV 离贴图最外圈留 1~2 像素，避免黑缝。'],
+          ['透明度干净', 'Alpha 只有 0 / 255，没有 1~254 的半透明像素。'],
+          ['导出设置正确', 'Bedrock Model、<code>1.12.0</code>、<code>Geometry Name</code> 已填对，不是 <code>custom</code> / <code>unknown</code>。'],
+          ['关键帧是普通数字', '导出的关键帧是 <code>"0.25": [0, -3, 0]</code>，不是带 <code>post</code> / <code>lerp_mode</code> 的大括号。'],
           ['摆盘 / 主食骨骼扁平', '<code>eat1</code>~<code>eatN</code> 或 <code>rice_1</code>~<code>rice_N</code> 内部无嵌套子骨骼（所有 cubes 直挂在对应骨骼下）。'],
           ['餐具与筷子命名固定', '盘子为 <code>plate</code> / <code>bowl</code>，筷子为 <code>kz</code>，手臂为 <code>arm</code>。'],
-          ['手模防花屏（64×64）', '第一人称手模（<code>_hand</code>）贴图尺寸严格为 64×64，手臂 UV 严格保持原版不动（严禁 16×16/32×32，防止手臂材质采样越界导致严重花屏）。'],
-          ['前缀检查', '所有文件名、内部 Identifier、动画 Key 都有 <code>&lt;ns&gt;_</code>（如 <code>yyzct_</code>）。'],
-          ['全小写无空格', '没有大写、中文、空格和 <code>_final</code> 后缀。'],
-          ['图标规格对齐', '2D 物品图标已统一为 64×64（超大图已跑压缩工具）。'],
-          ['贴图无黑缝', 'UV 选区距离贴图外边缘留有 1~2 像素间隙。'],
-          ['贴图无半透明', 'Alpha 纯透明或纯实体，无半透明杂质边缘。'],
-          ['即食动画齐备', '即食动画文件内已集齐 <code>first_hold/scale/idle/take/eat</code> 五个动作。'],
-          ['端托腿部无关键帧', '第三人称端托动画未给腿部打帧。']
+          ['即食动画齐备', '即食动画文件内已集齐 <code>first_hold</code> / <code>first_scale</code> / <code>idle</code> / <code>take</code> / <code>eat</code>（或 <code>drink</code>）。'],
+          ['米饭首帧有帧', '主食进食动作第 0 帧的旋转和位移都打了关键帧，长按不闪 T-Pose。'],
+          ['端托腿部无关键帧', '第三人称端托动画未给 <code>leftLeg</code> / <code>rightLeg</code> 打任何关键帧。'],
+          ['灯类过渡停在末帧', '灯类 <code>transform</code> 动作不勾 Loop，已勾“停在最后一帧”。'],
+          ['灯类末帧对齐', '过渡最后一帧数值与下一个状态的静止姿态完全一致。'],
+          ['灯类过渡不归零', '过渡中间帧没有把整副骨架送回原始位置。'],
+          ['灯类骨骼名一致', '静止动画与过渡动画里的骨骼名字拼写完全一致。'],
+          ['发光画法已标明', '交付说明写清了发光图是“甲（开关式）”还是“乙（亮度式）”。'],
+          ['发光图尺寸 / UV 对齐', '<code>_glow.png</code> 与主贴图尺寸、UV 排布完全一致（主贴图另存改出来，未重排）。'],
+          ['发光区能单独控制', '要亮的部位在独立骨骼 / 独立方块里，没有和不需要亮的部位混在一起。'],
+          ['主贴图发光处有颜色', '发光位置上主贴图也正常画了颜色，不是只有发光图有内容。'],
+          ['货架轴心与定位组', '货架轴心在 <code>(0.5, 0.5)</code>；定位组名为 <code>horizontal_goods</code> / <code>vertical_goods</code> / <code>big_goods</code>，且与程序表对过。'],
+          ['货架商品尺寸', '单件商品最大边不超过 0.45 格，深度通常不超过 0.35 格，不会穿背板。'],
+          ['联通形态齐全', '16 态或 4 态一个不缺，全套共用一张贴图，入口图标用孤立态。'],
+          ['UI 三态与九宫格', '按钮 <code>normal</code> / <code>hover</code> / <code>click</code> 三张齐全并带 <code>@3x</code>；九宫格拉伸区纹理均匀。'],
+          ['音效格式与用途', 'OGG Vorbis、<code>44.1 kHz</code>、单声道，命名全小写，交付说明写了用途。']
         ];
         var CHECK_KEY = 'yybld-spec-checklist';
 

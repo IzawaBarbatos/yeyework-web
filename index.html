@@ -434,6 +434,49 @@
         --fill: #2e2e2e;
         color: #9a9a9a;
       }
+      /* 二级导航行：深色窄条，左侧「// MODULES 模组项目」分组标签，右侧项目胶囊 */
+      .ef-cmdbar .proj-subnav {
+        display: flex;
+        flex: 1 0 100%;
+        align-items: center;
+        gap: 0.45rem;
+        margin: 0 calc(var(--ef-pad) * -1);
+        padding: 0.4rem var(--ef-pad);
+        border-top: 1px solid #2e2e2e;
+        background: #101010;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+      }
+      .ef-cmdbar .proj-subnav[hidden] {
+        display: none;
+      }
+      .proj-subnav-label {
+        display: flex;
+        flex: none;
+        flex-direction: column;
+        gap: 0.12rem;
+        padding-right: 0.85rem;
+        border-right: 1px solid #333;
+        line-height: 1.12;
+      }
+      .proj-subnav-label .en {
+        color: #8c8c8c;
+        font-family: var(--ef-font-ui);
+        font-size: 0.6rem;
+        font-stretch: var(--ef-wider);
+        font-weight: 500;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .proj-subnav-label .zh {
+        color: #ededed;
+        font-size: 0.82rem;
+        font-weight: 800;
+      }
+      .proj-subnav .ef-chip {
+        flex: none;
+        font-stretch: var(--ef-wide);
+      }
       /* ---------- 视图切换分段控件 ---------- */
       .ef-seg {
         display: inline-flex;
@@ -1920,7 +1963,7 @@
       }
     </style>
     <!-- 移动端 App 壳层：必须在页面内联样式之后加载，确保手机端覆盖生效 -->
-    <link rel="stylesheet" href="mobile.css?v=ae64fcdb1e" />
+    <link rel="stylesheet" href="mobile.css?v=697234615f" />
   </head>
   <body class="ef ef-contours ef-app">
     <div class="ef-tri ef-in-sweep" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -1929,6 +1972,8 @@
       <a class="brand" href="#tree" data-view="tree"><span class="seal">Y</span><span class="brand-text">YY · PROJECT ARCHIVE</span></a>
       <span class="ef-app-title" id="ef-app-title" aria-live="polite">首页</span>
       <nav class="proj-nav" id="ef-projects" aria-label="项目导航"></nav>
+      <!-- 二级导航：所有模组项目并入「模组项目」大项后，由此行切换具体项目 -->
+      <nav class="proj-subnav" id="ef-proj-subnav" aria-label="模组项目" hidden></nav>
       <div class="util" id="ef-util">
         <span class="ef-app-menu-title">界面与权限</span>
         <span class="ef-field" id="ef-stamp">未同步</span>
@@ -2485,15 +2530,15 @@
           <div class="ef-doc-meta">
             <span class="ef-eyebrow slash">Spec / Documentation</span>
             <span class="ef-field">图文资料</span>
-            <span class="ef-field">版本 v1.23</span>
-            <span class="ef-field">适用 <code>yyzct</code> · <code>yybld</code> · <code>yybldty</code></span>
+            <span class="ef-field">整理更新 2026-11-30</span>
+            <span class="ef-field">适用 <code>yyzct</code> · <code>yybld</code> · <code>yybldty</code> · <code>yysgd</code> · <code>yycore</code> · <code>yyjyjj</code></span>
           </div>
           <h1>
             <span class="ef-nw">美术资产命名</span><wbr><span class="ef-nw">与制作规范</span>
             <small>ART ASSET NAMING &amp; DELIVERY SPECIFICATION</small>
           </h1>
           <p class="ef-doc-lead">
-            <b>核心导读：</b>制作时，直接翻到对应功能的<b>资源清单</b>与<b>美术制作要点</b>，按表交付即可。本页仅作规范资料文本查阅，不含任何资产对照数据。
+            <b>怎么用：</b>先读<b>全局铁律</b>；再按这次做的功能翻到对应<b>资源清单</b>，照表交文件；交之前用<b>自检表</b>过一遍；看不懂的词查<b>名词小抄</b>。全文尽量用大白话，保留的必要程序名词都在括号里解释。
           </p>
         </header>
 
@@ -2506,7 +2551,7 @@
               <span class="ef-law-num">01</span>
               <div class="ef-law-body">
                 <h3>统一前缀（防冲突）</h3>
-                <p>中餐厅 <code>yyzct_</code> · 便利店 <code>yybld_</code> · 试吃包 <code>yybldty_</code>。所有文件名、Blockbench 内部 Geometry Name、动画 Key 必须带前缀。</p>
+                <p>中餐厅 <code>yyzct_</code> · 便利店 <code>yybld_</code> · 零食试吃包 <code>yybldty_</code> · 水果店 <code>yysgd_</code> · 前置库 <code>yycore_</code> · 交易与经济 <code>yyjyjj_</code>。文件名、Blockbench 内部 Geometry Name（游戏里认模型的名字）、动画 Key（游戏里认动画的名字）三处都必须带前缀。</p>
               </div>
             </article>
             <article class="ef-law-card">
@@ -2549,6 +2594,20 @@
               <div class="ef-law-body">
                 <h3>第一人称手模防花屏铁律（★64×64 强制）</h3>
                 <p>第一人称手持模型（<code>_hand</code>）贴图尺寸<b>必须强制为 64×64</b>，且<b>手臂 UV 严格保持原版不动</b>！严禁使用 16×16 或 32×32，否则游戏内原版手臂材质采样越界溢出，导致严重花屏杂色与贴图错乱。</p>
+              </div>
+            </article>
+            <article class="ef-law-card">
+              <span class="ef-law-num">08</span>
+              <div class="ef-law-body">
+                <h3>动画关键帧用普通数字</h3>
+                <p>关键帧插值选普通 / 线性，禁止 <code>Catmullrom</code> 等曲线模式。导出的文件里关键帧应长成 <code>"0.25": [0, -3, 0]</code>；如果看到 <code>{"post": ..., "lerp_mode": ...}</code> 这种带大括号的写法，游戏不认，轻则动画不动，重则方块消失。</p>
+              </div>
+            </article>
+            <article class="ef-law-card">
+              <span class="ef-law-num">09</span>
+              <div class="ef-law-body">
+                <h3>过渡动画中途不回原位</h3>
+                <p>做过渡动画时，除第 0 帧外，中间帧和结尾帧都要在<b>当前姿态</b>基础上变形，禁止中途把整副骨架送回“没做动画时的原始位置”。只要有一帧回到原位，玩家就会看到模型闪一下原形。</p>
               </div>
             </article>
           </div>
@@ -2604,7 +2663,7 @@
                 <span class="ef-chain-idx">02</span>
                 <h3 class="ef-chain-h3">手持即食食品 / 饮品</h3>
               </div>
-              <span class="ef-chain-scope">便利店 · 中餐厅即食</span>
+              <span class="ef-chain-scope">便利店 · 中餐厅 · 水果店即食</span>
             </header>
             <div class="ef-chain-content">
               <p class="ef-chain-desc"><b>表现</b>手持雪糕、烤肠、饮料等，长按直接吃 / 喝。</p>
@@ -2633,6 +2692,7 @@
                 <li><b>铁律一：工程画布强制 64×64</b>：Blockbench 工程创建贴图及导出时，分辨率必须锁定为 <b>64×64</b>，模型 JSON 必须输出 <code>"texture_width": 64, "texture_height": 64</code>。</li>
                 <li><b>铁律二：手臂 UV 严禁挪动</b>：手臂骨骼（<code>arm</code>）的 UV 选区必须严格保留在 64×64 画布的原版手臂对应位置，<b>绝对禁止缩放、挪动或重新拆分</b>。</li>
                 <li><b>铁律三：低分辨率食品像素摆放</b>：若食品需呈现 16×16 复古像素风，应在 64×64 画布的空白区域绘制，或将 16×16 贴图无损放大至 64×64 画布内，<b>严禁直接缩小整个工程画布尺寸</b>。</li>
+                <li><b>水果店补充</b>：物品身份证号（Identifier）以 <code>_item</code> 结尾，例如 <code>yysgd:yysgd_pingguo_item</code>；放在世界里的方块与物品用同一个基名（<code>yysgd:yysgd_pingguo</code>）。文件名与模型内部名字仍只用一个 <code>yysgd_</code> 前缀。</li>
               </ul>
             </div>
           </article>
@@ -2712,7 +2772,7 @@
                 <span class="ef-chain-idx">05</span>
                 <h3 class="ef-chain-h3">商品陈列货架与展柜</h3>
               </div>
-              <span class="ef-chain-scope">便利店 · 展示实体</span>
+              <span class="ef-chain-scope">便利店 · 水果店 · 展柜</span>
             </header>
             <div class="ef-chain-content">
               <p class="ef-chain-desc"><b>表现</b>空货架放世界，潜行右键摆上展示商品，空手取回。</p>
@@ -2733,7 +2793,10 @@
               <h4 class="ef-chain-subhead">美术制作要点</h4>
               <ul class="ef-bone-rules">
                 <li><b>旋转中心轴对准正中心</b>：货架模型的旋转中心必须在 <code>(0.5, 0.5)</code> 方块正中心，严禁轴心偏向一角。</li>
-                <li><b>商品尺寸控制</b>：展示商品最大长宽高必须小于单格净空（深度通常不超过 0.35 格，防止穿透后背板）。</li>
+                <li><b>商品尺寸控制</b>：展示商品最大长宽高必须小于单格净空（深度通常不超过 0.35 格，防止穿透后背板）；单件商品最大边建议不超过 0.45 格，超过时程序会自动等比缩小，但看起来会偏小。</li>
+                <li><b>摆货位置由定位点决定</b>：模型预留的摆放位置分组名固定三档——<code>horizontal_goods</code>（默认横排）、<code>vertical_goods</code>（竖排）、<code>big_goods</code>（大件 / 整箱）。坐标用模型像素、Y 向上，<code>16</code> 像素 = <code>1</code> 格。</li>
+                <li><b>定位点以程序表为准</b>：模型里画的定位点只是美术依据；要新增定位组，必须“模型 + 程序表”同一批一起交。</li>
+                <li><b>经得起四向摆放</b>：双排货架会按 <code>(0.5, 0.5)</code> 整体旋转 90° / 180° / 270°，造型和定位点要保证四个方向都成立。</li>
               </ul>
             </div>
           </article>
@@ -2819,7 +2882,7 @@
                 <span class="ef-chain-idx">08</span>
                 <h3 class="ef-chain-h3">2D 界面与 UI 切片</h3>
               </div>
-              <span class="ef-chain-scope">点餐机 / 自动贩卖机 / 结算弹窗</span>
+              <span class="ef-chain-scope">点餐机 / 自动贩卖机 / 商店交易机 / 结算弹窗</span>
             </header>
             <div class="ef-chain-content">
               <h4 class="ef-chain-subhead">交付清单</h4>
@@ -2838,6 +2901,100 @@
               <h4 class="ef-chain-subhead">美术制作要点</h4>
               <ul class="ef-bone-rules">
                 <li><b>九宫格拉伸规则</b>：四个圆角固定不拉伸；中间十字区域拉伸，纹理必须均匀，禁止在拉伸区放非对称图案或特殊渐变。</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 9 灯类状态方块 -->
+          <article class="ef-chain-block">
+            <header class="ef-chain-header">
+              <div class="title-group">
+                <span class="ef-chain-idx">09</span>
+                <h3 class="ef-chain-h3">会“长高 / 变形”的状态方块（灯类）</h3>
+              </div>
+              <span class="ef-chain-scope">南瓜灯 / 幽灵灯 · 多状态 + 过渡 + 自发光</span>
+            </header>
+            <div class="ef-chain-content">
+              <p class="ef-chain-desc"><b>表现</b>按一下整体往上“抽”一截，或从矮变高、从高变矮，切换时有一段顺滑的过渡动作；灯罩等部位会自己发亮。</p>
+              <h4 class="ef-chain-subhead">交付清单</h4>
+              <div class="ef-doc-table-wrap">
+                <table class="ef-table">
+                  <thead>
+                    <tr><th>资产</th><th>文件名示例</th><th>内部 Identifier / Key</th><th>美术交付要求</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>整套模型（只有一份）</td><td><code class="ef-doc-code" data-copy="yybld_&lt;灯名&gt;.geo.json">yybld_&lt;灯名&gt;.geo.json</code></td><td><code class="ef-doc-code" data-copy="geometry.yybld_&lt;灯名&gt;">geometry.yybld_&lt;灯名&gt;</code></td><td><b>只交“原始姿态”这一份</b>；各高度状态靠动画做出来，不用每个状态交一个模型</td></tr>
+                    <tr><td>主贴图</td><td><code class="ef-doc-code" data-copy="yybld_&lt;灯名&gt;.png">yybld_&lt;灯名&gt;.png</code></td><td>——</td><td>照常画整盏灯的外观</td></tr>
+                    <tr><td>发光贴图（按需）</td><td><code class="ef-doc-code" data-copy="yybld_&lt;灯名&gt;_glow.png">yybld_&lt;灯名&gt;_glow.png</code></td><td>——</td><td>只有“一部分亮、一部分不亮”时才交，画法见下</td></tr>
+                    <tr><td>状态动画</td><td><code class="ef-doc-code">yybld_&lt;灯名&gt;.animation.json</code></td><td><code class="ef-doc-code">animation.yybld_&lt;灯名&gt;.state0</code> ~ <code>stateN</code> · <code>transform1</code> ~ <code>transformN</code></td><td>两套动画，见下</td></tr>
+                    <tr><td>物品栏图标</td><td><code class="ef-doc-code" data-copy="yybld_&lt;灯名&gt;.png">yybld_&lt;灯名&gt;.png</code></td><td>——</td><td>64×64</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <h4 class="ef-chain-subhead">发光贴图怎么画（画错会“整盏灯不亮”或“整盏灯都亮”）</h4>
+              <ul class="ef-bone-rules">
+                <li>发光贴图是<b>另外多加的一张图</b>，不替换主贴图。主贴图照常画整盏灯长什么样；发光贴图只回答“模型上哪些地方要自己发亮”。</li>
+                <li><b>尺寸、UV 排布必须和主贴图一模一样</b>。最省事的做法：把主贴图另存一份、改名，再在上面改，不要重新排 UV。</li>
+                <li>主贴图在发光位置上也要正常画颜色，不能只让发光图有内容。</li>
+                <li>只有“一部分亮、一部分不亮”才需要交；整盏灯都亮请先跟程序说清楚，由程序决定怎么处理。</li>
+                <li>要亮的部位在模型上必须能单独选中（放进一根独立骨骼，或本身就是独立方块）；和不需要亮的部位混在同一根骨骼里，程序只能“整块亮”或“整块不亮”。</li>
+              </ul>
+              <div class="ef-doc-table-wrap">
+                <table class="ef-table">
+                  <thead>
+                    <tr><th>画法</th><th>发光的地方</th><th>不发光的地方</th><th>程序侧叫法</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><b>甲：开关式</b><br><small>“只让一部分亮”最常用</small></td><td>画满、画实、完全不透明，想亮成什么颜色就画什么颜色</td><td>全部擦成全透明</td><td><code class="ef-doc-code">entity_emissive_layer_alpha_test</code></td></tr>
+                    <tr><td><b>乙：亮度式</b></td><td>保留颜色，但不透明度拉到 0（越透明越亮）</td><td>涂成纯黑，不透明度同样拉到 0</td><td><code class="ef-doc-code">entity_emissive_alpha</code></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul class="ef-bone-rules">
+                <li><b>交图时必须写明是“甲”还是“乙”</b>：把“甲”的图画给“乙”用，或反过来，结果是整盏灯一点都不亮、只显示成正常彩色。</li>
+                <li>两种画法都只允许 0 / 255 两档透明度；发光区用亮色（暖白、暖黄、亮橙），因为发光在游戏里不会再被灯光提亮，画深了在暗处看不出亮。</li>
+              </ul>
+              <h4 class="ef-chain-subhead">两套动画分别是什么</h4>
+              <ul class="ef-bone-rules">
+                <li><code class="ef-doc-code">state0</code> ~ <code class="ef-doc-code">stateN</code>：每个状态“静止时”的样子，勾 Loop 循环。</li>
+                <li><code class="ef-doc-code">transform1</code> ~ <code class="ef-doc-code">transformN</code>：从上一个状态变到下一个状态的“过渡动作”，不勾 Loop，勾“停在最后一帧”。</li>
+                <li><b>过渡三条硬规矩</b>：① 最后一帧必须正好等于下一个状态的静止姿态，差一点切过去就会顿一下；② 必须勾“停在最后一帧”，不勾会弹回原始姿势、闪原形；③ 中间帧不许把整副骨架送回原始位置。</li>
+                <li>各状态的升高量要跟程序对一遍（每升高一截是多少格），别按“看起来差不多”给数值；过渡时长建议 <code>0.25s ~ 0.4s</code>，太短看不出动，太长玩家觉得卡手。</li>
+                <li>目前南瓜灯、幽灵灯是 1 → 2 → 3 → 1 三态循环；以后做更多状态就按 <code>state0 ~ stateN</code> 顺延，动画名与状态数保持一致。</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 10 水果店专有 -->
+          <article class="ef-chain-block">
+            <header class="ef-chain-header">
+              <div class="title-group">
+                <span class="ef-chain-idx">10</span>
+                <h3 class="ef-chain-h3">水果店专有内容</h3>
+              </div>
+              <span class="ef-chain-scope">商店交易机 / 开关门窗 / 感应门 / 可坐 / 冷雾</span>
+            </header>
+            <div class="ef-chain-content">
+              <p class="ef-chain-desc"><b>说明</b>水果店新增的玩法资产；其他工程如果也要用，同样按本节做。</p>
+              <div class="ef-doc-table-wrap">
+                <table class="ef-table">
+                  <thead>
+                    <tr><th>资产</th><th>文件名示例</th><th>美术交付要求</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>商店交易机整机</td><td><code class="ef-doc-code" data-copy="yysgd_shop_machine.geo.json">yysgd_shop_machine.geo.json</code> · <code>yysgd_shop_machine.png</code></td><td>整机由核心方块和四周部件方块拼成，模型接缝要对齐，摆出来看不出拼块；图标用核心方块造型，64×64</td></tr>
+                    <tr><td>双状态开关方块<br><small>门 / 窗 / 壁灯 / 冰柜门</small></td><td>关闭态 <code class="ef-doc-code" data-copy="yysgd_&lt;名称&gt;.geo.json">yysgd_&lt;名称&gt;.geo.json</code> · 开启态 <code class="ef-doc-code" data-copy="yysgd_&lt;名称&gt;_open.geo.json">yysgd_&lt;名称&gt;_open.geo.json</code></td><td>两态共用一张贴图；图标只做关闭态，64×64；开启态的碰撞范围要按打开后的实际占用压低</td></tr>
+                    <tr><td>感应推拉门</td><td>门体 <code class="ef-doc-code">yysgd_&lt;门名&gt;.geo.json</code> · 传感器 <code class="ef-doc-code">yysgd_&lt;传感器名&gt;.geo.json</code></td><td>门体同样分关闭态 / 开启态两套；传感器是固定不动的方块；无声门由程序留空，不用交占位音效</td></tr>
+                    <tr><td>可坐方块</td><td><code class="ef-doc-code">yysgd_&lt;椅子名&gt;.geo.json</code> · 对应贴图 / 图标</td><td>座位实体由程序生成，美术不用做；坐面离地建议 0.5 格（约 8 像素）；造型要经得起四向摆放</td></tr>
+                    <tr><td>冷雾 / 粒子</td><td><code class="ef-doc-code">yysgd_&lt;冷雾名&gt;.png</code></td><td>小尺寸、边缘干净、无半透明羽化；挂点高度由程序表控制（冰柜上方一般 1.15 格左右），保证冰柜顶部有平整出口、别被装饰挡住</td></tr>
+                    <tr><td>纪念币 / 介绍书 / 工具</td><td><code class="ef-doc-code" data-copy="yysgd_coin.png">yysgd_coin.png</code> · <code class="ef-doc-code" data-copy="yysgd_book.png">yysgd_book.png</code></td><td>一个 64×64 图标；工具优先沿用前置库的通用工具，不重复画</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul class="ef-bone-rules">
+                <li><b>商店机只有核心掉落整机</b>：部件方块不掉落，这是程序设置的；美术只需保证拼起来是一台完整的机器。</li>
+                <li><b>开关方块开合动画</b>：模型交关闭态的原始姿态，动画勾“停在最后一帧”，关键帧用普通数字。</li>
+                <li><b>跨格模型</b>：只有本体 1×1×1 能被点到，点击开关由程序处理；美术保证模型不挡住本体的可点区域。</li>
               </ul>
             </div>
           </article>
@@ -2942,16 +3099,59 @@
               </ul>
             </div>
           </article>
+
+          <article class="ef-chain-block">
+            <header class="ef-chain-header">
+              <div class="title-group">
+                <span class="ef-chain-idx">F</span>
+                <h3 class="ef-chain-h3">灯类状态动画与过渡动画</h3>
+              </div>
+            </header>
+            <div class="ef-chain-content">
+              <ul class="ef-bone-rules">
+                <li><b>静止状态</b>：<code class="ef-doc-code">state0</code> ~ <code class="ef-doc-code">stateN</code>，每个都要勾选 Loop 循环。</li>
+                <li><b>过渡动作</b>：<code class="ef-doc-code">transform1</code> ~ <code class="ef-doc-code">transformN</code>，不勾 Loop，勾“停在最后一帧”（Hold On Last Frame）。</li>
+                <li><b>收尾对齐</b>：过渡的最后一帧数值必须和下一个状态的静止姿态<b>一模一样</b>；差一点，切过去就会顿一下。</li>
+                <li><b>中途不回原位</b>：过渡中间帧要在当前姿态上继续变形，禁止中途把整副骨架送回原始位置，否则会闪原形。</li>
+                <li><b>骨骼名一致</b>：静止动画和过渡动画里的骨骼名字要完全一致；两边拼写不同，等于没动。</li>
+                <li><b>升高量</b>：每升高一截是多少格，必须跟程序对表，不要按“看起来差不多”给数值；过渡时长建议 <code>0.25s ~ 0.4s</code>。</li>
+              </ul>
+            </div>
+          </article>
         </section>
 
-        <!-- 三、交付前自检表（可勾选） -->
+        <!-- 三、音效规范 -->
         <section class="ef-doc-sec" id="doc-sec-03">
           <span class="ef-eyebrow slash">Section 03</span>
+          <h2 class="ef-doc-sectitle">音效交付规范 <small>Sound Spec · 格式与命名</small></h2>
+
+          <article class="ef-chain-block">
+            <header class="ef-chain-header">
+              <div class="title-group">
+                <span class="ef-chain-idx">S</span>
+                <h3 class="ef-chain-h3">格式、命名与交付说明</h3>
+              </div>
+            </header>
+            <div class="ef-chain-content">
+              <ul class="ef-bone-rules">
+                <li><b>格式</b>：OGG Vorbis，<code>44.1 kHz</code>，单声道。拿不准就用转换工具统一转一遍；FLAC 塞进 OGG 外壳会静音。</li>
+                <li><b>命名</b>：<code>&lt;前缀&gt;_&lt;用途&gt;.ogg</code>，全小写；程序侧事件名是 <code>&lt;前缀&gt;.&lt;用途&gt;</code>（例如 <code>yysgd.apple.eat</code>）。</li>
+                <li><b>写清用途</b>：吃东西、喝水、开关门、收银机开合、按钮点击等，方便程序挂到对应动作上。</li>
+                <li><b>不交占位静音</b>：不需要声音的场合，程序会留空，不要拿空音频凑数。</li>
+                <li><b>必须由程序登记</b>：只交 <code>.ogg</code> 不说明用途，游戏里会没声音。</li>
+              </ul>
+            </div>
+          </article>
+        </section>
+
+        <!-- 四、交付前自检表（可勾选） -->
+        <section class="ef-doc-sec" id="doc-sec-04">
+          <span class="ef-eyebrow slash">Section 04</span>
           <h2 class="ef-doc-sectitle">交付前 1 分钟快速自检表 <small>Pre-delivery Checklist · 可勾选</small></h2>
           <div class="ef-checklist-wrap">
             <div class="ef-checklist-progress">
               <span class="ef-checklist-progress-text">
-                已完成 <b id="ef-check-count">0</b> / <span id="ef-check-total">10</span>
+                已完成 <b id="ef-check-count">0</b> / <span id="ef-check-total">30</span>
                 <span class="ef-stamp-badge" id="ef-check-stamp" hidden>READY</span>
               </span>
               <span class="ef-checklist-bar" aria-hidden="true"><i class="ef-checklist-bar-fill" id="ef-check-bar"></i></span>
@@ -2960,6 +3160,37 @@
             <div class="ef-checklist-reset">
               <button class="ef-btn small" type="button" id="ef-check-reset">清空勾选</button>
             </div>
+          </div>
+        </section>
+
+        <!-- 五、名词小抄 -->
+        <section class="ef-doc-sec" id="doc-sec-05">
+          <span class="ef-eyebrow slash">Section 05</span>
+          <h2 class="ef-doc-sectitle">名词小抄 <small>Glossary · 说人话版</small></h2>
+          <div class="ef-doc-table-wrap">
+            <table class="ef-table">
+              <thead>
+                <tr><th>文档里出现的词</th><th>说人话</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>骨骼（Bone）</td><td>Blockbench 左侧那棵树的节点，决定一块模型能不能单独动。</td></tr>
+                <tr><td>方块 / cubes</td><td>骨骼下面具体的那些长方体，就是模型身上一块块的“积木”。</td></tr>
+                <tr><td>父骨骼 / 子骨骼（套娃）</td><td>子骨骼会跟着父骨骼一起动。做食材分层时不要套娃，否则程序藏不掉。</td></tr>
+                <tr><td>Geometry Name</td><td>模型在游戏里的内部名字，程序靠这个名字找模型。</td></tr>
+                <tr><td>Identifier</td><td>游戏里给方块 / 物品起的“身份证号”，一般和文件名同前缀。</td></tr>
+                <tr><td>UV</td><td>模型每个面在贴图上对应哪一块区域。</td></tr>
+                <tr><td>Alpha / 透明度</td><td>贴图的透明程度。我们只允许 0 或 255。</td></tr>
+                <tr><td>关键帧（Keyframe）</td><td>你在时间轴上打的那些“点”，游戏在点之间自动补间。</td></tr>
+                <tr><td>Loop / 循环</td><td>动作播完从头再来；静止待机的动作都要勾。</td></tr>
+                <tr><td>Hold On Last Frame / 停在最后一帧</td><td>动作播完卡在最后一帧不动；过渡动作必须勾。</td></tr>
+                <tr><td>过渡动作（transform）</td><td>从 A 状态变到 B 状态中间的那段表演。</td></tr>
+                <tr><td>原始姿势 / bind pose</td><td>没做任何动画时模型的默认样子，就是“出厂状态”；闪一下原形＝闪回这个。</td></tr>
+                <tr><td>自发光 / 发光贴图</td><td>单独一张“哪里要亮”的图，和主贴图叠着用，不替换主贴图。见【09 灯类】。</td></tr>
+                <tr><td>定位点 / locator</td><td>货架模型里预留的“商品摆这里”的位置标记，用模型像素记坐标，16 像素 = 1 格。</td></tr>
+                <tr><td>九宫格（@3x）</td><td>UI 图切成 9 块，四角固定、中间拉伸，适配不同尺寸的界面。</td></tr>
+                <tr><td>文件名 / 内部名字 / Identifier</td><td>三个东西要分清：文件名是电脑上的叫法；内部名字（<code>geometry.xxx</code>）是游戏找模型的叫法；Identifier 是方块 / 物品的身份证号。</td></tr>
+              </tbody>
+            </table>
           </div>
         </section>
       </section>
@@ -3042,7 +3273,7 @@
     <!--EF_DATA_END-->
 
     <!-- 资产数据外链：由 sync_data.py 生成的 data.js 注入 window.EF_DATA -->
-    <script src="data.js?v=76cb0bff81"></script>
+    <script src="data.js?v=5be42ed7cd"></script>
     <!-- 留言板配置先加载：访问控制与留言板共用同一仓库 owner/repo -->
     <script src="notes-config.js?v=6902b230a2"></script>
     <!-- 访问控制：仓库协作者 / 访客（纯展示层隔离） -->
@@ -3057,7 +3288,7 @@
     <script src="suggest-config.js?v=abbe6c7af6"></script>
     <script src="suggest.js?v=09889ca5c4"></script>
 
-    <script src="assets.js?v=c8f98a6027"></script>
+    <script src="assets.js?v=badfa65413"></script>
 
     <!-- 小纸条留言板：配置 + 逻辑（数据层可在本地模式与 CloudBase 云端模式间自动切换） -->
     <script src="notes.js?v=9b3206955b"></script>
