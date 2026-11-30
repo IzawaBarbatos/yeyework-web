@@ -790,7 +790,7 @@
           TOP_LIST.splice(homeIdx + 1, 0, MODS_ENTRY);
         })();
         var projNavEl = document.getElementById('ef-projects');
-        var projSubnavEl = document.getElementById('ef-proj-subnav');
+        var projMenuEl = document.getElementById('ef-proj-menu');
         var viewMain = document.getElementById('proj-view-main');
         var viewSpec = document.getElementById('proj-view-spec');
         var viewMs = document.getElementById('proj-view-milestones');
@@ -815,6 +815,7 @@
 
         // 项目胶囊：访客不生成「美术资产规范」入口；首页独立呈现为「首页」，不带次要徽章
         function renderProjectNav() {
+          closeProjMenu();
           projNavEl.innerHTML = TOP_LIST.filter(function (p) {
             return isMember() || p.key !== 'spec';
           }).map(function (p) {
@@ -824,9 +825,9 @@
                 esc(p.name) + '</button>';
             }
             if (p.key === 'mods') {
-              return '<button class="ef-chip" type="button" data-type="group" data-proj="mods" aria-pressed="' +
+              return '<button class="ef-chip" type="button" data-type="group" data-proj="mods" aria-haspopup="true" aria-expanded="false" aria-pressed="' +
                 (SPEC_KEYS.indexOf(state.proj) >= 0 ? 'true' : 'false') + '">' +
-                esc(p.name) + ' <span class="n">' + p.count + '</span></button>';
+                esc(p.name) + ' <span class="n">' + p.count + '</span><span class="caret" aria-hidden="true">▾</span></button>';
             }
             var n = (p.type === 'doc' && p.key !== 'milestones' && p.key !== 'plan' && p.key !== 'suggest')
               ? '资料'
@@ -835,24 +836,26 @@
               (p.key === state.proj ? 'true' : 'false') + '">' +
               esc(p.name) + ' <span class="n">' + n + '</span></button>';
           }).join('');
-          renderProjSubnav();
+          renderProjMenu();
         }
 
-        // 二级导航：仅「模组项目」大项下显示，逐项切换具体模组
-        function renderProjSubnav() {
-          if (!projSubnavEl) return;
-          projSubnavEl.innerHTML = '<span class="proj-subnav-label"><span class="en">// Modules</span><span class="zh">模组项目</span></span>' +
-            SPEC_KEYS.map(function (k) {
+        // 「模组项目」下拉清单：编号 + 项目名 + 条目数，当前项目黄块
+        function renderProjMenu() {
+          if (!projMenuEl) return;
+          projMenuEl.innerHTML = '<div class="proj-menu-head"><span class="en">// Modules</span><span class="zh">模组项目</span>' +
+            '<span class="c">' + SPEC_KEYS.length + ' 个项目</span></div>' +
+            SPEC_KEYS.map(function (k, i) {
               var p = PROJ_LIST.filter(function (x) { return x.key === k; })[0] || { key: k, name: k, count: 0 };
-              return '<button class="ef-chip" type="button" data-proj="' + esc(k) + '" aria-pressed="' +
-                (k === state.proj ? 'true' : 'false') + '">' + esc(String(p.name).split('：').pop()) +
-                ' <span class="n">' + p.count + '</span></button>';
+              return '<button class="proj-menu-item" type="button" role="menuitem" data-proj="' + esc(k) + '" aria-pressed="' +
+                (k === state.proj ? 'true' : 'false') + '"><span class="n">' + (i < 9 ? '0' : '') + (i + 1) + '</span>' +
+                '<span class="t">' + esc(String(p.name).split('：').pop()) + '</span>' +
+                '<span class="c">' + p.count + '</span></button>';
             }).join('');
         }
 
-        // 导航高亮同步：大项（模组项目随当前项目点亮）与二级项目行
+        // 导航高亮同步：大项（模组项目随当前项目点亮）与下拉清单
         function syncNavPressed() {
-          [projNavEl, projSubnavEl].forEach(function (el) {
+          [projNavEl, projMenuEl].forEach(function (el) {
             if (!el) return;
             el.querySelectorAll('[data-proj]').forEach(function (b) {
               b.setAttribute('aria-pressed', b.dataset.proj === state.proj ? 'true' : 'false');
@@ -860,7 +863,47 @@
           });
           var modsBtn = projNavEl.querySelector('[data-proj="mods"]');
           if (modsBtn) modsBtn.setAttribute('aria-pressed', SPEC_KEYS.indexOf(state.proj) >= 0 ? 'true' : 'false');
-          if (projSubnavEl) projSubnavEl.hidden = SPEC_KEYS.indexOf(state.proj) < 0;
+          // 切到非项目视图时收起下拉
+          if (SPEC_KEYS.indexOf(state.proj) < 0) closeProjMenu();
+        }
+
+        /* ---------- 模组项目下拉开合 ---------- */
+        // 桌面端定位到胶囊正下方；手机端由样式接管为整行面板
+        function openProjMenu() {
+          if (!projMenuEl) return;
+          var btn = projNavEl.querySelector('[data-proj="mods"]');
+          if (!btn) return;
+          renderProjMenu();
+          projMenuEl.hidden = false;
+          projMenuEl.style.left = btn.offsetLeft + 'px';
+          btn.setAttribute('aria-expanded', 'true');
+          document.addEventListener('click', onDocClickCloseMenu, true);
+          document.addEventListener('keydown', onMenuKeydown);
+        }
+
+        function closeProjMenu() {
+          if (!projMenuEl || projMenuEl.hidden) return;
+          projMenuEl.hidden = true;
+          var btn = projNavEl.querySelector('[data-proj="mods"]');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+          document.removeEventListener('click', onDocClickCloseMenu, true);
+          document.removeEventListener('keydown', onMenuKeydown);
+        }
+
+        function toggleProjMenu() {
+          if (projMenuEl && !projMenuEl.hidden) closeProjMenu();
+          else openProjMenu();
+        }
+
+        function onDocClickCloseMenu(ev) {
+          if (!projMenuEl) return;
+          if (projMenuEl.contains(ev.target)) return;
+          if (ev.target.closest && ev.target.closest('[data-proj="mods"]')) return;
+          closeProjMenu();
+        }
+
+        function onMenuKeydown(ev) {
+          if (ev.key === 'Escape') closeProjMenu();
         }
 
         // 访问状态变化后：导航 / 受限面板 / 侧栏 / 条目渲染全部对齐
@@ -1355,22 +1398,25 @@
         projNavEl.addEventListener('click', function (ev) {
           var btn = ev.target.closest('[data-proj]');
           if (!btn || btn.disabled) return;
-          // 「模组项目」大项：回到最近停留的项目，否则回到首个项目
-          var key = btn.dataset.proj === 'mods'
-            ? ((active && active.key) || SPEC_KEYS[0] || 'yybld')
-            : btn.dataset.proj;
-          setProj(key);
+          // 「模组项目」大项：展开/收起项目下拉清单
+          if (btn.dataset.proj === 'mods') {
+            toggleProjMenu();
+            return;
+          }
+          setProj(btn.dataset.proj);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // 二级导航：直接切换具体模组项目
-        if (projSubnavEl) {
-          projSubnavEl.addEventListener('click', function (ev) {
+        // 下拉清单：选中具体模组项目
+        if (projMenuEl) {
+          projMenuEl.addEventListener('click', function (ev) {
             var btn = ev.target.closest('[data-proj]');
             if (!btn || btn.disabled) return;
+            closeProjMenu();
             setProj(btn.dataset.proj);
             window.scrollTo({ top: 0, behavior: 'smooth' });
           });
+          window.addEventListener('resize', closeProjMenu);
         }
 
         // 底部标签栏：资料库回到最近一次资产项目，其余为一级栏目
@@ -1525,6 +1571,46 @@
           });
 
           apply();
+        })();
+
+        /* ---------- 10.1 规范文档：按项目筛选资源链（通用章节始终显示） ---------- */
+        var SPEC_PROJ_CN = {
+          all: '通用 / 全部', yybld: '便利店', yyzct: '中餐厅',
+          yysgd: '水果店', yycore: '前置库', yyjyjj: '交易与经济'
+        };
+        (function initSpecSwitch() {
+          var wrap = document.getElementById('ef-spec-switch');
+          if (!wrap || !viewSpec) return;
+          var btns = Array.prototype.slice.call(wrap.querySelectorAll('[data-spec-proj]'));
+          var tipEl = document.getElementById('ef-spec-switch-tip');
+          // 只筛选资源链与动画卡片，铁律 / 音效 / 自检 / 名词小抄不受影响
+          var blocks = Array.prototype.slice.call(
+            viewSpec.querySelectorAll('#doc-sec-01 .ef-chain-block[data-proj], #doc-sec-02 .ef-chain-block[data-proj]')
+          );
+          function tipText(key) {
+            if (key === 'all') {
+              return '当前：通用 / 全部 · 显示全部项目的资源链。选一个项目后，只保留该项目用到的资源链；铁律、音效、自检表、名词小抄始终显示。';
+            }
+            var cats = ((PD[key] || {}).categories || []).map(function (c) { return c.name; });
+            return '当前：' + (SPEC_PROJ_CN[key] || key) +
+              (cats.length ? ' · 资源分类：' + cats.join(' / ') : '') +
+              ' · 下方只显示该项目用到的资源链。';
+          }
+          function applySpecProj(key) {
+            blocks.forEach(function (el) {
+              var hit = key === 'all' || (' ' + el.dataset.proj + ' ').indexOf(' ' + key + ' ') >= 0;
+              el.hidden = !hit;
+            });
+            btns.forEach(function (b) {
+              b.setAttribute('aria-pressed', b.dataset.specProj === key ? 'true' : 'false');
+            });
+            if (tipEl) tipEl.textContent = tipText(key);
+          }
+          wrap.addEventListener('click', function (ev) {
+            var btn = ev.target.closest('[data-spec-proj]');
+            if (btn) applySpecProj(btn.dataset.specProj);
+          });
+          applySpecProj('all');
         })();
 
         // 规范文档：代码片段点击即复制（沿用全局 toast / copy）

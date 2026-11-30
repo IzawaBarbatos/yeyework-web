@@ -446,6 +446,9 @@
       }
 
       /* ---------- 项目导航（按数据动态生成项目胶囊） ---------- */
+      .ef-cmdbar {
+        position: relative;
+      }
       .ef-cmdbar .proj-nav {
         align-items: center;
         gap: 0.45rem;
@@ -460,32 +463,36 @@
         --fill: #2e2e2e;
         color: #9a9a9a;
       }
-      /* 二级导航行：深色窄条，左侧「// MODULES 模组项目」分组标签，右侧项目胶囊 */
-      .ef-cmdbar .proj-subnav {
-        display: flex;
-        flex: 1 0 100%;
-        align-items: center;
-        gap: 0.45rem;
-        margin: 0 calc(var(--ef-pad) * -1);
-        padding: 0.4rem var(--ef-pad);
-        border-top: 1px solid #2e2e2e;
-        background: #101010;
-        overflow-x: auto;
-        overscroll-behavior-x: contain;
+      /* 模组项目下拉：胶囊向下展开项目清单（深色面板，选中项黄块） */
+      .proj-nav .ef-chip .caret {
+        margin-left: 0.1em;
+        font-size: 0.72em;
+        transition: transform 0.18s var(--ef-ease);
       }
-      .ef-cmdbar .proj-subnav[hidden] {
+      .proj-nav .ef-chip[aria-expanded='true'] .caret {
+        transform: rotate(180deg);
+      }
+      .ef-cmdbar .proj-menu {
+        position: absolute;
+        top: 100%;
+        z-index: 90;
         display: none;
+        min-width: 17rem;
+        padding: 0.4rem;
+        border: 1px solid #3a3a3a;
+        background: #1b1b1b;
       }
-      .proj-subnav-label {
+      .ef-cmdbar .proj-menu:not([hidden]) {
+        display: block;
+      }
+      .proj-menu-head {
         display: flex;
-        flex: none;
-        flex-direction: column;
-        gap: 0.12rem;
-        padding-right: 0.85rem;
-        border-right: 1px solid #333;
-        line-height: 1.12;
+        align-items: baseline;
+        gap: 0.5rem;
+        padding: 0.35rem 0.6rem 0.5rem;
+        border-bottom: 1px solid #333;
       }
-      .proj-subnav-label .en {
+      .proj-menu-head .en {
         color: #8c8c8c;
         font-family: var(--ef-font-ui);
         font-size: 0.6rem;
@@ -494,14 +501,59 @@
         letter-spacing: 0.14em;
         text-transform: uppercase;
       }
-      .proj-subnav-label .zh {
+      .proj-menu-head .zh {
         color: #ededed;
-        font-size: 0.82rem;
+        font-size: 0.85rem;
         font-weight: 800;
       }
-      .proj-subnav .ef-chip {
-        flex: none;
+      .proj-menu-head .c {
+        margin-left: auto;
+        color: #9a9a9a;
+        font-size: 0.72rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .proj-menu-item {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        width: 100%;
+        padding: 0.5rem 0.6rem;
+        border: 0;
+        background: none;
+        color: #d8d8d8;
+        font: inherit;
+        font-size: 0.86rem;
         font-stretch: var(--ef-wide);
+        text-align: left;
+        cursor: pointer;
+        transition: background-color 0.15s var(--ef-ease), color 0.15s var(--ef-ease);
+      }
+      .proj-menu-item .n {
+        color: #8c8c8c;
+        font-size: 0.7rem;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0.08em;
+      }
+      .proj-menu-item .t {
+        flex: 1;
+        font-weight: 600;
+      }
+      .proj-menu-item .c {
+        color: #9a9a9a;
+        font-size: 0.78rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .proj-menu-item:hover {
+        background: #262626;
+        color: #fff;
+      }
+      .proj-menu-item[aria-pressed='true'] {
+        background: var(--ef-signal);
+        color: var(--ef-on-signal);
+      }
+      .proj-menu-item[aria-pressed='true'] .n,
+      .proj-menu-item[aria-pressed='true'] .c {
+        color: var(--ef-on-signal);
       }
       /* ---------- 视图切换分段控件 ---------- */
       .ef-seg {
@@ -2048,8 +2100,8 @@
       <a class="brand" href="#tree" data-view="tree"><span class="seal">Y</span><span class="brand-text">YY · PROJECT ARCHIVE</span></a>
       <span class="ef-app-title" id="ef-app-title" aria-live="polite">首页</span>
       <nav class="proj-nav" id="ef-projects" aria-label="项目导航"></nav>
-      <!-- 二级导航：所有模组项目并入「模组项目」大项后，由此行切换具体项目 -->
-      <nav class="proj-subnav" id="ef-proj-subnav" aria-label="模组项目" hidden></nav>
+      <!-- 「模组项目」下拉清单：选择具体模组项目 -->
+      <div class="proj-menu" id="ef-proj-menu" hidden></div>
       <div class="util" id="ef-util">
         <span class="ef-app-menu-title">界面与权限</span>
         <span class="ef-field" id="ef-stamp">未同步</span>
@@ -3099,7 +3151,7 @@
           <span class="ef-eyebrow slash">Section 02</span>
           <h2 class="ef-doc-sectitle">动画制作专属规范 <small>Animation Spec · 打关键帧与命名</small></h2>
 
-          <article class="ef-chain-block">
+          <article class="ef-chain-block" data-proj="yyzct yybld yysgd yycore yyjyjj">
             <header class="ef-chain-header">
               <div class="title-group">
                 <span class="ef-chain-idx">A</span>
@@ -3121,7 +3173,7 @@
             </div>
           </article>
 
-          <article class="ef-chain-block">
+          <article class="ef-chain-block" data-proj="yyzct yybld yysgd yycore">
             <header class="ef-chain-header">
               <div class="title-group">
                 <span class="ef-chain-idx">B</span>
@@ -3148,7 +3200,7 @@
             </div>
           </article>
 
-          <article class="ef-chain-block">
+          <article class="ef-chain-block" data-proj="yyzct">
             <header class="ef-chain-header">
               <div class="title-group">
                 <span class="ef-chain-idx">C</span>
@@ -3164,7 +3216,7 @@
             </div>
           </article>
 
-          <article class="ef-chain-block">
+          <article class="ef-chain-block" data-proj="yyzct">
             <header class="ef-chain-header">
               <div class="title-group">
                 <span class="ef-chain-idx">D</span>
@@ -3178,7 +3230,7 @@
             </div>
           </article>
 
-          <article class="ef-chain-block">
+          <article class="ef-chain-block" data-proj="yyzct">
             <header class="ef-chain-header">
               <div class="title-group">
                 <span class="ef-chain-idx">E</span>
@@ -3194,7 +3246,7 @@
             </div>
           </article>
 
-          <article class="ef-chain-block">
+          <article class="ef-chain-block" data-proj="yybld yysgd">
             <header class="ef-chain-header">
               <div class="title-group">
                 <span class="ef-chain-idx">F</span>
@@ -3245,7 +3297,7 @@
           <div class="ef-checklist-wrap">
             <div class="ef-checklist-progress">
               <span class="ef-checklist-progress-text">
-                已完成 <b id="ef-check-count">0</b> / <span id="ef-check-total">26</span>
+                已完成 <b id="ef-check-count">0</b> / <span id="ef-check-total">27</span>
                 <span class="ef-stamp-badge" id="ef-check-stamp" hidden>READY</span>
               </span>
               <span class="ef-checklist-bar" aria-hidden="true"><i class="ef-checklist-bar-fill" id="ef-check-bar"></i></span>
@@ -3382,8 +3434,9 @@
     <script src="suggest-config.js?v=abbe6c7af6"></script>
     <script src="suggest.js?v=09889ca5c4"></script>
 
-    <script src="assets.js?v=badfa65413"></script>
+    <script src="assets.js?v=20c5c1781e"></script>
 
     <!-- 小纸条留言板：配置 + 逻辑（数据层可在本地模式与 CloudBase 云端模式间自动切换） -->
     <script src="notes.js?v=9b3206955b"></script>
-  
+  </body>
+</html>
