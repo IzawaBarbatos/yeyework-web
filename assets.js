@@ -846,7 +846,7 @@
             '<span class="c">' + SPEC_KEYS.length + ' 个项目</span></div>' +
             SPEC_KEYS.map(function (k, i) {
               var p = PROJ_LIST.filter(function (x) { return x.key === k; })[0] || { key: k, name: k, count: 0 };
-              return '<button class="proj-menu-item" type="button" role="menuitem" data-proj="' + esc(k) + '" aria-pressed="' +
+              return '<button class="proj-menu-item" type="button" data-proj="' + esc(k) + '" aria-pressed="' +
                 (k === state.proj ? 'true' : 'false') + '"><span class="n">' + (i < 9 ? '0' : '') + (i + 1) + '</span>' +
                 '<span class="t">' + esc(String(p.name).split('：').pop()) + '</span>' +
                 '<span class="c">' + p.count + '</span></button>';
