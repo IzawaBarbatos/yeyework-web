@@ -802,7 +802,8 @@
         var appMenuBtn = document.getElementById('ef-app-menu-btn');
         var appTabbar = document.getElementById('ef-app-tabbar');
         // 各项目留言板容器（侧边栏「小纸条」跳转锚点）
-        var NOTES_IDS = { yybld: 'ef-notes', yyzct: 'ef-z-notes', yycore: 'ef-c-notes' };
+        var NOTES_IDS = { yybld: 'ef-notes', yyzct: 'ef-z-notes', yycore: 'ef-c-notes',
+          yysgd: 'ef-s-notes', yyjyjj: 'ef-j-notes' };
         // 规范文档章节目录（侧边栏 spec 分组）
         var SIDENAV_DOC = [['doc-sec-00', '全局铁律'], ['doc-sec-01', '资源链清单'],
           ['doc-sec-02', '动画规范'], ['doc-sec-03', '音效规范'], ['doc-sec-04', '自检表'], ['doc-sec-05', '名词小抄']];
