@@ -488,7 +488,7 @@
         }
       }
     },
-    "last_sync_time": "2026-12-03 12:39:11"
+    "last_sync_time": "2026-12-03 13:00:15"
   },
   "entries": {
     "yybld": [
@@ -28327,8 +28327,8 @@
             "file_stem": "yycore_yephone_hand",
             "rel_path": "\\resource_pack\\animations\\yycore_yephone_hand.animation.json",
             "size_str": "8.9 KB",
-            "size_bytes": 9070,
-            "mtime": "2026-12-01 00:30:55",
+            "size_bytes": 9086,
+            "mtime": "2026-12-03 12:38:33",
             "animation_ids": [
               "animation.state0",
               "animation.state1",
