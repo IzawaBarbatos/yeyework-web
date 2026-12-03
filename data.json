@@ -488,7 +488,7 @@
         }
       }
     },
-    "last_sync_time": "2026-12-03 13:43:30"
+    "last_sync_time": "2026-12-03 18:39:02"
   },
   "entries": {
     "yybld": [
@@ -11642,60 +11642,6 @@
         "icon": "thumbs/yybld/faa156096e4a.png"
       },
       {
-        "id": "yybld_phone_block_ke4",
-        "identifier": "yybld:yybld_phone_block_ke4",
-        "chinese_name": "店长手机（便利店联名壳）",
-        "models": [
-          {
-            "file_name": "yybld_yephone_ke1.geo.json",
-            "file_stem": "yybld_yephone_ke1",
-            "file_key": "yybld_yephone_ke1",
-            "rel_path": "\\resource_pack\\models\\entity\\yybld_yephone_ke1.geo.json",
-            "size_str": "42.9 KB",
-            "size_bytes": 43897,
-            "mtime": "2026-11-30 21:54:38",
-            "geometry_ids": [
-              "geometry.yybld_yephone_ke1"
-            ],
-            "kind": "entity",
-            "stem": "yybld_yephone_ke1",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yybld_yephone_ke1",
-            "identifier": "yybld:yybld_yephone_ke1",
-            "path": "textures/entity/yybld_yephone_ke1",
-            "file_name": "yybld_yephone_ke1.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yybld_yephone_ke1.png",
-            "size_str": "6.6 KB",
-            "size_bytes": 6770,
-            "mtime": "2026-11-30 21:54:38",
-            "exists": true,
-            "thumb": "thumbs/yybld/b63a599e67b1.png",
-            "source": "entity-file",
-            "stem": "yybld_yephone_ke1",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "facility",
-        "category_name": "店内设备与陈列",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": null
-      },
-      {
         "id": "yybld_saomahe",
         "identifier": "yybld:yybld_saomahe",
         "chinese_name": "扫码盒",
@@ -11705,9 +11651,9 @@
             "file_stem": "yybld_saomahe",
             "file_key": "yybld_saomahe",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_saomahe.json",
-            "size_str": "11.9 KB",
-            "size_bytes": 12235,
-            "mtime": "2026-11-30 21:54:37",
+            "size_str": "3.1 KB",
+            "size_bytes": 3186,
+            "mtime": "2026-12-03 14:22:52",
             "geometry_ids": [
               "geometry.yybld_saomahe"
             ],
@@ -12353,6 +12299,60 @@
         "anim_count": 0,
         "texture_count": 2,
         "icon": "thumbs/yybld/c6cb20a1c749.png"
+      },
+      {
+        "id": "yybld_phone_block_ke4",
+        "identifier": "yybld:yybld_phone_block_ke4",
+        "chinese_name": "椰椰手机（便利店联名壳）",
+        "models": [
+          {
+            "file_name": "yybld_yephone_ke1.geo.json",
+            "file_stem": "yybld_yephone_ke1",
+            "file_key": "yybld_yephone_ke1",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_yephone_ke1.geo.json",
+            "size_str": "42.9 KB",
+            "size_bytes": 43897,
+            "mtime": "2026-11-30 21:54:38",
+            "geometry_ids": [
+              "geometry.yybld_yephone_ke1"
+            ],
+            "kind": "entity",
+            "stem": "yybld_yephone_ke1",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_yephone_ke1",
+            "identifier": "yybld:yybld_yephone_ke1",
+            "path": "textures/entity/yybld_yephone_ke1",
+            "file_name": "yybld_yephone_ke1.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_yephone_ke1.png",
+            "size_str": "6.6 KB",
+            "size_bytes": 6770,
+            "mtime": "2026-11-30 21:54:38",
+            "exists": true,
+            "thumb": "thumbs/yybld/b63a599e67b1.png",
+            "source": "entity-file",
+            "stem": "yybld_yephone_ke1",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "facility",
+        "category_name": "店内设备与陈列",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
       },
       {
         "id": "yybld_shuibei_big",
@@ -17996,43 +17996,6 @@
         "icon": "thumbs/yybld/c5e72acf8d7b.png"
       },
       {
-        "id": "yybld_phone_ke4",
-        "identifier": "yybld:yybld_phone_ke4",
-        "chinese_name": "店长手机（便利店联名壳）",
-        "models": [],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yybld_phone_ke4",
-            "identifier": "yybld:yybld_phone_ke4",
-            "path": "textures/items/yybld_phone_ke4",
-            "file_name": "yybld_phone_ke4.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yybld_phone_ke4.png",
-            "size_str": "927 B",
-            "size_bytes": 927,
-            "mtime": "2026-12-03 12:27:31",
-            "exists": true,
-            "thumb": "thumbs/yybld/3ef764663147.png",
-            "source": "item",
-            "stem": "yybld_phone_ke4",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": false,
-          "block_entity": false,
-          "block": false,
-          "item": true,
-          "food": false
-        },
-        "category": "prop",
-        "category_name": "物品道具",
-        "model_count": 0,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": "thumbs/yybld/3ef764663147.png"
-      },
-      {
         "id": "yybld_fangbianmianchazi",
         "identifier": "yybld:yybld_fangbianmianchazi",
         "chinese_name": "方便面叉子",
@@ -18142,6 +18105,43 @@
         "anim_count": 0,
         "texture_count": 1,
         "icon": "thumbs/yybld/67b28ed8d677.png"
+      },
+      {
+        "id": "yybld_phone_ke4",
+        "identifier": "yybld:yybld_phone_ke4",
+        "chinese_name": "椰椰手机（便利店联名壳）",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_phone_ke4",
+            "identifier": "yybld:yybld_phone_ke4",
+            "path": "textures/items/yybld_phone_ke4",
+            "file_name": "yybld_phone_ke4.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_phone_ke4.png",
+            "size_str": "927 B",
+            "size_bytes": 927,
+            "mtime": "2026-12-03 12:27:31",
+            "exists": true,
+            "thumb": "thumbs/yybld/3ef764663147.png",
+            "source": "item",
+            "stem": "yybld_phone_ke4",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/3ef764663147.png"
       },
       {
         "id": "yybld_qinglijibang",
@@ -23550,119 +23550,6 @@
         "icon": "thumbs/yyzct/dcd8d5e66e5e.png"
       },
       {
-        "id": "yyzct_pidandoufu_1",
-        "identifier": "yyzct:yyzct_pidandoufu_1",
-        "chinese_name": "皮蛋豆腐",
-        "models": [
-          {
-            "file_name": "yyzct_pidandoufu_1.geo.json",
-            "file_stem": "yyzct_pidandoufu_1",
-            "file_key": "yyzct_pidandoufu_1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_pidandoufu_1.geo.json",
-            "size_str": "226.8 KB",
-            "size_bytes": 232220,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_pidandoufu_1"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_pidandoufu_1",
-            "tag": "normal",
-            "group": "block"
-          },
-          {
-            "file_name": "yyzct_pidandoufu_hand.geo.json",
-            "file_stem": "yyzct_pidandoufu_hand",
-            "file_key": "yyzct_pidandoufu_hand",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_pidandoufu_hand.geo.json",
-            "size_str": "252.7 KB",
-            "size_bytes": 258761,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_pidandoufu_hand"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_pidandoufu",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "animations": [
-          {
-            "file_name": "yyzct_pidandoufu_hand.animation.json",
-            "file_stem": "yyzct_pidandoufu_hand",
-            "rel_path": "\\resource_pack\\animations\\yyzct_pidandoufu_hand.animation.json",
-            "size_str": "90.9 KB",
-            "size_bytes": 93105,
-            "mtime": "2026-11-30 21:54:28",
-            "animation_ids": [
-              "animation.yyzct_pidandoufu_hand.first_hold",
-              "animation.yyzct_pidandoufu_hand.first_scale",
-              "animation.yyzct_pidandoufu_hand.idle",
-              "animation.yyzct_pidandoufu_hand.take",
-              "animation.yyzct_pidandoufu_hand.watch",
-              "animation.yyzct_pidandoufu_hand.eat1",
-              "animation.yyzct_pidandoufu_hand.eat2",
-              "animation.yyzct_pidandoufu_hand.eat3",
-              "animation.yyzct_pidandoufu_hand.eat4",
-              "animation.yyzct_pidandoufu_hand.state2",
-              "animation.yyzct_pidandoufu_hand.state3",
-              "animation.yyzct_pidandoufu_hand.state4",
-              "animation.yyzct_pidandoufu_hand.state5"
-            ],
-            "prefix": "animation.yyzct_pidandoufu_hand",
-            "stem": "yyzct_pidandoufu",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "textures": [
-          {
-            "key": "yyzct_pidandoufu_1",
-            "identifier": "yyzct:yyzct_pidandoufu_1",
-            "path": "textures/items/yyzct_pidandoufu_1",
-            "file_name": "yyzct_pidandoufu_1.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_pidandoufu_1.png",
-            "size_str": "4.4 KB",
-            "size_bytes": 4540,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/00b9edb9c822.png",
-            "source": "item",
-            "stem": "yyzct_pidandoufu_1",
-            "group": "item"
-          },
-          {
-            "key": "yyzct_pidandoufu",
-            "identifier": "yyzct:yyzct_pidandoufu",
-            "path": "textures/entity/yyzct_pidandoufu",
-            "file_name": "yyzct_pidandoufu.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_pidandoufu.png",
-            "size_str": "4.2 KB",
-            "size_bytes": 4346,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/bb2ddb1f42bd.png",
-            "source": "entity-file",
-            "stem": "yyzct_pidandoufu",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": true,
-          "food": true
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 2,
-        "anim_count": 1,
-        "texture_count": 2,
-        "icon": "thumbs/yyzct/00b9edb9c822.png"
-      },
-      {
         "id": "yyzct_pidandoufu_4",
         "identifier": "yyzct:yyzct_pidandoufu_4",
         "chinese_name": "皮蛋豆腐",
@@ -23774,6 +23661,119 @@
         "anim_count": 1,
         "texture_count": 2,
         "icon": "thumbs/yyzct/72ac2ee599f0.png"
+      },
+      {
+        "id": "yyzct_pidandoufu_1",
+        "identifier": "yyzct:yyzct_pidandoufu_1",
+        "chinese_name": "皮蛋豆腐",
+        "models": [
+          {
+            "file_name": "yyzct_pidandoufu_1.geo.json",
+            "file_stem": "yyzct_pidandoufu_1",
+            "file_key": "yyzct_pidandoufu_1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_pidandoufu_1.geo.json",
+            "size_str": "226.8 KB",
+            "size_bytes": 232220,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_pidandoufu_1"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_pidandoufu_1",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yyzct_pidandoufu_hand.geo.json",
+            "file_stem": "yyzct_pidandoufu_hand",
+            "file_key": "yyzct_pidandoufu_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_pidandoufu_hand.geo.json",
+            "size_str": "252.7 KB",
+            "size_bytes": 258761,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_pidandoufu_hand"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_pidandoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [
+          {
+            "file_name": "yyzct_pidandoufu_hand.animation.json",
+            "file_stem": "yyzct_pidandoufu_hand",
+            "rel_path": "\\resource_pack\\animations\\yyzct_pidandoufu_hand.animation.json",
+            "size_str": "90.9 KB",
+            "size_bytes": 93105,
+            "mtime": "2026-11-30 21:54:28",
+            "animation_ids": [
+              "animation.yyzct_pidandoufu_hand.first_hold",
+              "animation.yyzct_pidandoufu_hand.first_scale",
+              "animation.yyzct_pidandoufu_hand.idle",
+              "animation.yyzct_pidandoufu_hand.take",
+              "animation.yyzct_pidandoufu_hand.watch",
+              "animation.yyzct_pidandoufu_hand.eat1",
+              "animation.yyzct_pidandoufu_hand.eat2",
+              "animation.yyzct_pidandoufu_hand.eat3",
+              "animation.yyzct_pidandoufu_hand.eat4",
+              "animation.yyzct_pidandoufu_hand.state2",
+              "animation.yyzct_pidandoufu_hand.state3",
+              "animation.yyzct_pidandoufu_hand.state4",
+              "animation.yyzct_pidandoufu_hand.state5"
+            ],
+            "prefix": "animation.yyzct_pidandoufu_hand",
+            "stem": "yyzct_pidandoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "textures": [
+          {
+            "key": "yyzct_pidandoufu_1",
+            "identifier": "yyzct:yyzct_pidandoufu_1",
+            "path": "textures/items/yyzct_pidandoufu_1",
+            "file_name": "yyzct_pidandoufu_1.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_pidandoufu_1.png",
+            "size_str": "4.4 KB",
+            "size_bytes": 4540,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/00b9edb9c822.png",
+            "source": "item",
+            "stem": "yyzct_pidandoufu_1",
+            "group": "item"
+          },
+          {
+            "key": "yyzct_pidandoufu",
+            "identifier": "yyzct:yyzct_pidandoufu",
+            "path": "textures/entity/yyzct_pidandoufu",
+            "file_name": "yyzct_pidandoufu.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_pidandoufu.png",
+            "size_str": "4.2 KB",
+            "size_bytes": 4346,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/bb2ddb1f42bd.png",
+            "source": "entity-file",
+            "stem": "yyzct_pidandoufu",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": true,
+          "food": true
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 2,
+        "anim_count": 1,
+        "texture_count": 2,
+        "icon": "thumbs/yyzct/00b9edb9c822.png"
       },
       {
         "id": "yyzct_pidandoufu_3",
@@ -24115,8 +24115,8 @@
         "icon": "thumbs/yyzct/e9a81a163e0c.png"
       },
       {
-        "id": "yyzct_guobaorou_4",
-        "identifier": "yyzct:yyzct_guobaorou_4",
+        "id": "yyzct_guobaorou_1",
+        "identifier": "yyzct:yyzct_guobaorou_1",
         "chinese_name": "锅包肉",
         "models": [
           {
@@ -24183,18 +24183,18 @@
         ],
         "textures": [
           {
-            "key": "yyzct_guobaorou_4",
-            "identifier": "yyzct:yyzct_guobaorou_4",
-            "path": "textures/items/yyzct_guobaorou_4",
-            "file_name": "yyzct_guobaorou_4.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_guobaorou_4.png",
-            "size_str": "4.7 KB",
-            "size_bytes": 4762,
+            "key": "yyzct_guobaorou_1",
+            "identifier": "yyzct:yyzct_guobaorou_1",
+            "path": "textures/items/yyzct_guobaorou_1",
+            "file_name": "yyzct_guobaorou_1.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_guobaorou_1.png",
+            "size_str": "6.4 KB",
+            "size_bytes": 6538,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/80d8d81c8964.png",
+            "thumb": "thumbs/yyzct/23dc6a5b8d00.png",
             "source": "item",
-            "stem": "yyzct_guobaorou_4",
+            "stem": "yyzct_guobaorou_1",
             "group": "item"
           },
           {
@@ -24225,7 +24225,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/80d8d81c8964.png"
+        "icon": "thumbs/yyzct/23dc6a5b8d00.png"
       },
       {
         "id": "yyzct_guobaorou_2",
@@ -24341,8 +24341,8 @@
         "icon": "thumbs/yyzct/a19ccfd5adb5.png"
       },
       {
-        "id": "yyzct_guobaorou_1",
-        "identifier": "yyzct:yyzct_guobaorou_1",
+        "id": "yyzct_guobaorou_4",
+        "identifier": "yyzct:yyzct_guobaorou_4",
         "chinese_name": "锅包肉",
         "models": [
           {
@@ -24409,18 +24409,18 @@
         ],
         "textures": [
           {
-            "key": "yyzct_guobaorou_1",
-            "identifier": "yyzct:yyzct_guobaorou_1",
-            "path": "textures/items/yyzct_guobaorou_1",
-            "file_name": "yyzct_guobaorou_1.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_guobaorou_1.png",
-            "size_str": "6.4 KB",
-            "size_bytes": 6538,
+            "key": "yyzct_guobaorou_4",
+            "identifier": "yyzct:yyzct_guobaorou_4",
+            "path": "textures/items/yyzct_guobaorou_4",
+            "file_name": "yyzct_guobaorou_4.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_guobaorou_4.png",
+            "size_str": "4.7 KB",
+            "size_bytes": 4762,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/23dc6a5b8d00.png",
+            "thumb": "thumbs/yyzct/80d8d81c8964.png",
             "source": "item",
-            "stem": "yyzct_guobaorou_1",
+            "stem": "yyzct_guobaorou_4",
             "group": "item"
           },
           {
@@ -24451,7 +24451,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/23dc6a5b8d00.png"
+        "icon": "thumbs/yyzct/80d8d81c8964.png"
       },
       {
         "id": "yyzct_xianroubaozi_4",
@@ -24680,119 +24680,6 @@
         "icon": "thumbs/yyzct/dcd8d5e66e5e.png"
       },
       {
-        "id": "yyzct_xianroubaozi_3",
-        "identifier": "yyzct:yyzct_xianroubaozi_3",
-        "chinese_name": "鲜肉包子",
-        "models": [
-          {
-            "file_name": "yyzct_xianroubaozi_1.geo.json",
-            "file_stem": "yyzct_xianroubaozi_1",
-            "file_key": "yyzct_xianroubaozi_1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_1.geo.json",
-            "size_str": "638.5 KB",
-            "size_bytes": 653801,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_xianroubaozi_1"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_xianroubaozi_1",
-            "tag": "normal",
-            "group": "block"
-          },
-          {
-            "file_name": "yyzct_xianroubaozi_hand.geo.json",
-            "file_stem": "yyzct_xianroubaozi_hand",
-            "file_key": "yyzct_xianroubaozi_hand",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_hand.geo.json",
-            "size_str": "134.3 KB",
-            "size_bytes": 137536,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_xianroubaozi_hand"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_xianroubaozi",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "animations": [
-          {
-            "file_name": "yyzct_xianroubaozi_hand.animation.json",
-            "file_stem": "yyzct_xianroubaozi_hand",
-            "rel_path": "\\resource_pack\\animations\\yyzct_xianroubaozi_hand.animation.json",
-            "size_str": "28.4 KB",
-            "size_bytes": 29071,
-            "mtime": "2026-11-30 21:54:28",
-            "animation_ids": [
-              "animation.yyzct_xianroubaozi_hand.first_hold",
-              "animation.yyzct_xianroubaozi_hand.first_scale",
-              "animation.yyzct_xianroubaozi_hand.idle",
-              "animation.yyzct_xianroubaozi_hand.take",
-              "animation.yyzct_xianroubaozi_hand.watch",
-              "animation.yyzct_xianroubaozi_hand.eat1",
-              "animation.yyzct_xianroubaozi_hand.eat2",
-              "animation.yyzct_xianroubaozi_hand.eat3",
-              "animation.yyzct_xianroubaozi_hand.eat4",
-              "animation.yyzct_xianroubaozi_hand.state2",
-              "animation.yyzct_xianroubaozi_hand.state3",
-              "animation.yyzct_xianroubaozi_hand.state4",
-              "animation.yyzct_xianroubaozi_hand.state5"
-            ],
-            "prefix": "animation.yyzct_xianroubaozi_hand",
-            "stem": "yyzct_xianroubaozi",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "textures": [
-          {
-            "key": "yyzct_xianroubaozi_3",
-            "identifier": "yyzct:yyzct_xianroubaozi_3",
-            "path": "textures/items/yyzct_xianroubaozi_3",
-            "file_name": "yyzct_xianroubaozi_3.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_xianroubaozi_3.png",
-            "size_str": "5.1 KB",
-            "size_bytes": 5200,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/0c8ad5198f19.png",
-            "source": "item",
-            "stem": "yyzct_xianroubaozi_3",
-            "group": "item"
-          },
-          {
-            "key": "yyzct_xianroubaozi",
-            "identifier": "yyzct:yyzct_xianroubaozi",
-            "path": "textures/entity/yyzct_xianroubaozi",
-            "file_name": "yyzct_xianroubaozi.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_xianroubaozi.png",
-            "size_str": "4.9 KB",
-            "size_bytes": 4985,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/bf7f434f4c95.png",
-            "source": "entity-file",
-            "stem": "yyzct_xianroubaozi",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": true,
-          "food": true
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 2,
-        "anim_count": 1,
-        "texture_count": 2,
-        "icon": "thumbs/yyzct/0c8ad5198f19.png"
-      },
-      {
         "id": "yyzct_xianroubaozi_2",
         "identifier": "yyzct:yyzct_xianroubaozi_2",
         "chinese_name": "鲜肉包子",
@@ -24906,101 +24793,101 @@
         "icon": "thumbs/yyzct/820da11dd194.png"
       },
       {
-        "id": "yyzct_mapodoufu_2",
-        "identifier": "yyzct:yyzct_mapodoufu_2",
-        "chinese_name": "麻婆豆腐",
+        "id": "yyzct_xianroubaozi_3",
+        "identifier": "yyzct:yyzct_xianroubaozi_3",
+        "chinese_name": "鲜肉包子",
         "models": [
           {
-            "file_name": "yyzct_mapodoufu_1.geo.json",
-            "file_stem": "yyzct_mapodoufu_1",
-            "file_key": "yyzct_mapodoufu_1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_1.geo.json",
-            "size_str": "136.9 KB",
-            "size_bytes": 140158,
+            "file_name": "yyzct_xianroubaozi_1.geo.json",
+            "file_stem": "yyzct_xianroubaozi_1",
+            "file_key": "yyzct_xianroubaozi_1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_1.geo.json",
+            "size_str": "638.5 KB",
+            "size_bytes": 653801,
             "mtime": "2026-11-30 21:54:28",
             "geometry_ids": [
-              "geometry.yyzct_mapodoufu_1"
+              "geometry.yyzct_xianroubaozi_1"
             ],
             "kind": "entity",
-            "stem": "yyzct_mapodoufu_1",
+            "stem": "yyzct_xianroubaozi_1",
             "tag": "normal",
             "group": "block"
           },
           {
-            "file_name": "yyzct_mapodoufu_hand.geo.json",
-            "file_stem": "yyzct_mapodoufu_hand",
-            "file_key": "yyzct_mapodoufu_hand",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_hand.geo.json",
-            "size_str": "26.8 KB",
-            "size_bytes": 27429,
+            "file_name": "yyzct_xianroubaozi_hand.geo.json",
+            "file_stem": "yyzct_xianroubaozi_hand",
+            "file_key": "yyzct_xianroubaozi_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_hand.geo.json",
+            "size_str": "134.3 KB",
+            "size_bytes": 137536,
             "mtime": "2026-11-30 21:54:28",
             "geometry_ids": [
-              "geometry.yyzct_mapodoufu_hand"
+              "geometry.yyzct_xianroubaozi_hand"
             ],
             "kind": "entity",
-            "stem": "yyzct_mapodoufu",
+            "stem": "yyzct_xianroubaozi",
             "tag": "hand",
             "group": "hand"
           }
         ],
         "animations": [
           {
-            "file_name": "yyzct_mapodoufu_hand.animation.json",
-            "file_stem": "yyzct_mapodoufu_hand",
-            "rel_path": "\\resource_pack\\animations\\yyzct_mapodoufu_hand.animation.json",
-            "size_str": "30.2 KB",
-            "size_bytes": 30878,
+            "file_name": "yyzct_xianroubaozi_hand.animation.json",
+            "file_stem": "yyzct_xianroubaozi_hand",
+            "rel_path": "\\resource_pack\\animations\\yyzct_xianroubaozi_hand.animation.json",
+            "size_str": "28.4 KB",
+            "size_bytes": 29071,
             "mtime": "2026-11-30 21:54:28",
             "animation_ids": [
-              "animation.yyzct_mapodoufu_hand.first_hold",
-              "animation.yyzct_mapodoufu_hand.first_scale",
-              "animation.yyzct_mapodoufu_hand.idle",
-              "animation.yyzct_mapodoufu_hand.take",
-              "animation.yyzct_mapodoufu_hand.watch",
-              "animation.yyzct_mapodoufu_hand.eat1",
-              "animation.yyzct_mapodoufu_hand.eat2",
-              "animation.yyzct_mapodoufu_hand.eat3",
-              "animation.yyzct_mapodoufu_hand.eat4",
-              "animation.yyzct_mapodoufu_hand.state2",
-              "animation.yyzct_mapodoufu_hand.state3",
-              "animation.yyzct_mapodoufu_hand.state4",
-              "animation.yyzct_mapodoufu_hand.state5"
+              "animation.yyzct_xianroubaozi_hand.first_hold",
+              "animation.yyzct_xianroubaozi_hand.first_scale",
+              "animation.yyzct_xianroubaozi_hand.idle",
+              "animation.yyzct_xianroubaozi_hand.take",
+              "animation.yyzct_xianroubaozi_hand.watch",
+              "animation.yyzct_xianroubaozi_hand.eat1",
+              "animation.yyzct_xianroubaozi_hand.eat2",
+              "animation.yyzct_xianroubaozi_hand.eat3",
+              "animation.yyzct_xianroubaozi_hand.eat4",
+              "animation.yyzct_xianroubaozi_hand.state2",
+              "animation.yyzct_xianroubaozi_hand.state3",
+              "animation.yyzct_xianroubaozi_hand.state4",
+              "animation.yyzct_xianroubaozi_hand.state5"
             ],
-            "prefix": "animation.yyzct_mapodoufu_hand",
-            "stem": "yyzct_mapodoufu",
+            "prefix": "animation.yyzct_xianroubaozi_hand",
+            "stem": "yyzct_xianroubaozi",
             "tag": "hand",
             "group": "hand"
           }
         ],
         "textures": [
           {
-            "key": "yyzct_mapodoufu_2",
-            "identifier": "yyzct:yyzct_mapodoufu_2",
-            "path": "textures/items/yyzct_mapodoufu_2",
-            "file_name": "yyzct_mapodoufu_2.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_2.png",
+            "key": "yyzct_xianroubaozi_3",
+            "identifier": "yyzct:yyzct_xianroubaozi_3",
+            "path": "textures/items/yyzct_xianroubaozi_3",
+            "file_name": "yyzct_xianroubaozi_3.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_xianroubaozi_3.png",
             "size_str": "5.1 KB",
-            "size_bytes": 5256,
+            "size_bytes": 5200,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/7718b2cc46a1.png",
+            "thumb": "thumbs/yyzct/0c8ad5198f19.png",
             "source": "item",
-            "stem": "yyzct_mapodoufu_2",
+            "stem": "yyzct_xianroubaozi_3",
             "group": "item"
           },
           {
-            "key": "yyzct_mapodoufu",
-            "identifier": "yyzct:yyzct_mapodoufu",
-            "path": "textures/entity/yyzct_mapodoufu",
-            "file_name": "yyzct_mapodoufu.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_mapodoufu.png",
-            "size_str": "4.7 KB",
-            "size_bytes": 4815,
+            "key": "yyzct_xianroubaozi",
+            "identifier": "yyzct:yyzct_xianroubaozi",
+            "path": "textures/entity/yyzct_xianroubaozi",
+            "file_name": "yyzct_xianroubaozi.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_xianroubaozi.png",
+            "size_str": "4.9 KB",
+            "size_bytes": 4985,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/12fb67b4b5f6.png",
+            "thumb": "thumbs/yyzct/bf7f434f4c95.png",
             "source": "entity-file",
-            "stem": "yyzct_mapodoufu",
+            "stem": "yyzct_xianroubaozi",
             "group": "hand"
           }
         ],
@@ -25016,120 +24903,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/7718b2cc46a1.png"
-      },
-      {
-        "id": "yyzct_mapodoufu_4",
-        "identifier": "yyzct:yyzct_mapodoufu_4",
-        "chinese_name": "麻婆豆腐",
-        "models": [
-          {
-            "file_name": "yyzct_mapodoufu_1.geo.json",
-            "file_stem": "yyzct_mapodoufu_1",
-            "file_key": "yyzct_mapodoufu_1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_1.geo.json",
-            "size_str": "136.9 KB",
-            "size_bytes": 140158,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_mapodoufu_1"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_mapodoufu_1",
-            "tag": "normal",
-            "group": "block"
-          },
-          {
-            "file_name": "yyzct_mapodoufu_hand.geo.json",
-            "file_stem": "yyzct_mapodoufu_hand",
-            "file_key": "yyzct_mapodoufu_hand",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_hand.geo.json",
-            "size_str": "26.8 KB",
-            "size_bytes": 27429,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_mapodoufu_hand"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_mapodoufu",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "animations": [
-          {
-            "file_name": "yyzct_mapodoufu_hand.animation.json",
-            "file_stem": "yyzct_mapodoufu_hand",
-            "rel_path": "\\resource_pack\\animations\\yyzct_mapodoufu_hand.animation.json",
-            "size_str": "30.2 KB",
-            "size_bytes": 30878,
-            "mtime": "2026-11-30 21:54:28",
-            "animation_ids": [
-              "animation.yyzct_mapodoufu_hand.first_hold",
-              "animation.yyzct_mapodoufu_hand.first_scale",
-              "animation.yyzct_mapodoufu_hand.idle",
-              "animation.yyzct_mapodoufu_hand.take",
-              "animation.yyzct_mapodoufu_hand.watch",
-              "animation.yyzct_mapodoufu_hand.eat1",
-              "animation.yyzct_mapodoufu_hand.eat2",
-              "animation.yyzct_mapodoufu_hand.eat3",
-              "animation.yyzct_mapodoufu_hand.eat4",
-              "animation.yyzct_mapodoufu_hand.state2",
-              "animation.yyzct_mapodoufu_hand.state3",
-              "animation.yyzct_mapodoufu_hand.state4",
-              "animation.yyzct_mapodoufu_hand.state5"
-            ],
-            "prefix": "animation.yyzct_mapodoufu_hand",
-            "stem": "yyzct_mapodoufu",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "textures": [
-          {
-            "key": "yyzct_mapodoufu_4",
-            "identifier": "yyzct:yyzct_mapodoufu_4",
-            "path": "textures/items/yyzct_mapodoufu_4",
-            "file_name": "yyzct_mapodoufu_4.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_4.png",
-            "size_str": "5.0 KB",
-            "size_bytes": 5161,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/02ad8d428f4b.png",
-            "source": "item",
-            "stem": "yyzct_mapodoufu_4",
-            "group": "item"
-          },
-          {
-            "key": "yyzct_mapodoufu",
-            "identifier": "yyzct:yyzct_mapodoufu",
-            "path": "textures/entity/yyzct_mapodoufu",
-            "file_name": "yyzct_mapodoufu.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_mapodoufu.png",
-            "size_str": "4.7 KB",
-            "size_bytes": 4815,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/12fb67b4b5f6.png",
-            "source": "entity-file",
-            "stem": "yyzct_mapodoufu",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": true,
-          "food": true
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 2,
-        "anim_count": 1,
-        "texture_count": 2,
-        "icon": "thumbs/yyzct/02ad8d428f4b.png"
+        "icon": "thumbs/yyzct/0c8ad5198f19.png"
       },
       {
         "id": "yyzct_mapodoufu_1",
@@ -25245,6 +25019,119 @@
         "icon": "thumbs/yyzct/b83c1fa8c51d.png"
       },
       {
+        "id": "yyzct_mapodoufu_4",
+        "identifier": "yyzct:yyzct_mapodoufu_4",
+        "chinese_name": "麻婆豆腐",
+        "models": [
+          {
+            "file_name": "yyzct_mapodoufu_1.geo.json",
+            "file_stem": "yyzct_mapodoufu_1",
+            "file_key": "yyzct_mapodoufu_1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_1.geo.json",
+            "size_str": "136.9 KB",
+            "size_bytes": 140158,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_mapodoufu_1"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_mapodoufu_1",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yyzct_mapodoufu_hand.geo.json",
+            "file_stem": "yyzct_mapodoufu_hand",
+            "file_key": "yyzct_mapodoufu_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_hand.geo.json",
+            "size_str": "26.8 KB",
+            "size_bytes": 27429,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_mapodoufu_hand"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_mapodoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [
+          {
+            "file_name": "yyzct_mapodoufu_hand.animation.json",
+            "file_stem": "yyzct_mapodoufu_hand",
+            "rel_path": "\\resource_pack\\animations\\yyzct_mapodoufu_hand.animation.json",
+            "size_str": "30.2 KB",
+            "size_bytes": 30878,
+            "mtime": "2026-11-30 21:54:28",
+            "animation_ids": [
+              "animation.yyzct_mapodoufu_hand.first_hold",
+              "animation.yyzct_mapodoufu_hand.first_scale",
+              "animation.yyzct_mapodoufu_hand.idle",
+              "animation.yyzct_mapodoufu_hand.take",
+              "animation.yyzct_mapodoufu_hand.watch",
+              "animation.yyzct_mapodoufu_hand.eat1",
+              "animation.yyzct_mapodoufu_hand.eat2",
+              "animation.yyzct_mapodoufu_hand.eat3",
+              "animation.yyzct_mapodoufu_hand.eat4",
+              "animation.yyzct_mapodoufu_hand.state2",
+              "animation.yyzct_mapodoufu_hand.state3",
+              "animation.yyzct_mapodoufu_hand.state4",
+              "animation.yyzct_mapodoufu_hand.state5"
+            ],
+            "prefix": "animation.yyzct_mapodoufu_hand",
+            "stem": "yyzct_mapodoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "textures": [
+          {
+            "key": "yyzct_mapodoufu_4",
+            "identifier": "yyzct:yyzct_mapodoufu_4",
+            "path": "textures/items/yyzct_mapodoufu_4",
+            "file_name": "yyzct_mapodoufu_4.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_4.png",
+            "size_str": "5.0 KB",
+            "size_bytes": 5161,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/02ad8d428f4b.png",
+            "source": "item",
+            "stem": "yyzct_mapodoufu_4",
+            "group": "item"
+          },
+          {
+            "key": "yyzct_mapodoufu",
+            "identifier": "yyzct:yyzct_mapodoufu",
+            "path": "textures/entity/yyzct_mapodoufu",
+            "file_name": "yyzct_mapodoufu.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_mapodoufu.png",
+            "size_str": "4.7 KB",
+            "size_bytes": 4815,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/12fb67b4b5f6.png",
+            "source": "entity-file",
+            "stem": "yyzct_mapodoufu",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": true,
+          "food": true
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 2,
+        "anim_count": 1,
+        "texture_count": 2,
+        "icon": "thumbs/yyzct/02ad8d428f4b.png"
+      },
+      {
         "id": "yyzct_mapodoufu_3",
         "identifier": "yyzct:yyzct_mapodoufu_3",
         "chinese_name": "麻婆豆腐",
@@ -25356,6 +25243,257 @@
         "anim_count": 1,
         "texture_count": 2,
         "icon": "thumbs/yyzct/a8afd5796a97.png"
+      },
+      {
+        "id": "yyzct_mapodoufu_2",
+        "identifier": "yyzct:yyzct_mapodoufu_2",
+        "chinese_name": "麻婆豆腐",
+        "models": [
+          {
+            "file_name": "yyzct_mapodoufu_1.geo.json",
+            "file_stem": "yyzct_mapodoufu_1",
+            "file_key": "yyzct_mapodoufu_1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_1.geo.json",
+            "size_str": "136.9 KB",
+            "size_bytes": 140158,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_mapodoufu_1"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_mapodoufu_1",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yyzct_mapodoufu_hand.geo.json",
+            "file_stem": "yyzct_mapodoufu_hand",
+            "file_key": "yyzct_mapodoufu_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_mapodoufu_hand.geo.json",
+            "size_str": "26.8 KB",
+            "size_bytes": 27429,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_mapodoufu_hand"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_mapodoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [
+          {
+            "file_name": "yyzct_mapodoufu_hand.animation.json",
+            "file_stem": "yyzct_mapodoufu_hand",
+            "rel_path": "\\resource_pack\\animations\\yyzct_mapodoufu_hand.animation.json",
+            "size_str": "30.2 KB",
+            "size_bytes": 30878,
+            "mtime": "2026-11-30 21:54:28",
+            "animation_ids": [
+              "animation.yyzct_mapodoufu_hand.first_hold",
+              "animation.yyzct_mapodoufu_hand.first_scale",
+              "animation.yyzct_mapodoufu_hand.idle",
+              "animation.yyzct_mapodoufu_hand.take",
+              "animation.yyzct_mapodoufu_hand.watch",
+              "animation.yyzct_mapodoufu_hand.eat1",
+              "animation.yyzct_mapodoufu_hand.eat2",
+              "animation.yyzct_mapodoufu_hand.eat3",
+              "animation.yyzct_mapodoufu_hand.eat4",
+              "animation.yyzct_mapodoufu_hand.state2",
+              "animation.yyzct_mapodoufu_hand.state3",
+              "animation.yyzct_mapodoufu_hand.state4",
+              "animation.yyzct_mapodoufu_hand.state5"
+            ],
+            "prefix": "animation.yyzct_mapodoufu_hand",
+            "stem": "yyzct_mapodoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "textures": [
+          {
+            "key": "yyzct_mapodoufu_2",
+            "identifier": "yyzct:yyzct_mapodoufu_2",
+            "path": "textures/items/yyzct_mapodoufu_2",
+            "file_name": "yyzct_mapodoufu_2.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_2.png",
+            "size_str": "5.1 KB",
+            "size_bytes": 5256,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/7718b2cc46a1.png",
+            "source": "item",
+            "stem": "yyzct_mapodoufu_2",
+            "group": "item"
+          },
+          {
+            "key": "yyzct_mapodoufu",
+            "identifier": "yyzct:yyzct_mapodoufu",
+            "path": "textures/entity/yyzct_mapodoufu",
+            "file_name": "yyzct_mapodoufu.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_mapodoufu.png",
+            "size_str": "4.7 KB",
+            "size_bytes": 4815,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/12fb67b4b5f6.png",
+            "source": "entity-file",
+            "stem": "yyzct_mapodoufu",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": true,
+          "food": true
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 2,
+        "anim_count": 1,
+        "texture_count": 2,
+        "icon": "thumbs/yyzct/7718b2cc46a1.png"
+      },
+      {
+        "id": "yyzct_atm_down",
+        "identifier": "yyzct:yyzct_atm_down",
+        "chinese_name": "ATM机",
+        "models": [
+          {
+            "file_name": "yyzct_atm_down.geo.json",
+            "file_stem": "yyzct_atm_down",
+            "file_key": "yyzct_atm_down",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_atm_down.geo.json",
+            "size_str": "1.7 KB",
+            "size_bytes": 1733,
+            "mtime": "2026-12-01 08:08:08",
+            "geometry_ids": [
+              "geometry.yyzct_atm_down"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_atm_down",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yyzct_atm",
+            "identifier": "yyzct:yyzct_atm_down",
+            "path": "textures/items/yyzct_atm",
+            "file_name": "yyzct_atm.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_atm.png",
+            "size_str": "5.6 KB",
+            "size_bytes": 5742,
+            "mtime": "2026-12-01 08:08:08",
+            "exists": true,
+            "thumb": "thumbs/yyzct/2a1be5f09cd3.png",
+            "source": "item",
+            "stem": "yyzct_atm_down",
+            "group": "item"
+          },
+          {
+            "key": "yyzct_atm",
+            "identifier": "yyzct:yyzct_atm",
+            "path": "textures/entity/yyzct_atm",
+            "file_name": "yyzct_atm.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_atm.png",
+            "size_str": "1.3 KB",
+            "size_bytes": 1315,
+            "mtime": "2026-12-01 08:08:08",
+            "exists": true,
+            "thumb": "thumbs/yyzct/46f304b439b0.png",
+            "source": "entity-file",
+            "stem": "yyzct_atm",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yyzct/2a1be5f09cd3.png"
+      },
+      {
+        "id": "yyzct_atm_up",
+        "identifier": "yyzct:yyzct_atm_up",
+        "chinese_name": "ATM机（上半）",
+        "models": [
+          {
+            "file_name": "yyzct_atm_up.geo.json",
+            "file_stem": "yyzct_atm_up",
+            "file_key": "yyzct_atm_up",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_atm_up.geo.json",
+            "size_str": "8.5 KB",
+            "size_bytes": 8721,
+            "mtime": "2026-12-01 08:08:08",
+            "geometry_ids": [
+              "geometry.yyzct_atm_up"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_atm_up",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yyzct_atm",
+            "identifier": "yyzct:yyzct_atm_down",
+            "path": "textures/items/yyzct_atm",
+            "file_name": "yyzct_atm.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_atm.png",
+            "size_str": "5.6 KB",
+            "size_bytes": 5742,
+            "mtime": "2026-12-01 08:08:08",
+            "exists": true,
+            "thumb": "thumbs/yyzct/2a1be5f09cd3.png",
+            "source": "item",
+            "stem": "yyzct_atm_down",
+            "group": "item"
+          },
+          {
+            "key": "yyzct_atm",
+            "identifier": "yyzct:yyzct_atm",
+            "path": "textures/entity/yyzct_atm",
+            "file_name": "yyzct_atm.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_atm.png",
+            "size_str": "1.3 KB",
+            "size_bytes": 1315,
+            "mtime": "2026-12-01 08:08:08",
+            "exists": true,
+            "thumb": "thumbs/yyzct/46f304b439b0.png",
+            "source": "entity-file",
+            "stem": "yyzct_atm",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": null
       },
       {
         "id": "yyzct_bideng_wood_dark_open",
@@ -26270,60 +26408,6 @@
         "icon": "thumbs/yyzct/e116e6533847.png"
       },
       {
-        "id": "yyzct_phone_block_ke3",
-        "identifier": "yyzct:yyzct_phone_block_ke3",
-        "chinese_name": "店长手机（中餐厅联名壳）",
-        "models": [
-          {
-            "file_name": "yyzct_yephone_ke1.geo.json",
-            "file_stem": "yyzct_yephone_ke1",
-            "file_key": "yyzct_yephone_ke1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_yephone_ke1.geo.json",
-            "size_str": "42.9 KB",
-            "size_bytes": 43893,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_yephone_ke1"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_yephone_ke1",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yyzct_yephone_ke1",
-            "identifier": "yyzct:yyzct_yephone_ke1",
-            "path": "textures/entity/yyzct_yephone_ke1",
-            "file_name": "yyzct_yephone_ke1.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_yephone_ke1.png",
-            "size_str": "11.3 KB",
-            "size_bytes": 11558,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/ad96061fa4a6.png",
-            "source": "entity-file",
-            "stem": "yyzct_yephone_ke1",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": null
-      },
-      {
         "id": "yyzct_scan_box",
         "identifier": "yyzct:yyzct_scan_box",
         "chinese_name": "扫码盒",
@@ -26333,9 +26417,9 @@
             "file_stem": "yyzct_scan_box",
             "file_key": "yyzct_scan_box",
             "rel_path": "\\resource_pack\\models\\entity\\yyzct_scan_box.json",
-            "size_str": "20.6 KB",
-            "size_bytes": 21124,
-            "mtime": "2026-11-30 21:54:28",
+            "size_str": "3.1 KB",
+            "size_bytes": 3169,
+            "mtime": "2026-12-03 14:24:00",
             "geometry_ids": [
               "geometry.yyzct_scan_box"
             ],
@@ -26983,6 +27067,60 @@
         "icon": null
       },
       {
+        "id": "yyzct_phone_block_ke3",
+        "identifier": "yyzct:yyzct_phone_block_ke3",
+        "chinese_name": "椰椰手机（中餐厅联名壳）",
+        "models": [
+          {
+            "file_name": "yyzct_yephone_ke1.geo.json",
+            "file_stem": "yyzct_yephone_ke1",
+            "file_key": "yyzct_yephone_ke1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_yephone_ke1.geo.json",
+            "size_str": "42.9 KB",
+            "size_bytes": 43893,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_yephone_ke1"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_yephone_ke1",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yyzct_yephone_ke1",
+            "identifier": "yyzct:yyzct_yephone_ke1",
+            "path": "textures/entity/yyzct_yephone_ke1",
+            "file_name": "yyzct_yephone_ke1.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_yephone_ke1.png",
+            "size_str": "11.3 KB",
+            "size_bytes": 11558,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/ad96061fa4a6.png",
+            "source": "entity-file",
+            "stem": "yyzct_yephone_ke1",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
         "id": "yyzct_pidandoufu_5",
         "identifier": "yyzct:yyzct_pidandoufu_5",
         "chinese_name": "皮蛋豆腐",
@@ -27119,144 +27257,6 @@
         "anim_count": 0,
         "texture_count": 2,
         "icon": "thumbs/yyzct/f1e1dc76a129.png"
-      },
-      {
-        "id": "yyzct_atm_down",
-        "identifier": "yyzct:yyzct_atm_down",
-        "chinese_name": "钱庄柜台",
-        "models": [
-          {
-            "file_name": "yyzct_atm_down.geo.json",
-            "file_stem": "yyzct_atm_down",
-            "file_key": "yyzct_atm_down",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_atm_down.geo.json",
-            "size_str": "1.7 KB",
-            "size_bytes": 1733,
-            "mtime": "2026-12-01 08:08:08",
-            "geometry_ids": [
-              "geometry.yyzct_atm_down"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_atm_down",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yyzct_atm",
-            "identifier": "yyzct:yyzct_atm_down",
-            "path": "textures/items/yyzct_atm",
-            "file_name": "yyzct_atm.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_atm.png",
-            "size_str": "5.6 KB",
-            "size_bytes": 5742,
-            "mtime": "2026-12-01 08:08:08",
-            "exists": true,
-            "thumb": "thumbs/yyzct/2a1be5f09cd3.png",
-            "source": "item",
-            "stem": "yyzct_atm_down",
-            "group": "item"
-          },
-          {
-            "key": "yyzct_atm",
-            "identifier": "yyzct:yyzct_atm",
-            "path": "textures/entity/yyzct_atm",
-            "file_name": "yyzct_atm.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_atm.png",
-            "size_str": "1.3 KB",
-            "size_bytes": 1315,
-            "mtime": "2026-12-01 08:08:08",
-            "exists": true,
-            "thumb": "thumbs/yyzct/46f304b439b0.png",
-            "source": "entity-file",
-            "stem": "yyzct_atm",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 2,
-        "icon": "thumbs/yyzct/2a1be5f09cd3.png"
-      },
-      {
-        "id": "yyzct_atm_up",
-        "identifier": "yyzct:yyzct_atm_up",
-        "chinese_name": "钱庄柜台（上半）",
-        "models": [
-          {
-            "file_name": "yyzct_atm_up.geo.json",
-            "file_stem": "yyzct_atm_up",
-            "file_key": "yyzct_atm_up",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_atm_up.geo.json",
-            "size_str": "8.5 KB",
-            "size_bytes": 8721,
-            "mtime": "2026-12-01 08:08:08",
-            "geometry_ids": [
-              "geometry.yyzct_atm_up"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_atm_up",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yyzct_atm",
-            "identifier": "yyzct:yyzct_atm_down",
-            "path": "textures/items/yyzct_atm",
-            "file_name": "yyzct_atm.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_atm.png",
-            "size_str": "5.6 KB",
-            "size_bytes": 5742,
-            "mtime": "2026-12-01 08:08:08",
-            "exists": true,
-            "thumb": "thumbs/yyzct/2a1be5f09cd3.png",
-            "source": "item",
-            "stem": "yyzct_atm_down",
-            "group": "item"
-          },
-          {
-            "key": "yyzct_atm",
-            "identifier": "yyzct:yyzct_atm",
-            "path": "textures/entity/yyzct_atm",
-            "file_name": "yyzct_atm.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_atm.png",
-            "size_str": "1.3 KB",
-            "size_bytes": 1315,
-            "mtime": "2026-12-01 08:08:08",
-            "exists": true,
-            "thumb": "thumbs/yyzct/46f304b439b0.png",
-            "source": "entity-file",
-            "stem": "yyzct_atm",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 2,
-        "icon": null
       },
       {
         "id": "yyzct_guobaorou_5",
@@ -27863,43 +27863,6 @@
         "icon": null
       },
       {
-        "id": "yyzct_phone_ke3",
-        "identifier": "yyzct:yyzct_phone_ke3",
-        "chinese_name": "店长手机（中餐厅联名壳）",
-        "models": [],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yyzct_phone_ke3",
-            "identifier": "yyzct:yyzct_phone_ke3",
-            "path": "textures/items/yyzct_phone_ke3",
-            "file_name": "yyzct_phone_ke3.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_phone_ke3.png",
-            "size_str": "986 B",
-            "size_bytes": 986,
-            "mtime": "2026-12-03 12:27:31",
-            "exists": true,
-            "thumb": "thumbs/yyzct/bdaead7b931c.png",
-            "source": "item",
-            "stem": "yyzct_phone_ke3",
-            "group": "item"
-          }
-        ],
-        "definitions": {
-          "client_entity": false,
-          "block_entity": false,
-          "block": false,
-          "item": true,
-          "food": false
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 0,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": "thumbs/yyzct/bdaead7b931c.png"
-      },
-      {
         "id": "yyzct_dengxiang_wood_light",
         "identifier": "yyzct:yyzct_dengxiang_wood_light",
         "chinese_name": "木灯箱（浅色）",
@@ -28098,6 +28061,43 @@
         "anim_count": 0,
         "texture_count": 2,
         "icon": "thumbs/yyzct/67b28ed8d677.png"
+      },
+      {
+        "id": "yyzct_phone_ke3",
+        "identifier": "yyzct:yyzct_phone_ke3",
+        "chinese_name": "椰椰手机（中餐厅联名壳）",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yyzct_phone_ke3",
+            "identifier": "yyzct:yyzct_phone_ke3",
+            "path": "textures/items/yyzct_phone_ke3",
+            "file_name": "yyzct_phone_ke3.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_phone_ke3.png",
+            "size_str": "986 B",
+            "size_bytes": 986,
+            "mtime": "2026-12-03 12:27:31",
+            "exists": true,
+            "thumb": "thumbs/yyzct/bdaead7b931c.png",
+            "source": "item",
+            "stem": "yyzct_phone_ke3",
+            "group": "item"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yyzct/bdaead7b931c.png"
       }
     ],
     "yycore": [
@@ -28326,9 +28326,9 @@
             "file_name": "yycore_yephone_hand.animation.json",
             "file_stem": "yycore_yephone_hand",
             "rel_path": "\\resource_pack\\animations\\yycore_yephone_hand.animation.json",
-            "size_str": "8.9 KB",
-            "size_bytes": 9086,
-            "mtime": "2026-12-03 12:38:33",
+            "size_str": "8.7 KB",
+            "size_bytes": 8861,
+            "mtime": "2026-12-03 17:19:40",
             "animation_ids": [
               "animation.state0",
               "animation.state1",
@@ -28618,7 +28618,7 @@
       {
         "id": "yycore_phone",
         "identifier": "yycore:yycore_phone",
-        "chinese_name": "店长手机",
+        "chinese_name": "椰椰手机",
         "models": [],
         "animations": [],
         "textures": [
@@ -29297,222 +29297,6 @@
         "icon": "thumbs/yyjyjj/8d62d6dabd89.png"
       },
       {
-        "id": "yyjyjj_phone_block_ke5",
-        "identifier": "yyjyjj:yyjyjj_phone_block_ke5",
-        "chinese_name": "店长手机（小猫小狗壳）",
-        "models": [
-          {
-            "file_name": "yycore_yephone_ke5.geo.json",
-            "file_stem": "yycore_yephone_ke5",
-            "file_key": "yycore_yephone_ke5",
-            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke5.geo.json",
-            "size_str": "42.9 KB",
-            "size_bytes": 43888,
-            "mtime": "2026-11-30 21:54:24",
-            "geometry_ids": [
-              "geometry.yycore_yephone_ke5"
-            ],
-            "kind": "entity",
-            "stem": "yycore_yephone_ke5",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yycore_yephone_ke5",
-            "identifier": "yyjyjj:yycore_yephone_ke5",
-            "path": "textures/entity/yycore_yephone_ke5",
-            "file_name": "yycore_yephone_ke5.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke5.png",
-            "size_str": "4.7 KB",
-            "size_bytes": 4764,
-            "mtime": "2026-11-30 21:54:24",
-            "exists": true,
-            "thumb": "thumbs/yyjyjj/04c5ec5f1e40.png",
-            "source": "entity-file",
-            "stem": "yycore_yephone_ke5",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "block_entity",
-        "category_name": "方块实体",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": null
-      },
-      {
-        "id": "yyjyjj_phone_block_ke6",
-        "identifier": "yyjyjj:yyjyjj_phone_block_ke6",
-        "chinese_name": "店长手机（波点椰椰壳）",
-        "models": [
-          {
-            "file_name": "yycore_yephone_ke6.geo.json",
-            "file_stem": "yycore_yephone_ke6",
-            "file_key": "yycore_yephone_ke6",
-            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke6.geo.json",
-            "size_str": "42.9 KB",
-            "size_bytes": 43888,
-            "mtime": "2026-11-30 21:54:24",
-            "geometry_ids": [
-              "geometry.yycore_yephone_ke6"
-            ],
-            "kind": "entity",
-            "stem": "yycore_yephone_ke6",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yycore_yephone_ke6",
-            "identifier": "yyjyjj:yycore_yephone_ke6",
-            "path": "textures/entity/yycore_yephone_ke6",
-            "file_name": "yycore_yephone_ke6.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke6.png",
-            "size_str": "5.3 KB",
-            "size_bytes": 5395,
-            "mtime": "2026-11-30 21:54:24",
-            "exists": true,
-            "thumb": "thumbs/yyjyjj/8907bd2fb6ec.png",
-            "source": "entity-file",
-            "stem": "yycore_yephone_ke6",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "block_entity",
-        "category_name": "方块实体",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": null
-      },
-      {
-        "id": "yyjyjj_phone_block_ke2",
-        "identifier": "yyjyjj:yyjyjj_phone_block_ke2",
-        "chinese_name": "店长手机（粉色壳）",
-        "models": [
-          {
-            "file_name": "yycore_yephone_ke2.geo.json",
-            "file_stem": "yycore_yephone_ke2",
-            "file_key": "yycore_yephone_ke2",
-            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke2.geo.json",
-            "size_str": "41.8 KB",
-            "size_bytes": 42798,
-            "mtime": "2026-11-30 21:54:24",
-            "geometry_ids": [
-              "geometry.yycore_yephone_ke2"
-            ],
-            "kind": "entity",
-            "stem": "yycore_yephone_ke2",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yycore_yephone_ke2",
-            "identifier": "yyjyjj:yycore_yephone_ke2",
-            "path": "textures/entity/yycore_yephone_ke2",
-            "file_name": "yycore_yephone_ke2.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke2.png",
-            "size_str": "212 B",
-            "size_bytes": 212,
-            "mtime": "2026-11-30 21:54:24",
-            "exists": true,
-            "thumb": "thumbs/yyjyjj/38e589cc25ad.png",
-            "source": "entity-file",
-            "stem": "yycore_yephone_ke2",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "block_entity",
-        "category_name": "方块实体",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": null
-      },
-      {
-        "id": "yyjyjj_phone_block_ke1",
-        "identifier": "yyjyjj:yyjyjj_phone_block_ke1",
-        "chinese_name": "店长手机（蓝色壳）",
-        "models": [
-          {
-            "file_name": "yycore_yephone_ke1.geo.json",
-            "file_stem": "yycore_yephone_ke1",
-            "file_key": "yycore_yephone_ke1",
-            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke1.geo.json",
-            "size_str": "41.8 KB",
-            "size_bytes": 42796,
-            "mtime": "2026-11-30 21:54:24",
-            "geometry_ids": [
-              "geometry.yycore_yephone_ke1"
-            ],
-            "kind": "entity",
-            "stem": "yycore_yephone_ke1",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yycore_yephone_ke1",
-            "identifier": "yyjyjj:yycore_yephone_ke1",
-            "path": "textures/entity/yycore_yephone_ke1",
-            "file_name": "yycore_yephone_ke1.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke1.png",
-            "size_str": "215 B",
-            "size_bytes": 215,
-            "mtime": "2026-11-30 21:54:24",
-            "exists": true,
-            "thumb": "thumbs/yyjyjj/6f5f79bafcf8.png",
-            "source": "entity-file",
-            "stem": "yycore_yephone_ke1",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "block_entity",
-        "category_name": "方块实体",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": null
-      },
-      {
         "id": "yyjyjj_saomahe_orange",
         "identifier": "yyjyjj:yyjyjj_saomahe_orange",
         "chinese_name": "扫码盒（橙）",
@@ -29856,6 +29640,222 @@
         "anim_count": 0,
         "texture_count": 2,
         "icon": "thumbs/yyjyjj/7afc83c13b64.png"
+      },
+      {
+        "id": "yyjyjj_phone_block_ke5",
+        "identifier": "yyjyjj:yyjyjj_phone_block_ke5",
+        "chinese_name": "椰椰手机（小猫小狗壳）",
+        "models": [
+          {
+            "file_name": "yycore_yephone_ke5.geo.json",
+            "file_stem": "yycore_yephone_ke5",
+            "file_key": "yycore_yephone_ke5",
+            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke5.geo.json",
+            "size_str": "42.9 KB",
+            "size_bytes": 43888,
+            "mtime": "2026-11-30 21:54:24",
+            "geometry_ids": [
+              "geometry.yycore_yephone_ke5"
+            ],
+            "kind": "entity",
+            "stem": "yycore_yephone_ke5",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yycore_yephone_ke5",
+            "identifier": "yyjyjj:yycore_yephone_ke5",
+            "path": "textures/entity/yycore_yephone_ke5",
+            "file_name": "yycore_yephone_ke5.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke5.png",
+            "size_str": "4.7 KB",
+            "size_bytes": 4764,
+            "mtime": "2026-11-30 21:54:24",
+            "exists": true,
+            "thumb": "thumbs/yyjyjj/04c5ec5f1e40.png",
+            "source": "entity-file",
+            "stem": "yycore_yephone_ke5",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "block_entity",
+        "category_name": "方块实体",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
+        "id": "yyjyjj_phone_block_ke6",
+        "identifier": "yyjyjj:yyjyjj_phone_block_ke6",
+        "chinese_name": "椰椰手机（波点椰椰壳）",
+        "models": [
+          {
+            "file_name": "yycore_yephone_ke6.geo.json",
+            "file_stem": "yycore_yephone_ke6",
+            "file_key": "yycore_yephone_ke6",
+            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke6.geo.json",
+            "size_str": "42.9 KB",
+            "size_bytes": 43888,
+            "mtime": "2026-11-30 21:54:24",
+            "geometry_ids": [
+              "geometry.yycore_yephone_ke6"
+            ],
+            "kind": "entity",
+            "stem": "yycore_yephone_ke6",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yycore_yephone_ke6",
+            "identifier": "yyjyjj:yycore_yephone_ke6",
+            "path": "textures/entity/yycore_yephone_ke6",
+            "file_name": "yycore_yephone_ke6.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke6.png",
+            "size_str": "5.3 KB",
+            "size_bytes": 5395,
+            "mtime": "2026-11-30 21:54:24",
+            "exists": true,
+            "thumb": "thumbs/yyjyjj/8907bd2fb6ec.png",
+            "source": "entity-file",
+            "stem": "yycore_yephone_ke6",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "block_entity",
+        "category_name": "方块实体",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
+        "id": "yyjyjj_phone_block_ke2",
+        "identifier": "yyjyjj:yyjyjj_phone_block_ke2",
+        "chinese_name": "椰椰手机（粉色壳）",
+        "models": [
+          {
+            "file_name": "yycore_yephone_ke2.geo.json",
+            "file_stem": "yycore_yephone_ke2",
+            "file_key": "yycore_yephone_ke2",
+            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke2.geo.json",
+            "size_str": "41.8 KB",
+            "size_bytes": 42798,
+            "mtime": "2026-11-30 21:54:24",
+            "geometry_ids": [
+              "geometry.yycore_yephone_ke2"
+            ],
+            "kind": "entity",
+            "stem": "yycore_yephone_ke2",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yycore_yephone_ke2",
+            "identifier": "yyjyjj:yycore_yephone_ke2",
+            "path": "textures/entity/yycore_yephone_ke2",
+            "file_name": "yycore_yephone_ke2.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke2.png",
+            "size_str": "212 B",
+            "size_bytes": 212,
+            "mtime": "2026-11-30 21:54:24",
+            "exists": true,
+            "thumb": "thumbs/yyjyjj/38e589cc25ad.png",
+            "source": "entity-file",
+            "stem": "yycore_yephone_ke2",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "block_entity",
+        "category_name": "方块实体",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
+        "id": "yyjyjj_phone_block_ke1",
+        "identifier": "yyjyjj:yyjyjj_phone_block_ke1",
+        "chinese_name": "椰椰手机（蓝色壳）",
+        "models": [
+          {
+            "file_name": "yycore_yephone_ke1.geo.json",
+            "file_stem": "yycore_yephone_ke1",
+            "file_key": "yycore_yephone_ke1",
+            "rel_path": "\\resource_pack\\models\\entity\\yycore_yephone_ke1.geo.json",
+            "size_str": "41.8 KB",
+            "size_bytes": 42796,
+            "mtime": "2026-11-30 21:54:24",
+            "geometry_ids": [
+              "geometry.yycore_yephone_ke1"
+            ],
+            "kind": "entity",
+            "stem": "yycore_yephone_ke1",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yycore_yephone_ke1",
+            "identifier": "yyjyjj:yycore_yephone_ke1",
+            "path": "textures/entity/yycore_yephone_ke1",
+            "file_name": "yycore_yephone_ke1.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yycore_yephone_ke1.png",
+            "size_str": "215 B",
+            "size_bytes": 215,
+            "mtime": "2026-11-30 21:54:24",
+            "exists": true,
+            "thumb": "thumbs/yyjyjj/6f5f79bafcf8.png",
+            "source": "entity-file",
+            "stem": "yycore_yephone_ke1",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "block_entity",
+        "category_name": "方块实体",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
       },
       {
         "id": "yyjyjj_huojia_baise_1",
@@ -30664,9 +30664,46 @@
         "icon": "thumbs/yyjyjj/11fa1f909491.png"
       },
       {
+        "id": "yyjyjj_instbook",
+        "identifier": "yyjyjj:yyjyjj_instbook",
+        "chinese_name": "椰椰工坊：交易与经济-介绍书",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yyjyjj_book",
+            "identifier": "yyjyjj:yyjyjj_instbook",
+            "path": "textures/items/yyjyjj_book",
+            "file_name": "yyjyjj_book.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyjyjj_book.png",
+            "size_str": "369 B",
+            "size_bytes": 369,
+            "mtime": "2026-11-30 21:54:24",
+            "exists": true,
+            "thumb": "thumbs/yyjyjj/67b28ed8d677.png",
+            "source": "item",
+            "stem": "yyjyjj_instbook",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yyjyjj/67b28ed8d677.png"
+      },
+      {
         "id": "yyjyjj_phone_ke5",
         "identifier": "yyjyjj:yyjyjj_phone_ke5",
-        "chinese_name": "店长手机（小猫小狗壳）",
+        "chinese_name": "椰椰手机（小猫小狗壳）",
         "models": [],
         "animations": [],
         "textures": [
@@ -30703,7 +30740,7 @@
       {
         "id": "yyjyjj_phone_ke6",
         "identifier": "yyjyjj:yyjyjj_phone_ke6",
-        "chinese_name": "店长手机（波点椰椰壳）",
+        "chinese_name": "椰椰手机（波点椰椰壳）",
         "models": [],
         "animations": [],
         "textures": [
@@ -30740,7 +30777,7 @@
       {
         "id": "yyjyjj_phone_ke2",
         "identifier": "yyjyjj:yyjyjj_phone_ke2",
-        "chinese_name": "店长手机（粉色壳）",
+        "chinese_name": "椰椰手机（粉色壳）",
         "models": [],
         "animations": [],
         "textures": [
@@ -30777,7 +30814,7 @@
       {
         "id": "yyjyjj_phone_ke1",
         "identifier": "yyjyjj:yyjyjj_phone_ke1",
-        "chinese_name": "店长手机（蓝色壳）",
+        "chinese_name": "椰椰手机（蓝色壳）",
         "models": [],
         "animations": [],
         "textures": [
@@ -30810,43 +30847,6 @@
         "anim_count": 0,
         "texture_count": 1,
         "icon": "thumbs/yyjyjj/941cdc1b097a.png"
-      },
-      {
-        "id": "yyjyjj_instbook",
-        "identifier": "yyjyjj:yyjyjj_instbook",
-        "chinese_name": "椰椰工坊：交易与经济-介绍书",
-        "models": [],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yyjyjj_book",
-            "identifier": "yyjyjj:yyjyjj_instbook",
-            "path": "textures/items/yyjyjj_book",
-            "file_name": "yyjyjj_book.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyjyjj_book.png",
-            "size_str": "369 B",
-            "size_bytes": 369,
-            "mtime": "2026-11-30 21:54:24",
-            "exists": true,
-            "thumb": "thumbs/yyjyjj/67b28ed8d677.png",
-            "source": "item",
-            "stem": "yyjyjj_instbook",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": false,
-          "block_entity": false,
-          "block": false,
-          "item": true,
-          "food": false
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 0,
-        "anim_count": 0,
-        "texture_count": 1,
-        "icon": "thumbs/yyjyjj/67b28ed8d677.png"
       },
       {
         "id": "yyjyjj_display_universal",
