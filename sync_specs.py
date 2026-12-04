@@ -777,7 +777,7 @@ YYCORE_SPEC = {
 
 
 # ══════════════════════════════════════════════════════════════════════════
-#  四、椰椰工坊：交易与经济（yyjyjj）—— 资源形态与前置库同口径，仅命名空间不同
+#  四、椰椰工坊：经济（yyjyjj）—— 资源形态与前置库同口径，仅命名空间不同
 # ══════════════════════════════════════════════════════════════════════════
 
 def yyjyjj_norm_id(s):
@@ -816,18 +816,18 @@ def yyjyjj_build_stem_cn(rp_dir):
 YYJYJJ_SPEC = dict(
     YYCORE_SPEC,
     key="yyjyjj",
-    name="椰椰工坊：交易与经济",
-    rel_dir=r"QuModProject\椰椰工坊：交易与经济",
+    name="椰椰工坊：经济",
+    rel_dir=r"QuModProject\椰椰工坊：经济",
     norm_id=yyjyjj_norm_id,
     group_stem=yyjyjj_group_stem,
     build_stem_cn=yyjyjj_build_stem_cn,
-    cn_fallback="交易与经济资产-",
+    cn_fallback="经济资产-",
     protected_stems=set(),
     scan_tex_dirs=["items", "entity", "blocks"],
     head={
-        "title": "椰椰工坊：交易与经济 内容索引",
+        "title": "椰椰工坊：经济 内容索引",
         "sub": "Model / Animation / Texture / Name",
-        "desc": "交易与经济项目内全部已实装的模型、动画与贴图资源（多风格货架、收银机、扫码盒）；点击任一条目可展开对应的资源树状图。",
+        "desc": "经济项目内全部已实装的模型、动画与贴图资源（多风格货架、收银机、扫码盒）；点击任一条目可展开对应的资源树状图。",
     },
 )
 

@@ -36,7 +36,7 @@
     },
     yycore: {
       en: 'Core Library',
-      desc: '椰椰工坊各模组共用的内置前置库（便利店、中餐厅、交易与经济、水果店）。'
+      desc: '椰椰工坊各模组共用的内置前置库（便利店、中餐厅、经济、水果店）。'
     },
     yyjyjj: {
       en: 'Economy & Trade',

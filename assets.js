@@ -1577,7 +1577,7 @@
         /* ---------- 10.1 规范文档：按项目筛选资源链（通用章节始终显示） ---------- */
         var SPEC_PROJ_CN = {
           all: '通用 / 全部', yybld: '便利店', yyzct: '中餐厅',
-          yysgd: '水果店', yyhd: '花店', yycore: '前置库', yyjyjj: '交易与经济'
+          yysgd: '水果店', yyhd: '花店', yycore: '前置库', yyjyjj: '经济'
         };
         (function initSpecSwitch() {
           var wrap = document.getElementById('ef-spec-switch');

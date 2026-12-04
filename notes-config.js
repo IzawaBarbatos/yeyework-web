@@ -43,7 +43,7 @@ window.EF_NOTES_CONFIGS = {
 
     /* 后端隔离：便利店标题不带前缀，读取时排除其它项目的标题前缀 */
     titlePrefix: "",
-    titleExcludePrefixes: ["中餐厅", "前置库", "水果店", "花店", "交易与经济"],
+    titleExcludePrefixes: ["中餐厅", "前置库", "水果店", "花店", "经济"],
 
     /* 板标题上显示的项目名，避免成员在默认板里写另一个项目的纸条 */
     boardName: "便利店",
@@ -172,7 +172,7 @@ window.EF_NOTES_CONFIGS = {
     sdkUrl: "https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js"
   },
 
-  /* 交易与经济：与其它项目共用同一 GitHub 仓库，靠标题项目前缀区分归属 */
+  /* 经济：与其它项目共用同一 GitHub 仓库，靠标题项目前缀区分归属 */
   yyjyjj: {
     mode: "github",
     github: {
@@ -189,11 +189,11 @@ window.EF_NOTES_CONFIGS = {
     /* 独立本地存储键，避免与其它项目留言板互相覆盖 */
     localKey: "ef_notes_local_yyjyjj_v1",
 
-    /* 标题加项目前缀，与其它项目留言板在 GitHub Issues 上相互隔离 */
-    titlePrefix: "交易与经济",
+    /* 标题加项目前缀，与其它项目留言板在 GitHub Issues 上相互隔离；旧前缀纸条不再归入本板 */
+    titlePrefix: "经济",
 
     /* 板标题上显示的项目名，避免成员在默认板里写另一个项目的纸条 */
-    boardName: "交易与经济",
+    boardName: "经济",
 
     envId: "",
     region: "ap-shanghai",
