@@ -28,6 +28,11 @@
         "count": 0
       },
       {
+        "key": "yyhd",
+        "name": "椰椰工坊：花店",
+        "count": 0
+      },
+      {
         "key": "spec",
         "name": "美术资产规范",
         "count": "规范文档",
@@ -486,9 +491,71 @@
           "sub": "Model / Animation / Texture / Name",
           "desc": "水果店项目内全部已实装的模型、动画与贴图资源；点击任一条目可展开对应的资源树状图。点任意文件可查看其相对路径与关联配置。"
         }
+      },
+      "yyhd": {
+        "project_key": "yyhd",
+        "project_name": "椰椰工坊：花店",
+        "project_rel_path": "QuModProject/椰椰工坊：花店",
+        "total_entries": 0,
+        "total_models": 0,
+        "total_animations": 0,
+        "total_textures": 0,
+        "icon_hit": 0,
+        "categories": [
+          {
+            "key": "asset",
+            "name": "已实装资产",
+            "desc": "工程内模型、动画与贴图",
+            "count": 0
+          }
+        ],
+        "chains": [
+          {
+            "key": "block",
+            "name": "方块",
+            "en": "Block",
+            "tag": "无标注",
+            "num": "01"
+          },
+          {
+            "key": "display",
+            "name": "货架上（display）",
+            "en": "Display",
+            "tag": "display标注",
+            "num": "02"
+          },
+          {
+            "key": "hand",
+            "name": "第一人称（hand）",
+            "en": "Hand",
+            "tag": "hand标注",
+            "num": "03"
+          },
+          {
+            "key": "hold",
+            "name": "第三人称（hold）",
+            "en": "Hold",
+            "tag": "hold标注",
+            "num": "04"
+          }
+        ],
+        "chain_categories": [],
+        "def_labels": {
+          "client_entity": "客户端实体定义",
+          "block_entity": "方块实体定义",
+          "block": "方块配置",
+          "item": "物品配置",
+          "food": "食品/饮品配置（动画映射）"
+        },
+        "head": {
+          "title": "椰椰工坊：花店 内容索引",
+          "sub": "Model / Animation / Texture / Name",
+          "desc": "花店 v1.0.0 已立项。以下为工程内已实装资源；美术源素材单独统计。 美术源素材：0 个。"
+        },
+        "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-04 10:02:36"
+    "last_sync_time": "2026-12-04 11:37:46"
   },
   "entries": {
     "yybld": [
@@ -30903,6 +30970,7 @@
         "icon": null
       }
     ],
-    "yysgd": []
+    "yysgd": [],
+    "yyhd": []
   }
 }

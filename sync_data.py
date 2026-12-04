@@ -54,6 +54,18 @@ def scan_all():
     thumbs_used = {}
     for spec in SPECS:
         proj_meta, entry_list, used = scan_project(WORKSPACE_DIR, spec, OUTPUT_DIR)
+        if "art_source_dir" in spec:
+            source = os.path.join(WORKSPACE_DIR, spec["art_source_dir"])
+            if not os.path.isdir(source):
+                raise FileNotFoundError(source)
+            # 只发布素材数量，不复制源文件，也不公开私有目录结构。
+            count = 0
+            for _, dirs, files in os.walk(source):
+                dirs[:] = [d for d in dirs if not d.startswith(".")]
+                count += sum(f.lower().endswith((".png", ".bbmodel", ".json", ".ogg", ".tga", ".psd"))
+                             for f in files if not f.startswith("."))
+            proj_meta["art_source_count"] = count
+            proj_meta["head"] = dict(proj_meta["head"], desc=proj_meta["head"]["desc"] + " 美术源素材：%d 个。" % count)
         projects_data[spec["key"]] = proj_meta
         entries_map[spec["key"]] = entry_list
         thumbs_used[spec["key"]] = used

@@ -1000,5 +1000,23 @@ YYSGD_SPEC = {
 }
 
 
+def yyhd_norm_id(name):
+    return re.sub(r"^(?:yyhd|minecraft):", "", str(name).strip().lower()).replace("yyhd_yyhd_", "yyhd_")
+
+
+def yyhd_group_stem(name):
+    return yysgd_group_stem(yyhd_norm_id(name)).replace("yyhd_display_", "yyhd_", 1)
+
+
+YYHD_SPEC = dict(YYSGD_SPEC,
+    key="yyhd", name="椰椰工坊：花店", rel_dir=r"QuModProject\椰椰工坊：花店",
+    art_source_dir=r"QuModProject\椰椰工坊：花店-美术资产",
+    norm_id=yyhd_norm_id, group_stem=yyhd_group_stem, cn_fallback="花店资产-",
+    categories=[("asset", "已实装资产", "工程内模型、动画与贴图")],
+    classify=lambda stem, ctx: "asset", chain_categories=[],
+    head={"title": "椰椰工坊：花店 内容索引", "sub": "Model / Animation / Texture / Name",
+          "desc": "花店 v1.0.0 已立项。以下为工程内已实装资源；美术源素材单独统计。"})
+
+
 # 全部项目规格（顺序即页面项目列表顺序）
-SPECS = [YYBLD_SPEC, YYZCT_SPEC, YYCORE_SPEC, YYJYJJ_SPEC, YYSGD_SPEC]
+SPECS = [YYBLD_SPEC, YYZCT_SPEC, YYCORE_SPEC, YYJYJJ_SPEC, YYSGD_SPEC, YYHD_SPEC]

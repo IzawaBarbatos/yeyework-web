@@ -803,7 +803,7 @@
         var appTabbar = document.getElementById('ef-app-tabbar');
         // 各项目留言板容器（侧边栏「小纸条」跳转锚点）
         var NOTES_IDS = { yybld: 'ef-notes', yyzct: 'ef-z-notes', yycore: 'ef-c-notes',
-          yysgd: 'ef-s-notes', yyjyjj: 'ef-j-notes' };
+          yysgd: 'ef-s-notes', yyhd: 'ef-h-notes', yyjyjj: 'ef-j-notes' };
         // 规范文档章节目录（侧边栏 spec 分组）
         var SIDENAV_DOC = [['doc-sec-00', '全局铁律'], ['doc-sec-01', '资源链清单'],
           ['doc-sec-02', '动画规范'], ['doc-sec-03', '音效规范'], ['doc-sec-04', '自检表'], ['doc-sec-05', '名词小抄']];
@@ -1477,7 +1477,7 @@
 
         /* ---------- 10. 规范文档：自检清单（可勾选 · 本地持久化） ---------- */
         var CHECK_ITEMS = [
-          ['名字前缀三处一致', '文件名、模型内部名字（<code>geometry.xxx</code>）、动画名字都带对应工程前缀（<code>yyzct_</code> / <code>yybld_</code> / <code>yybldty_</code> / <code>yysgd_</code> / <code>yycore_</code> / <code>yyjyjj_</code>）。'],
+          ['名字前缀三处一致', '文件名、模型内部名字（<code>geometry.xxx</code>）、动画名字都带对应工程前缀（<code>yyzct_</code> / <code>yybld_</code> / <code>yybldty_</code> / <code>yysgd_</code> / <code>yyhd_</code> / <code>yycore_</code> / <code>yyjyjj_</code>）。'],
           ['全小写无空格', '没有大写、中文、空格和 <code>_final</code> 这类临时后缀。'],
           ['贴图尺寸合规', '都是 2 的倍数档（<code>64×64</code> / <code>128×128</code> 等）。'],
           ['物品图标对齐', '2D 物品图标全部 <code>64×64</code>。'],
@@ -1577,7 +1577,7 @@
         /* ---------- 10.1 规范文档：按项目筛选资源链（通用章节始终显示） ---------- */
         var SPEC_PROJ_CN = {
           all: '通用 / 全部', yybld: '便利店', yyzct: '中餐厅',
-          yysgd: '水果店', yycore: '前置库', yyjyjj: '交易与经济'
+          yysgd: '水果店', yyhd: '花店', yycore: '前置库', yyjyjj: '交易与经济'
         };
         (function initSpecSwitch() {
           var wrap = document.getElementById('ef-spec-switch');
