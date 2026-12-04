@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: QuMod 开发知识库
+    url: https://github.com/IzawaBarbatos/Izawa-knowledge
+    about: 开发规范、接口说明、数据持久化与排障经验
