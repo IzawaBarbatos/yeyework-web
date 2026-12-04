@@ -34,7 +34,7 @@
       theme: '货架点哪个取哪个 · 经济系统上线',
       goals: [
         '货架取回升级为「点哪个取哪个」：客户端视线判定 + 服务端复核',
-        '经济系统上线：统一钱包、总账本、兑换口、赊账与锁定、货架定价',
+        '经济系统上线：统一钱包、总账本、兑换口、预扣与锁定、货架定价',
         '新增收银机与店长面板（营业开关 / 仓库补货 / 改名 / 外观）',
         '新增独立模组「椰椰工坊：交易与经济」，可与便利店、中餐厅同载',
         '经济系统整体审计修复：资金链、物品链、兼容性、性能与鲁棒性共 41 项闭环'
@@ -290,7 +290,7 @@
       esc(GH.label) + '），不进入小纸条栏目。</p>' +
       '<form class="pl-form" id="ef-pl-form" autocomplete="off">' +
       '<label class="pl-field"><span>条目名称</span>' +
-      '<input name="title" type="text" maxlength="60" required placeholder="例如：货架赊账与收银机"></label>' +
+      '<input name="title" type="text" maxlength="60" required placeholder="例如：货架预扣与收银机"></label>' +
       '<label class="pl-field"><span>所属范围</span><select name="scope">' +
       selectOptionsHtml(SCOPES, SCOPES[0]) + '</select></label>' +
       '<label class="pl-field"><span>计划季度</span><select name="quarter">' +
