@@ -184,7 +184,7 @@
       '</section>';
   }
 
-  /* 更新公告：两个玩法各取最近一次结项的内容 */
+  /* 更新公告：各玩法取最近一次结项的内容 */
   function newsHtml() {
     var items = latestClosed();
     if (!items.length) {
@@ -210,7 +210,7 @@
     }).join('');
     return '<section class="hm-sec" id="hm-news">' +
       head('Latest Release', '更新公告') +
-      '<p class="ef-field hm-sec-note">两个玩法各自最近一次结项的内容，完整清单见版本里程碑。</p>' +
+      '<p class="ef-field hm-sec-note">各玩法最近一次结项的内容，完整清单见版本里程碑。</p>' +
       '<div class="hm-news-grid">' + list + '</div>' +
       '<p class="hm-more"><a class="hm-go" href="#milestones">查看全部版本公告 →</a></p>' +
       '</section>';
