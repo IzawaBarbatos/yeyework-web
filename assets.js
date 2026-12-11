@@ -806,6 +806,7 @@
           yysgd: 'ef-s-notes', yyhd: 'ef-h-notes', yyjyjj: 'ef-j-notes' };
         // 规范文档章节目录（侧边栏 spec 分组）
         var SIDENAV_DOC = [['doc-sec-00', '全局铁律'], ['doc-sec-01', '资源链清单'],
+          ['doc-sec-ui', 'UI 美工规范'],
           ['doc-sec-02', '动画规范'], ['doc-sec-03', '音效规范'], ['doc-sec-04', '自检表'], ['doc-sec-05', '名词小抄']];
 
         /* ---------- 8.0 访问控制：仓库协作者 / 访客 ---------- */
