@@ -6,6 +6,7 @@ r"""椰椰工坊 · 项目资料库 —— 各项目扫描规格（spec）。
 sync_core.scan_project 只按 spec 驱动，新增项目时在此追加一份 spec 即可。
 """
 
+import ast
 import os
 import re
 
@@ -244,36 +245,34 @@ def yybld_parse_authoritative(bp_dir, rp_dir, env):
     if os.path.exists(rc_path):
         rc_data = load_json(rc_path) or {}
         rc_ctrls = rc_data.get("render_controllers") or rc_data
-        for k, v in rc_ctrls.items():
-            m = re.match(r"controller\.render\.yybld_food_(\d+)$", k)
-            if m:
-                g = v.get("geometry")
-                if isinstance(g, list):
-                    g = g[0] if g else ""
-                if isinstance(g, str):
-                    rc_food[int(m.group(1))] = g[len("geometry."):] if g.startswith("geometry.") else g
+        food = rc_ctrls["controller.render.yybld_food"]
+        arrays = food["arrays"]
+        geometries = arrays["geometries"][food["geometry"].split("[")[0]]
+        textures = arrays["textures"][food["textures"][0].split("[")[0]]
+        for idx, geometry in enumerate(geometries):
+            rc_food[idx] = (geometry.split(".", 1)[1], textures[idx].split(".", 1)[1])
 
     share_targets = {"models": {}, "textures": {}}
     for item_stem, midx in bev_items.items():
-        gname = rc_food.get(midx)
-        if not gname or gname not in res_geo:
+        gname, tname = rc_food.get(midx, (None, None))
+        if gname not in res_geo or tname not in res_tex:
             continue
         geo_file = res_geo[gname]
-        tex_base = os.path.basename(res_tex[gname])
+        tex_base = os.path.basename(res_tex[tname])
         share_targets["models"].setdefault(geo_file, set()).add(item_stem)
         share_targets["textures"].setdefault(tex_base, set()).add(item_stem)
 
     # 货架商品通用展示实体：模型/贴图分发到使用它的货架方块资源链
-    shelf_py = os.path.join(bp_dir, "yybld_scripts", "yybld", "server", "shelf_place.py")
-    if os.path.exists(shelf_py):
-        with open(shelf_py, "r", encoding="utf-8") as f:
-            shelf_src = f.read()
-        block = re.search(r"SHELF_LOCATORS\s*=\s*\{(.*?)\n\}", shelf_src, re.S)
-        if block:
-            for sid in re.findall(r'["\']yybld:([A-Za-z0-9_]+)["\']\s*:\s*\{', block.group(1)):
-                stem = group_stem(sid)
-                share_targets["models"].setdefault("yybld_display_universal", set()).add(stem)
-                share_targets["textures"].setdefault("yybld_display_universal", set()).add(stem)
+    # 与 shelf_spec.build_spec 的 shelfBlocks 同源，展开贴纸货架等常量，不执行业务脚本。
+    ids_py = os.path.join(bp_dir, "yybld_scripts", "yybld", "common", "ids.py")
+    with open(ids_py, encoding="utf-8-sig") as f:
+        values = {node.targets[0].id: node.value for node in ast.parse(f.read()).body
+                  if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name)}
+    for node in values["SHELF_BLOCKS"].elts:
+        sid = ast.literal_eval(values[node.id] if isinstance(node, ast.Name) else node)
+        stem = group_stem(sid.split(":", 1)[1])
+        for kind in ("models", "textures"):
+            share_targets[kind].setdefault("yybld_display_universal", set()).add(stem)
 
     return food_stems, anim_use, share_targets
 

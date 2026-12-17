@@ -337,11 +337,11 @@
           if (state.view === 'tree') {
             shown = renderTree(q, animate);
             countEl.textContent = '显示 ' + shown + ' / ' + active.entries.length + ' 条目' +
-              (q ? '　│　搜索「' + q + '」' : '') + '　│　模型 ' + counts.models + ' │ 贴图 ' + counts.textures + ' │ 动画 ' + counts.anims;
+              (q ? '　│　搜索「' + q + '」' : '') + '　│　模型 ' + active.meta.total_models + ' │ 贴图 ' + counts.textures + ' │ 动画 ' + counts.anims;
           } else if (member) {
             var r = renderTables(q);
             shown = state.view === 'models' ? r.models : r.anims;
-            countEl.textContent = '显示 ' + shown + ' / ' + (state.view === 'models' ? counts.models + ' 模型文件' : counts.anims + ' 动画文件') +
+            countEl.textContent = '显示 ' + shown + ' / ' + (state.view === 'models' ? counts.models + ' 条模型关联' : counts.anims + ' 动画文件') +
               (q ? '　│　搜索「' + q + '」' : '');
           }
         }
