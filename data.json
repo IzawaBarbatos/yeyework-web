@@ -46,7 +46,7 @@
         "project_rel_path": "QuModProject/椰椰工坊：便利店",
         "total_entries": 244,
         "total_models": 250,
-        "total_animations": 45,
+        "total_animations": 46,
         "total_textures": 376,
         "icon_hit": 162,
         "categories": [
@@ -555,7 +555,7 @@
         "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-22 13:59:36"
+    "last_sync_time": "2026-12-23 01:26:26"
   },
   "entries": {
     "yybld": [
@@ -7991,11 +7991,11 @@
             "path": "textures/items/yybld_niunai_hezhuang_baise",
             "file_name": "yybld_niunai_hezhuang_baise.png",
             "rel_path": "\\resource_pack\\textures\\items\\yybld_niunai_hezhuang_baise.png",
-            "size_str": "4.6 KB",
-            "size_bytes": 4702,
-            "mtime": "2026-11-30 21:54:38",
+            "size_str": "1017 B",
+            "size_bytes": 1017,
+            "mtime": "2026-12-23 00:36:20",
             "exists": true,
-            "thumb": "thumbs/yybld/d40f0418ea89.png",
+            "thumb": "thumbs/yybld/0ad266330bd8.png",
             "source": "item",
             "stem": "yybld_niunai_hezhuang_baise",
             "group": "block"
@@ -8028,7 +8028,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yybld/d40f0418ea89.png"
+        "icon": "thumbs/yybld/0ad266330bd8.png"
       },
       {
         "id": "yybld_niunaiyl_hezhuang_bailvse",
@@ -13428,13 +13428,13 @@
         "chinese_name": "圣诞树",
         "models": [
           {
-            "file_name": "yybld_christmas_tree.json",
+            "file_name": "yybld_christmas_tree.geo.json",
             "file_stem": "yybld_christmas_tree",
             "file_key": "yybld_christmas_tree",
-            "rel_path": "\\resource_pack\\models\\entity\\yybld_christmas_tree.json",
-            "size_str": "207.3 KB",
-            "size_bytes": 212298,
-            "mtime": "2026-12-21 17:24:56",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_christmas_tree.geo.json",
+            "size_str": "244.2 KB",
+            "size_bytes": 250106,
+            "mtime": "2026-12-23 01:23:56",
             "geometry_ids": [
               "geometry.yybld_christmas_tree"
             ],
@@ -13449,14 +13449,15 @@
             "file_name": "yybld_christmas_tree.animation.json",
             "file_stem": "yybld_christmas_tree",
             "rel_path": "\\resource_pack\\animations\\yybld_christmas_tree.animation.json",
-            "size_str": "14.9 KB",
-            "size_bytes": 15219,
-            "mtime": "2026-12-21 17:24:56",
+            "size_str": "15.2 KB",
+            "size_bytes": 15546,
+            "mtime": "2026-12-23 01:23:56",
             "animation_ids": [
               "animation.yybld_Christmas_tree.grow",
               "animation.yybld_Christmas_tree.state0",
               "animation.yybld_Christmas_tree.state1",
-              "animation.yybld_Christmas_tree.stateguaxian"
+              "animation.yybld_Christmas_tree.stateguaxian",
+              "animation.yybld_Christmas_tree.statedengdai"
             ],
             "prefix": "animation.yybld_Christmas_tree",
             "stem": "yybld_christmas_tree",
@@ -13486,11 +13487,11 @@
             "path": "textures/entity/yybld_christmas_tree",
             "file_name": "yybld_christmas_tree.png",
             "rel_path": "\\resource_pack\\textures\\entity\\yybld_christmas_tree.png",
-            "size_str": "6.6 KB",
-            "size_bytes": 6738,
-            "mtime": "2026-12-21 17:24:56",
+            "size_str": "7.3 KB",
+            "size_bytes": 7489,
+            "mtime": "2026-12-23 01:23:56",
             "exists": true,
-            "thumb": "thumbs/yybld/c9b7b9f6494d.png",
+            "thumb": "thumbs/yybld/bd08be4f3521.png",
             "source": "entity-file",
             "stem": "yybld_christmas_tree",
             "group": "block"
@@ -17277,9 +17278,9 @@
             "file_stem": "yybld_shelf_hybrid",
             "file_key": "yybld_shelf_hybrid",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_shelf_hybrid.json",
-            "size_str": "166.1 KB",
-            "size_bytes": 170043,
-            "mtime": "2026-12-21 17:46:06",
+            "size_str": "176.7 KB",
+            "size_bytes": 180922,
+            "mtime": "2026-12-22 23:17:22",
             "geometry_ids": [
               "geometry.yybld_shelf_binggun_dongbei",
               "geometry.yybld_shelf_donggan_pingguoquan",
@@ -17317,7 +17318,10 @@
               "geometry.yybld_shelf_yl_houjiao",
               "geometry.yybld_shelf_yuebing",
               "geometry.yybld_shelf_christmas_cake",
-              "geometry.yybld_shelf_gingerbread_cake"
+              "geometry.yybld_shelf_gingerbread_cake",
+              "geometry.yybld_shelf_hudiejie_1",
+              "geometry.yybld_shelf_xingxingdeng",
+              "geometry.yybld_shelf_lingdang_shengdan"
             ],
             "kind": "entity",
             "stem": "yybld_shelf_hybrid",
@@ -17332,7 +17336,7 @@
             "rel_path": "\\resource_pack\\animations\\yybld_shelf_hybrid.json",
             "size_str": "496 B",
             "size_bytes": 496,
-            "mtime": "2026-12-16 14:22:24",
+            "mtime": "2026-12-22 23:17:22",
             "animation_ids": [
               "animation.yybld.hybrid"
             ],
@@ -25805,8 +25809,8 @@
         "icon": "thumbs/yyzct/00b9edb9c822.png"
       },
       {
-        "id": "yyzct_pidandoufu_3",
-        "identifier": "yyzct:yyzct_pidandoufu_3",
+        "id": "yyzct_pidandoufu_2",
+        "identifier": "yyzct:yyzct_pidandoufu_2",
         "chinese_name": "皮蛋豆腐",
         "models": [
           {
@@ -25873,18 +25877,18 @@
         ],
         "textures": [
           {
-            "key": "yyzct_pidandoufu_3",
-            "identifier": "yyzct:yyzct_pidandoufu_3",
-            "path": "textures/items/yyzct_pidandoufu_3",
-            "file_name": "yyzct_pidandoufu_3.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_pidandoufu_3.png",
-            "size_str": "4.2 KB",
-            "size_bytes": 4322,
+            "key": "yyzct_pidandoufu_2",
+            "identifier": "yyzct:yyzct_pidandoufu_2",
+            "path": "textures/items/yyzct_pidandoufu_2",
+            "file_name": "yyzct_pidandoufu_2.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_pidandoufu_2.png",
+            "size_str": "4.4 KB",
+            "size_bytes": 4526,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/899a4ac7e850.png",
+            "thumb": "thumbs/yyzct/944b006ffb58.png",
             "source": "item",
-            "stem": "yyzct_pidandoufu_3",
+            "stem": "yyzct_pidandoufu_2",
             "group": "item"
           },
           {
@@ -25915,7 +25919,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/899a4ac7e850.png"
+        "icon": "thumbs/yyzct/944b006ffb58.png"
       },
       {
         "id": "yyzct_pidandoufu_4",
@@ -26031,8 +26035,8 @@
         "icon": "thumbs/yyzct/72ac2ee599f0.png"
       },
       {
-        "id": "yyzct_pidandoufu_2",
-        "identifier": "yyzct:yyzct_pidandoufu_2",
+        "id": "yyzct_pidandoufu_3",
+        "identifier": "yyzct:yyzct_pidandoufu_3",
         "chinese_name": "皮蛋豆腐",
         "models": [
           {
@@ -26099,18 +26103,18 @@
         ],
         "textures": [
           {
-            "key": "yyzct_pidandoufu_2",
-            "identifier": "yyzct:yyzct_pidandoufu_2",
-            "path": "textures/items/yyzct_pidandoufu_2",
-            "file_name": "yyzct_pidandoufu_2.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_pidandoufu_2.png",
-            "size_str": "4.4 KB",
-            "size_bytes": 4526,
+            "key": "yyzct_pidandoufu_3",
+            "identifier": "yyzct:yyzct_pidandoufu_3",
+            "path": "textures/items/yyzct_pidandoufu_3",
+            "file_name": "yyzct_pidandoufu_3.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_pidandoufu_3.png",
+            "size_str": "4.2 KB",
+            "size_bytes": 4322,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/944b006ffb58.png",
+            "thumb": "thumbs/yyzct/899a4ac7e850.png",
             "source": "item",
-            "stem": "yyzct_pidandoufu_2",
+            "stem": "yyzct_pidandoufu_3",
             "group": "item"
           },
           {
@@ -26141,7 +26145,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/944b006ffb58.png"
+        "icon": "thumbs/yyzct/899a4ac7e850.png"
       },
       {
         "id": "yyzct_guobaorou_3",
@@ -26255,6 +26259,119 @@
         "anim_count": 1,
         "texture_count": 2,
         "icon": "thumbs/yyzct/e9a81a163e0c.png"
+      },
+      {
+        "id": "yyzct_guobaorou_4",
+        "identifier": "yyzct:yyzct_guobaorou_4",
+        "chinese_name": "锅包肉",
+        "models": [
+          {
+            "file_name": "yyzct_guobaorou_1.geo.json",
+            "file_stem": "yyzct_guobaorou_1",
+            "file_key": "yyzct_guobaorou_1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_guobaorou_1.geo.json",
+            "size_str": "282.2 KB",
+            "size_bytes": 289000,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_guobaorou_1"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_guobaorou_1",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yyzct_guobaorou_hand.geo.json",
+            "file_stem": "yyzct_guobaorou_hand",
+            "file_key": "yyzct_guobaorou_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_guobaorou_hand.geo.json",
+            "size_str": "51.9 KB",
+            "size_bytes": 53174,
+            "mtime": "2026-11-30 21:54:28",
+            "geometry_ids": [
+              "geometry.yyzct_guobaorou_hand"
+            ],
+            "kind": "entity",
+            "stem": "yyzct_guobaorou",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [
+          {
+            "file_name": "yyzct_guobaorou_hand.animation.json",
+            "file_stem": "yyzct_guobaorou_hand",
+            "rel_path": "\\resource_pack\\animations\\yyzct_guobaorou_hand.animation.json",
+            "size_str": "32.7 KB",
+            "size_bytes": 33500,
+            "mtime": "2026-11-30 21:54:28",
+            "animation_ids": [
+              "animation.yyzct_guobaorou_hand.first_hold",
+              "animation.yyzct_guobaorou_hand.first_scale",
+              "animation.yyzct_guobaorou_hand.idle",
+              "animation.yyzct_guobaorou_hand.take",
+              "animation.yyzct_guobaorou_hand.watch",
+              "animation.yyzct_guobaorou_hand.eat1",
+              "animation.yyzct_guobaorou_hand.eat2",
+              "animation.yyzct_guobaorou_hand.eat3",
+              "animation.yyzct_guobaorou_hand.eat4",
+              "animation.yyzct_guobaorou_hand.state2",
+              "animation.yyzct_guobaorou_hand.state3",
+              "animation.yyzct_guobaorou_hand.state4",
+              "animation.yyzct_guobaorou_hand.state5"
+            ],
+            "prefix": "animation.yyzct_guobaorou_hand",
+            "stem": "yyzct_guobaorou",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "textures": [
+          {
+            "key": "yyzct_guobaorou_4",
+            "identifier": "yyzct:yyzct_guobaorou_4",
+            "path": "textures/items/yyzct_guobaorou_4",
+            "file_name": "yyzct_guobaorou_4.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_guobaorou_4.png",
+            "size_str": "4.7 KB",
+            "size_bytes": 4762,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/80d8d81c8964.png",
+            "source": "item",
+            "stem": "yyzct_guobaorou_4",
+            "group": "item"
+          },
+          {
+            "key": "yyzct_guobaorou",
+            "identifier": "yyzct:yyzct_guobaorou",
+            "path": "textures/entity/yyzct_guobaorou",
+            "file_name": "yyzct_guobaorou.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_guobaorou.png",
+            "size_str": "4.9 KB",
+            "size_bytes": 4969,
+            "mtime": "2026-11-30 21:54:28",
+            "exists": true,
+            "thumb": "thumbs/yyzct/8110a922ef6f.png",
+            "source": "entity-file",
+            "stem": "yyzct_guobaorou",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": true,
+          "food": true
+        },
+        "category": "item",
+        "category_name": "物品",
+        "model_count": 2,
+        "anim_count": 1,
+        "texture_count": 2,
+        "icon": "thumbs/yyzct/80d8d81c8964.png"
       },
       {
         "id": "yyzct_guobaorou_2",
@@ -26483,101 +26600,101 @@
         "icon": "thumbs/yyzct/23dc6a5b8d00.png"
       },
       {
-        "id": "yyzct_guobaorou_4",
-        "identifier": "yyzct:yyzct_guobaorou_4",
-        "chinese_name": "锅包肉",
+        "id": "yyzct_xianroubaozi_1",
+        "identifier": "yyzct:yyzct_xianroubaozi_1",
+        "chinese_name": "鲜肉包子",
         "models": [
           {
-            "file_name": "yyzct_guobaorou_1.geo.json",
-            "file_stem": "yyzct_guobaorou_1",
-            "file_key": "yyzct_guobaorou_1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_guobaorou_1.geo.json",
-            "size_str": "282.2 KB",
-            "size_bytes": 289000,
+            "file_name": "yyzct_xianroubaozi_1.geo.json",
+            "file_stem": "yyzct_xianroubaozi_1",
+            "file_key": "yyzct_xianroubaozi_1",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_1.geo.json",
+            "size_str": "638.5 KB",
+            "size_bytes": 653801,
             "mtime": "2026-11-30 21:54:28",
             "geometry_ids": [
-              "geometry.yyzct_guobaorou_1"
+              "geometry.yyzct_xianroubaozi_1"
             ],
             "kind": "entity",
-            "stem": "yyzct_guobaorou_1",
+            "stem": "yyzct_xianroubaozi_1",
             "tag": "normal",
             "group": "block"
           },
           {
-            "file_name": "yyzct_guobaorou_hand.geo.json",
-            "file_stem": "yyzct_guobaorou_hand",
-            "file_key": "yyzct_guobaorou_hand",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_guobaorou_hand.geo.json",
-            "size_str": "51.9 KB",
-            "size_bytes": 53174,
+            "file_name": "yyzct_xianroubaozi_hand.geo.json",
+            "file_stem": "yyzct_xianroubaozi_hand",
+            "file_key": "yyzct_xianroubaozi_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_hand.geo.json",
+            "size_str": "134.3 KB",
+            "size_bytes": 137536,
             "mtime": "2026-11-30 21:54:28",
             "geometry_ids": [
-              "geometry.yyzct_guobaorou_hand"
+              "geometry.yyzct_xianroubaozi_hand"
             ],
             "kind": "entity",
-            "stem": "yyzct_guobaorou",
+            "stem": "yyzct_xianroubaozi",
             "tag": "hand",
             "group": "hand"
           }
         ],
         "animations": [
           {
-            "file_name": "yyzct_guobaorou_hand.animation.json",
-            "file_stem": "yyzct_guobaorou_hand",
-            "rel_path": "\\resource_pack\\animations\\yyzct_guobaorou_hand.animation.json",
-            "size_str": "32.7 KB",
-            "size_bytes": 33500,
+            "file_name": "yyzct_xianroubaozi_hand.animation.json",
+            "file_stem": "yyzct_xianroubaozi_hand",
+            "rel_path": "\\resource_pack\\animations\\yyzct_xianroubaozi_hand.animation.json",
+            "size_str": "28.4 KB",
+            "size_bytes": 29071,
             "mtime": "2026-11-30 21:54:28",
             "animation_ids": [
-              "animation.yyzct_guobaorou_hand.first_hold",
-              "animation.yyzct_guobaorou_hand.first_scale",
-              "animation.yyzct_guobaorou_hand.idle",
-              "animation.yyzct_guobaorou_hand.take",
-              "animation.yyzct_guobaorou_hand.watch",
-              "animation.yyzct_guobaorou_hand.eat1",
-              "animation.yyzct_guobaorou_hand.eat2",
-              "animation.yyzct_guobaorou_hand.eat3",
-              "animation.yyzct_guobaorou_hand.eat4",
-              "animation.yyzct_guobaorou_hand.state2",
-              "animation.yyzct_guobaorou_hand.state3",
-              "animation.yyzct_guobaorou_hand.state4",
-              "animation.yyzct_guobaorou_hand.state5"
+              "animation.yyzct_xianroubaozi_hand.first_hold",
+              "animation.yyzct_xianroubaozi_hand.first_scale",
+              "animation.yyzct_xianroubaozi_hand.idle",
+              "animation.yyzct_xianroubaozi_hand.take",
+              "animation.yyzct_xianroubaozi_hand.watch",
+              "animation.yyzct_xianroubaozi_hand.eat1",
+              "animation.yyzct_xianroubaozi_hand.eat2",
+              "animation.yyzct_xianroubaozi_hand.eat3",
+              "animation.yyzct_xianroubaozi_hand.eat4",
+              "animation.yyzct_xianroubaozi_hand.state2",
+              "animation.yyzct_xianroubaozi_hand.state3",
+              "animation.yyzct_xianroubaozi_hand.state4",
+              "animation.yyzct_xianroubaozi_hand.state5"
             ],
-            "prefix": "animation.yyzct_guobaorou_hand",
-            "stem": "yyzct_guobaorou",
+            "prefix": "animation.yyzct_xianroubaozi_hand",
+            "stem": "yyzct_xianroubaozi",
             "tag": "hand",
             "group": "hand"
           }
         ],
         "textures": [
           {
-            "key": "yyzct_guobaorou_4",
-            "identifier": "yyzct:yyzct_guobaorou_4",
-            "path": "textures/items/yyzct_guobaorou_4",
-            "file_name": "yyzct_guobaorou_4.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_guobaorou_4.png",
-            "size_str": "4.7 KB",
-            "size_bytes": 4762,
+            "key": "yyzct_xianroubaozi_1",
+            "identifier": "yyzct:yyzct_xianroubaozi_1",
+            "path": "textures/items/yyzct_xianroubaozi_1",
+            "file_name": "yyzct_xianroubaozi_1.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_xianroubaozi_1.png",
+            "size_str": "6.4 KB",
+            "size_bytes": 6531,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/80d8d81c8964.png",
+            "thumb": "thumbs/yyzct/dcd8d5e66e5e.png",
             "source": "item",
-            "stem": "yyzct_guobaorou_4",
+            "stem": "yyzct_xianroubaozi_1",
             "group": "item"
           },
           {
-            "key": "yyzct_guobaorou",
-            "identifier": "yyzct:yyzct_guobaorou",
-            "path": "textures/entity/yyzct_guobaorou",
-            "file_name": "yyzct_guobaorou.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_guobaorou.png",
+            "key": "yyzct_xianroubaozi",
+            "identifier": "yyzct:yyzct_xianroubaozi",
+            "path": "textures/entity/yyzct_xianroubaozi",
+            "file_name": "yyzct_xianroubaozi.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_xianroubaozi.png",
             "size_str": "4.9 KB",
-            "size_bytes": 4969,
+            "size_bytes": 4985,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/8110a922ef6f.png",
+            "thumb": "thumbs/yyzct/bf7f434f4c95.png",
             "source": "entity-file",
-            "stem": "yyzct_guobaorou",
+            "stem": "yyzct_xianroubaozi",
             "group": "hand"
           }
         ],
@@ -26593,7 +26710,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/80d8d81c8964.png"
+        "icon": "thumbs/yyzct/dcd8d5e66e5e.png"
       },
       {
         "id": "yyzct_xianroubaozi_2",
@@ -26707,119 +26824,6 @@
         "anim_count": 1,
         "texture_count": 2,
         "icon": "thumbs/yyzct/820da11dd194.png"
-      },
-      {
-        "id": "yyzct_xianroubaozi_1",
-        "identifier": "yyzct:yyzct_xianroubaozi_1",
-        "chinese_name": "鲜肉包子",
-        "models": [
-          {
-            "file_name": "yyzct_xianroubaozi_1.geo.json",
-            "file_stem": "yyzct_xianroubaozi_1",
-            "file_key": "yyzct_xianroubaozi_1",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_1.geo.json",
-            "size_str": "638.5 KB",
-            "size_bytes": 653801,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_xianroubaozi_1"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_xianroubaozi_1",
-            "tag": "normal",
-            "group": "block"
-          },
-          {
-            "file_name": "yyzct_xianroubaozi_hand.geo.json",
-            "file_stem": "yyzct_xianroubaozi_hand",
-            "file_key": "yyzct_xianroubaozi_hand",
-            "rel_path": "\\resource_pack\\models\\entity\\yyzct_xianroubaozi_hand.geo.json",
-            "size_str": "134.3 KB",
-            "size_bytes": 137536,
-            "mtime": "2026-11-30 21:54:28",
-            "geometry_ids": [
-              "geometry.yyzct_xianroubaozi_hand"
-            ],
-            "kind": "entity",
-            "stem": "yyzct_xianroubaozi",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "animations": [
-          {
-            "file_name": "yyzct_xianroubaozi_hand.animation.json",
-            "file_stem": "yyzct_xianroubaozi_hand",
-            "rel_path": "\\resource_pack\\animations\\yyzct_xianroubaozi_hand.animation.json",
-            "size_str": "28.4 KB",
-            "size_bytes": 29071,
-            "mtime": "2026-11-30 21:54:28",
-            "animation_ids": [
-              "animation.yyzct_xianroubaozi_hand.first_hold",
-              "animation.yyzct_xianroubaozi_hand.first_scale",
-              "animation.yyzct_xianroubaozi_hand.idle",
-              "animation.yyzct_xianroubaozi_hand.take",
-              "animation.yyzct_xianroubaozi_hand.watch",
-              "animation.yyzct_xianroubaozi_hand.eat1",
-              "animation.yyzct_xianroubaozi_hand.eat2",
-              "animation.yyzct_xianroubaozi_hand.eat3",
-              "animation.yyzct_xianroubaozi_hand.eat4",
-              "animation.yyzct_xianroubaozi_hand.state2",
-              "animation.yyzct_xianroubaozi_hand.state3",
-              "animation.yyzct_xianroubaozi_hand.state4",
-              "animation.yyzct_xianroubaozi_hand.state5"
-            ],
-            "prefix": "animation.yyzct_xianroubaozi_hand",
-            "stem": "yyzct_xianroubaozi",
-            "tag": "hand",
-            "group": "hand"
-          }
-        ],
-        "textures": [
-          {
-            "key": "yyzct_xianroubaozi_1",
-            "identifier": "yyzct:yyzct_xianroubaozi_1",
-            "path": "textures/items/yyzct_xianroubaozi_1",
-            "file_name": "yyzct_xianroubaozi_1.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_xianroubaozi_1.png",
-            "size_str": "6.4 KB",
-            "size_bytes": 6531,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/dcd8d5e66e5e.png",
-            "source": "item",
-            "stem": "yyzct_xianroubaozi_1",
-            "group": "item"
-          },
-          {
-            "key": "yyzct_xianroubaozi",
-            "identifier": "yyzct:yyzct_xianroubaozi",
-            "path": "textures/entity/yyzct_xianroubaozi",
-            "file_name": "yyzct_xianroubaozi.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yyzct_xianroubaozi.png",
-            "size_str": "4.9 KB",
-            "size_bytes": 4985,
-            "mtime": "2026-11-30 21:54:28",
-            "exists": true,
-            "thumb": "thumbs/yyzct/bf7f434f4c95.png",
-            "source": "entity-file",
-            "stem": "yyzct_xianroubaozi",
-            "group": "hand"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": true,
-          "food": true
-        },
-        "category": "item",
-        "category_name": "物品",
-        "model_count": 2,
-        "anim_count": 1,
-        "texture_count": 2,
-        "icon": "thumbs/yyzct/dcd8d5e66e5e.png"
       },
       {
         "id": "yyzct_xianroubaozi_3",
@@ -27048,8 +27052,8 @@
         "icon": "thumbs/yyzct/e0a4efa0378b.png"
       },
       {
-        "id": "yyzct_mapodoufu_3",
-        "identifier": "yyzct:yyzct_mapodoufu_3",
+        "id": "yyzct_mapodoufu_2",
+        "identifier": "yyzct:yyzct_mapodoufu_2",
         "chinese_name": "麻婆豆腐",
         "models": [
           {
@@ -27116,18 +27120,18 @@
         ],
         "textures": [
           {
-            "key": "yyzct_mapodoufu_3",
-            "identifier": "yyzct:yyzct_mapodoufu_3",
-            "path": "textures/items/yyzct_mapodoufu_3",
-            "file_name": "yyzct_mapodoufu_3.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_3.png",
+            "key": "yyzct_mapodoufu_2",
+            "identifier": "yyzct:yyzct_mapodoufu_2",
+            "path": "textures/items/yyzct_mapodoufu_2",
+            "file_name": "yyzct_mapodoufu_2.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_2.png",
             "size_str": "5.1 KB",
-            "size_bytes": 5218,
+            "size_bytes": 5256,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/a8afd5796a97.png",
+            "thumb": "thumbs/yyzct/7718b2cc46a1.png",
             "source": "item",
-            "stem": "yyzct_mapodoufu_3",
+            "stem": "yyzct_mapodoufu_2",
             "group": "item"
           },
           {
@@ -27158,7 +27162,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/a8afd5796a97.png"
+        "icon": "thumbs/yyzct/7718b2cc46a1.png"
       },
       {
         "id": "yyzct_mapodoufu_4",
@@ -27387,8 +27391,8 @@
         "icon": "thumbs/yyzct/b83c1fa8c51d.png"
       },
       {
-        "id": "yyzct_mapodoufu_2",
-        "identifier": "yyzct:yyzct_mapodoufu_2",
+        "id": "yyzct_mapodoufu_3",
+        "identifier": "yyzct:yyzct_mapodoufu_3",
         "chinese_name": "麻婆豆腐",
         "models": [
           {
@@ -27455,18 +27459,18 @@
         ],
         "textures": [
           {
-            "key": "yyzct_mapodoufu_2",
-            "identifier": "yyzct:yyzct_mapodoufu_2",
-            "path": "textures/items/yyzct_mapodoufu_2",
-            "file_name": "yyzct_mapodoufu_2.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_2.png",
+            "key": "yyzct_mapodoufu_3",
+            "identifier": "yyzct:yyzct_mapodoufu_3",
+            "path": "textures/items/yyzct_mapodoufu_3",
+            "file_name": "yyzct_mapodoufu_3.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yyzct_mapodoufu_3.png",
             "size_str": "5.1 KB",
-            "size_bytes": 5256,
+            "size_bytes": 5218,
             "mtime": "2026-11-30 21:54:28",
             "exists": true,
-            "thumb": "thumbs/yyzct/7718b2cc46a1.png",
+            "thumb": "thumbs/yyzct/a8afd5796a97.png",
             "source": "item",
-            "stem": "yyzct_mapodoufu_2",
+            "stem": "yyzct_mapodoufu_3",
             "group": "item"
           },
           {
@@ -27497,7 +27501,7 @@
         "model_count": 2,
         "anim_count": 1,
         "texture_count": 2,
-        "icon": "thumbs/yyzct/7718b2cc46a1.png"
+        "icon": "thumbs/yyzct/a8afd5796a97.png"
       },
       {
         "id": "yyzct_atm_down",
