@@ -45,7 +45,7 @@
         "project_name": "椰椰工坊：便利店",
         "project_rel_path": "QuModProject/椰椰工坊：便利店",
         "total_entries": 244,
-        "total_models": 250,
+        "total_models": 251,
         "total_animations": 46,
         "total_textures": 376,
         "icon_hit": 162,
@@ -555,7 +555,7 @@
         "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-23 18:53:54"
+    "last_sync_time": "2026-12-23 21:35:39"
   },
   "entries": {
     "yybld": [
@@ -11463,6 +11463,91 @@
         "icon": "thumbs/yybld/8d62d6dabd89.png"
       },
       {
+        "id": "yybld_toys_christmastree",
+        "identifier": "yybld:yybld_toys_christmastree",
+        "chinese_name": "圣诞树玩具",
+        "models": [
+          {
+            "file_name": "yybld_toys_christmastree.json",
+            "file_stem": "yybld_toys_christmastree",
+            "file_key": "yybld_toys_christmastree",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_toys_christmastree.json",
+            "size_str": "8.3 KB",
+            "size_bytes": 8496,
+            "mtime": "2026-12-21 17:24:56",
+            "geometry_ids": [
+              "geometry.yybld_toys_christmastree"
+            ],
+            "kind": "entity",
+            "stem": "yybld_toys_christmastree",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_toys_christmastree.json",
+            "file_stem": "yybld_toys_christmastree",
+            "file_key": "yybld_toys_christmastree",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_toys_christmastree.json",
+            "size_str": "30.5 KB",
+            "size_bytes": 31255,
+            "mtime": "2026-12-23 21:35:21",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_toys_christmastree)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_toys_christmastree",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_toys_christmastree",
+            "identifier": "yybld:yybld_toys_christmastree_icon",
+            "path": "textures/items/yybld_toys_christmastree",
+            "file_name": "yybld_toys_christmastree.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_toys_christmastree.png",
+            "size_str": "8.6 KB",
+            "size_bytes": 8855,
+            "mtime": "2026-12-21 17:24:56",
+            "exists": true,
+            "thumb": "thumbs/yybld/4a77dff5a574.png",
+            "source": "item",
+            "stem": "yybld_toys_christmastree",
+            "group": "block"
+          },
+          {
+            "key": "yybld_toys_christmastree",
+            "identifier": "yybld:yybld_toys_christmastree",
+            "path": "textures/entity/yybld_toys_christmastree",
+            "file_name": "yybld_toys_christmastree.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_toys_christmastree.png",
+            "size_str": "977 B",
+            "size_bytes": 977,
+            "mtime": "2026-12-21 17:24:56",
+            "exists": true,
+            "thumb": "thumbs/yybld/d057c2abe3cd.png",
+            "source": "terrain",
+            "stem": "yybld_toys_christmastree",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "facility",
+        "category_name": "店内设备与陈列",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/4a77dff5a574.png"
+      },
+      {
         "id": "yybld_xiaoshangpinhuojia",
         "identifier": "yybld:yybld_xiaoshangpinhuojia",
         "chinese_name": "小商品货架",
@@ -13432,9 +13517,9 @@
             "file_stem": "yybld_christmas_tree",
             "file_key": "yybld_christmas_tree",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_christmas_tree.geo.json",
-            "size_str": "244.2 KB",
-            "size_bytes": 250106,
-            "mtime": "2026-12-23 01:23:56",
+            "size_str": "244.3 KB",
+            "size_bytes": 250117,
+            "mtime": "2026-12-23 21:20:58",
             "geometry_ids": [
               "geometry.yybld_christmas_tree"
             ],
@@ -13487,11 +13572,11 @@
             "path": "textures/entity/yybld_christmas_tree",
             "file_name": "yybld_christmas_tree.png",
             "rel_path": "\\resource_pack\\textures\\entity\\yybld_christmas_tree.png",
-            "size_str": "7.3 KB",
-            "size_bytes": 7489,
-            "mtime": "2026-12-23 01:23:56",
+            "size_str": "5.5 KB",
+            "size_bytes": 5592,
+            "mtime": "2026-12-23 21:25:12",
             "exists": true,
-            "thumb": "thumbs/yybld/bd08be4f3521.png",
+            "thumb": "thumbs/yybld/1c81345af345.png",
             "source": "entity-file",
             "stem": "yybld_christmas_tree",
             "group": "block"
@@ -13510,75 +13595,6 @@
         "anim_count": 1,
         "texture_count": 2,
         "icon": "thumbs/yybld/af0ef6926923.png"
-      },
-      {
-        "id": "yybld_toys_christmastree",
-        "identifier": "yybld:yybld_toys_christmastree",
-        "chinese_name": "圣诞树玩具",
-        "models": [
-          {
-            "file_name": "yybld_toys_christmastree.json",
-            "file_stem": "yybld_toys_christmastree",
-            "file_key": "yybld_toys_christmastree",
-            "rel_path": "\\resource_pack\\models\\entity\\yybld_toys_christmastree.json",
-            "size_str": "8.3 KB",
-            "size_bytes": 8496,
-            "mtime": "2026-12-21 17:24:56",
-            "geometry_ids": [
-              "geometry.yybld_toys_christmastree"
-            ],
-            "kind": "entity",
-            "stem": "yybld_toys_christmastree",
-            "tag": "normal",
-            "group": "block"
-          }
-        ],
-        "animations": [],
-        "textures": [
-          {
-            "key": "yybld_toys_christmastree",
-            "identifier": "yybld:yybld_toys_christmastree_icon",
-            "path": "textures/items/yybld_toys_christmastree",
-            "file_name": "yybld_toys_christmastree.png",
-            "rel_path": "\\resource_pack\\textures\\items\\yybld_toys_christmastree.png",
-            "size_str": "8.6 KB",
-            "size_bytes": 8855,
-            "mtime": "2026-12-21 17:24:56",
-            "exists": true,
-            "thumb": "thumbs/yybld/4a77dff5a574.png",
-            "source": "item",
-            "stem": "yybld_toys_christmastree",
-            "group": "block"
-          },
-          {
-            "key": "yybld_toys_christmastree",
-            "identifier": "yybld:yybld_toys_christmastree",
-            "path": "textures/entity/yybld_toys_christmastree",
-            "file_name": "yybld_toys_christmastree.png",
-            "rel_path": "\\resource_pack\\textures\\entity\\yybld_toys_christmastree.png",
-            "size_str": "977 B",
-            "size_bytes": 977,
-            "mtime": "2026-12-21 17:24:56",
-            "exists": true,
-            "thumb": "thumbs/yybld/d057c2abe3cd.png",
-            "source": "entity-file",
-            "stem": "yybld_toys_christmastree",
-            "group": "block"
-          }
-        ],
-        "definitions": {
-          "client_entity": true,
-          "block_entity": true,
-          "block": false,
-          "item": false,
-          "food": false
-        },
-        "category": "facility",
-        "category_name": "店内设备与陈列",
-        "model_count": 1,
-        "anim_count": 0,
-        "texture_count": 2,
-        "icon": "thumbs/yybld/4a77dff5a574.png"
       },
       {
         "id": "yybld_christmas_gift_box",
@@ -13810,11 +13826,11 @@
             "path": "textures/blocks/yybld_xingxingdeng",
             "file_name": "yybld_xingxingdeng.png",
             "rel_path": "\\resource_pack\\textures\\blocks\\yybld_xingxingdeng.png",
-            "size_str": "675 B",
-            "size_bytes": 675,
-            "mtime": "2026-12-21 17:24:56",
+            "size_str": "548 B",
+            "size_bytes": 548,
+            "mtime": "2026-12-23 21:23:51",
             "exists": true,
-            "thumb": "thumbs/yybld/0344477dead4.png",
+            "thumb": "thumbs/yybld/7e73111c2c3a.png",
             "source": "terrain",
             "stem": "yybld_xingxingdeng",
             "group": "block"
@@ -14155,11 +14171,11 @@
             "path": "textures/blocks/yybld_xingxingdeng",
             "file_name": "yybld_xingxingdeng.png",
             "rel_path": "\\resource_pack\\textures\\blocks\\yybld_xingxingdeng.png",
-            "size_str": "675 B",
-            "size_bytes": 675,
-            "mtime": "2026-12-21 17:24:56",
+            "size_str": "548 B",
+            "size_bytes": 548,
+            "mtime": "2026-12-23 21:23:51",
             "exists": true,
-            "thumb": "thumbs/yybld/0344477dead4.png",
+            "thumb": "thumbs/yybld/7e73111c2c3a.png",
             "source": "terrain",
             "stem": "yybld_xingxingdeng",
             "group": "block"
@@ -17416,9 +17432,9 @@
             "file_stem": "yybld_shelf_hybrid",
             "file_key": "yybld_shelf_hybrid",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_shelf_hybrid.json",
-            "size_str": "182.2 KB",
-            "size_bytes": 186607,
-            "mtime": "2026-12-23 11:39:48",
+            "size_str": "189.8 KB",
+            "size_bytes": 194333,
+            "mtime": "2026-12-23 21:30:15",
             "geometry_ids": [
               "geometry.yybld_shelf_binggun_dongbei",
               "geometry.yybld_shelf_donggan_pingguoquan",
@@ -17460,7 +17476,8 @@
               "geometry.yybld_shelf_hudiejie_1",
               "geometry.yybld_shelf_xingxingdeng",
               "geometry.yybld_shelf_lingdang_shengdan",
-              "geometry.yybld_shelf_toys_christmastree"
+              "geometry.yybld_shelf_toys_christmastree",
+              "geometry.yybld_shelf_xingxingdeng_hat"
             ],
             "kind": "entity",
             "stem": "yybld_shelf_hybrid",
@@ -19713,8 +19730,8 @@
             "file_key": "yybld_hat_shengdan",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_hat_shengdan.json",
             "size_str": "10.4 KB",
-            "size_bytes": 10609,
-            "mtime": "2026-12-23 11:05:06",
+            "size_bytes": 10607,
+            "mtime": "2026-12-23 21:23:49",
             "geometry_ids": [
               "geometry.yybld_hat_shengdan.worn"
             ],
