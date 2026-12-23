@@ -17278,9 +17278,9 @@
             "file_stem": "yybld_shelf_hybrid",
             "file_key": "yybld_shelf_hybrid",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_shelf_hybrid.json",
-            "size_str": "176.7 KB",
-            "size_bytes": 180922,
-            "mtime": "2026-12-22 23:17:22",
+            "size_str": "182.2 KB",
+            "size_bytes": 186607,
+            "mtime": "2026-12-23 11:39:48",
             "geometry_ids": [
               "geometry.yybld_shelf_binggun_dongbei",
               "geometry.yybld_shelf_donggan_pingguoquan",
@@ -17321,7 +17321,8 @@
               "geometry.yybld_shelf_gingerbread_cake",
               "geometry.yybld_shelf_hudiejie_1",
               "geometry.yybld_shelf_xingxingdeng",
-              "geometry.yybld_shelf_lingdang_shengdan"
+              "geometry.yybld_shelf_lingdang_shengdan",
+              "geometry.yybld_shelf_toys_christmastree"
             ],
             "kind": "entity",
             "stem": "yybld_shelf_hybrid",
