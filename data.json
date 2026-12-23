@@ -555,7 +555,7 @@
         "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-23 01:26:26"
+    "last_sync_time": "2026-12-23 11:05:31"
   },
   "entries": {
     "yybld": [
@@ -19680,9 +19680,9 @@
             "file_stem": "yybld_hat_shengdan",
             "file_key": "yybld_hat_shengdan",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_hat_shengdan.json",
-            "size_str": "10.3 KB",
-            "size_bytes": 10577,
-            "mtime": "2026-12-22 11:42:04",
+            "size_str": "10.4 KB",
+            "size_bytes": 10609,
+            "mtime": "2026-12-23 11:05:06",
             "geometry_ids": [
               "geometry.yybld_hat_shengdan.worn"
             ],
