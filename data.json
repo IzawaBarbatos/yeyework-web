@@ -555,7 +555,7 @@
         "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-23 22:14:32"
+    "last_sync_time": "2026-12-23 22:30:42"
   },
   "entries": {
     "yybld": [
@@ -3421,8 +3421,8 @@
             "file_key": "yybld_gingerbread_cake_hand",
             "rel_path": "\\resource_pack\\models\\entity\\yybld_gingerbread_cake_hand.json",
             "size_str": "36.4 KB",
-            "size_bytes": 37256,
-            "mtime": "2026-12-21 16:31:36",
+            "size_bytes": 37254,
+            "mtime": "2026-12-23 20:27:42",
             "geometry_ids": [
               "geometry.yybld_gingerbread_cake_hand"
             ],
