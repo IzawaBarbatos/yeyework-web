@@ -555,7 +555,7 @@
         "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-23 21:35:39"
+    "last_sync_time": "2026-12-23 21:49:49"
   },
   "entries": {
     "yybld": [
@@ -13826,11 +13826,11 @@
             "path": "textures/blocks/yybld_xingxingdeng",
             "file_name": "yybld_xingxingdeng.png",
             "rel_path": "\\resource_pack\\textures\\blocks\\yybld_xingxingdeng.png",
-            "size_str": "548 B",
-            "size_bytes": 548,
-            "mtime": "2026-12-23 21:23:51",
+            "size_str": "536 B",
+            "size_bytes": 536,
+            "mtime": "2026-12-23 21:49:28",
             "exists": true,
-            "thumb": "thumbs/yybld/7e73111c2c3a.png",
+            "thumb": "thumbs/yybld/11a13dfa3bda.png",
             "source": "terrain",
             "stem": "yybld_xingxingdeng",
             "group": "block"
@@ -14171,11 +14171,11 @@
             "path": "textures/blocks/yybld_xingxingdeng",
             "file_name": "yybld_xingxingdeng.png",
             "rel_path": "\\resource_pack\\textures\\blocks\\yybld_xingxingdeng.png",
-            "size_str": "548 B",
-            "size_bytes": 548,
-            "mtime": "2026-12-23 21:23:51",
+            "size_str": "536 B",
+            "size_bytes": 536,
+            "mtime": "2026-12-23 21:49:28",
             "exists": true,
-            "thumb": "thumbs/yybld/7e73111c2c3a.png",
+            "thumb": "thumbs/yybld/11a13dfa3bda.png",
             "source": "terrain",
             "stem": "yybld_xingxingdeng",
             "group": "block"
