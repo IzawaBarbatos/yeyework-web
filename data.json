@@ -5,7 +5,7 @@
       {
         "key": "yybld",
         "name": "椰椰工坊：便利店",
-        "count": 244
+        "count": 303
       },
       {
         "key": "yyzct",
@@ -44,17 +44,17 @@
         "project_key": "yybld",
         "project_name": "椰椰工坊：便利店",
         "project_rel_path": "QuModProject/椰椰工坊：便利店",
-        "total_entries": 244,
-        "total_models": 251,
-        "total_animations": 46,
-        "total_textures": 376,
-        "icon_hit": 162,
+        "total_entries": 303,
+        "total_models": 306,
+        "total_animations": 56,
+        "total_textures": 454,
+        "icon_hit": 204,
         "categories": [
           {
             "key": "instant",
             "name": "即食食品",
             "desc": "方便面各状态 / 烤肠等即食热食资源链",
-            "count": 33
+            "count": 40
           },
           {
             "key": "packaged",
@@ -72,19 +72,19 @@
             "key": "facility",
             "name": "店内设备与陈列",
             "desc": "货架 / 冰柜 / 收银 / 贩卖机 / 空调 / 购物车 / 门窗等",
-            "count": 85
+            "count": 89
           },
           {
             "key": "decor",
             "name": "装饰与建筑",
             "desc": "灯 / 广告牌 / 易拉宝 / 地板 / 墙 / 天花 / 栏杆等",
-            "count": 43
+            "count": 62
           },
           {
             "key": "prop",
             "name": "物品道具",
             "desc": "叉子 / 调料包 / 校准棒 / 清理棒 / 介绍书 / 纪念币等",
-            "count": 16
+            "count": 45
           }
         ],
         "chains": [
@@ -555,7 +555,7 @@
         "art_source_count": 0
       }
     },
-    "last_sync_time": "2026-12-25 17:28:34"
+    "last_sync_time": "2026-12-31 13:40:11"
   },
   "entries": {
     "yybld": [
@@ -1443,6 +1443,44 @@
         "anim_count": 1,
         "texture_count": 3,
         "icon": "thumbs/yybld/270002bbcbe1.png"
+      },
+      {
+        "id": "yybld_kaochang_liekai",
+        "identifier": "yybld:yybld_kaochang_liekai",
+        "chinese_name": "便利店资产-yybld_kaochang_liekai",
+        "models": [
+          {
+            "file_name": "yybld_kaochang_liekai_hand.json",
+            "file_stem": "yybld_kaochang_liekai_hand",
+            "file_key": "yybld_kaochang_liekai_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_kaochang_liekai_hand.json",
+            "size_str": "16.4 KB",
+            "size_bytes": 16771,
+            "mtime": "2026-12-30 09:00:39",
+            "geometry_ids": [
+              "geometry.yybld_kaochang_liekai_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_kaochang_liekai",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
       },
       {
         "id": "yybld_fangbianmian_haixian_2",
@@ -2868,6 +2906,273 @@
         "anim_count": 0,
         "texture_count": 1,
         "icon": null
+      },
+      {
+        "id": "yybld_kaochang_huoshanshi_sheng",
+        "identifier": "yybld:yybld_kaochang_huoshanshi_sheng",
+        "chinese_name": "生烤肠-火山石",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochang_huoshanshi_sheng",
+            "identifier": "yybld:yybld_kaochang_huoshanshi_sheng",
+            "path": "textures/items/yybld_kaochang_huoshanshi_sheng",
+            "file_name": "yybld_kaochang_huoshanshi_sheng.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochang_huoshanshi_sheng.png",
+            "size_str": "741 B",
+            "size_bytes": 741,
+            "mtime": "2026-12-30 09:00:39",
+            "exists": true,
+            "thumb": "thumbs/yybld/9b916ec95c20.png",
+            "source": "item",
+            "stem": "yybld_kaochang_huoshanshi_sheng",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/9b916ec95c20.png"
+      },
+      {
+        "id": "yybld_kaochang_zhurou_sheng",
+        "identifier": "yybld:yybld_kaochang_zhurou_sheng",
+        "chinese_name": "生烤肠-猪肉",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochang_zhurou_sheng",
+            "identifier": "yybld:yybld_kaochang_zhurou_sheng",
+            "path": "textures/items/yybld_kaochang_zhurou_sheng",
+            "file_name": "yybld_kaochang_zhurou_sheng.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochang_zhurou_sheng.png",
+            "size_str": "744 B",
+            "size_bytes": 744,
+            "mtime": "2026-12-30 13:49:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/5df13c97602e.png",
+            "source": "item",
+            "stem": "yybld_kaochang_zhurou_sheng",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/5df13c97602e.png"
+      },
+      {
+        "id": "yybld_kaochang_yumi_sheng",
+        "identifier": "yybld:yybld_kaochang_yumi_sheng",
+        "chinese_name": "生烤肠-玉米",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochang_yumi_sheng",
+            "identifier": "yybld:yybld_kaochang_yumi_sheng",
+            "path": "textures/items/yybld_kaochang_yumi_sheng",
+            "file_name": "yybld_kaochang_yumi_sheng.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochang_yumi_sheng.png",
+            "size_str": "648 B",
+            "size_bytes": 648,
+            "mtime": "2026-12-30 09:00:39",
+            "exists": true,
+            "thumb": "thumbs/yybld/304360365ff9.png",
+            "source": "item",
+            "stem": "yybld_kaochang_yumi_sheng",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/304360365ff9.png"
+      },
+      {
+        "id": "yybld_kaochang_huoshanshi_liekai",
+        "identifier": "yybld:yybld_kaochang_huoshanshi_liekai",
+        "chinese_name": "裂开烤肠-火山石",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochang_huoshanshi_liekai",
+            "identifier": "yybld:yybld_kaochang_huoshanshi_liekai",
+            "path": "textures/items/yybld_kaochang_huoshanshi_liekai",
+            "file_name": "yybld_kaochang_huoshanshi_liekai.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochang_huoshanshi_liekai.png",
+            "size_str": "747 B",
+            "size_bytes": 747,
+            "mtime": "2026-12-30 09:00:39",
+            "exists": true,
+            "thumb": "thumbs/yybld/19d48dbcdc46.png",
+            "source": "item",
+            "stem": "yybld_kaochang_huoshanshi_liekai",
+            "group": "block"
+          },
+          {
+            "key": "yybld_kaochang_huoshanshi_liekai_hand",
+            "identifier": "yybld:yybld_kaochang_huoshanshi_liekai_hand",
+            "path": "textures/entity/yybld_kaochang_huoshanshi_liekai_hand",
+            "file_name": "yybld_kaochang_huoshanshi_liekai_hand.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_kaochang_huoshanshi_liekai_hand.png",
+            "size_str": "582 B",
+            "size_bytes": 582,
+            "mtime": "2026-12-30 09:00:39",
+            "exists": true,
+            "thumb": "thumbs/yybld/3dede68af53a.png",
+            "source": "entity-file",
+            "stem": "yybld_kaochang_huoshanshi_liekai",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/19d48dbcdc46.png"
+      },
+      {
+        "id": "yybld_kaochang_zhurou_liekai",
+        "identifier": "yybld:yybld_kaochang_zhurou_liekai",
+        "chinese_name": "裂开烤肠-猪肉",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochang_zhurou_liekai",
+            "identifier": "yybld:yybld_kaochang_zhurou_liekai",
+            "path": "textures/items/yybld_kaochang_zhurou_liekai",
+            "file_name": "yybld_kaochang_zhurou_liekai.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochang_zhurou_liekai.png",
+            "size_str": "745 B",
+            "size_bytes": 745,
+            "mtime": "2026-12-30 13:49:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/5d15894dbdd4.png",
+            "source": "item",
+            "stem": "yybld_kaochang_zhurou_liekai",
+            "group": "block"
+          },
+          {
+            "key": "yybld_kaochang_zhurou_liekai_hand",
+            "identifier": "yybld:yybld_kaochang_zhurou_liekai_hand",
+            "path": "textures/entity/yybld_kaochang_zhurou_liekai_hand",
+            "file_name": "yybld_kaochang_zhurou_liekai_hand.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_kaochang_zhurou_liekai_hand.png",
+            "size_str": "486 B",
+            "size_bytes": 486,
+            "mtime": "2026-12-30 13:49:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/cbc0aaaba56c.png",
+            "source": "entity-file",
+            "stem": "yybld_kaochang_zhurou_liekai",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/5d15894dbdd4.png"
+      },
+      {
+        "id": "yybld_kaochang_yumi_liekai",
+        "identifier": "yybld:yybld_kaochang_yumi_liekai",
+        "chinese_name": "裂开烤肠-玉米",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochang_yumi_liekai",
+            "identifier": "yybld:yybld_kaochang_yumi_liekai",
+            "path": "textures/items/yybld_kaochang_yumi_liekai",
+            "file_name": "yybld_kaochang_yumi_liekai.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochang_yumi_liekai.png",
+            "size_str": "740 B",
+            "size_bytes": 740,
+            "mtime": "2026-12-30 09:00:39",
+            "exists": true,
+            "thumb": "thumbs/yybld/a47cfc179df8.png",
+            "source": "item",
+            "stem": "yybld_kaochang_yumi_liekai",
+            "group": "block"
+          },
+          {
+            "key": "yybld_kaochang_yumi_liekai_hand",
+            "identifier": "yybld:yybld_kaochang_yumi_liekai_hand",
+            "path": "textures/entity/yybld_kaochang_yumi_liekai_hand",
+            "file_name": "yybld_kaochang_yumi_liekai_hand.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_kaochang_yumi_liekai_hand.png",
+            "size_str": "519 B",
+            "size_bytes": 519,
+            "mtime": "2026-12-30 09:00:39",
+            "exists": true,
+            "thumb": "thumbs/yybld/b9bde7ef9d75.png",
+            "source": "entity-file",
+            "stem": "yybld_kaochang_yumi_liekai",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "instant",
+        "category_name": "即食食品",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/a47cfc179df8.png"
       },
       {
         "id": "yybld_binggun_dongbei",
@@ -11182,6 +11487,22 @@
         "chinese_name": "烤肠机",
         "models": [
           {
+            "file_name": "yybld_kaochangji.json",
+            "file_stem": "yybld_kaochangji",
+            "file_key": "yybld_kaochangji",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_kaochangji.json",
+            "size_str": "48.9 KB",
+            "size_bytes": 50062,
+            "mtime": "2026-12-30 09:07:57",
+            "geometry_ids": [
+              "geometry.yybld_kaochangji"
+            ],
+            "kind": "entity",
+            "stem": "yybld_kaochangji",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
             "file_name": "yybld_kaochangji_empty.geo.json",
             "file_stem": "yybld_kaochangji_empty",
             "file_key": "yybld_kaochangji_empty",
@@ -11248,6 +11569,21 @@
             "group": "block"
           },
           {
+            "key": "yybld_kaochangji",
+            "identifier": "yybld:yybld_kaochangji",
+            "path": "textures/entity/yybld_kaochangji",
+            "file_name": "yybld_kaochangji.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_kaochangji.png",
+            "size_str": "526 B",
+            "size_bytes": 526,
+            "mtime": "2026-12-30 08:59:29",
+            "exists": true,
+            "thumb": "thumbs/yybld/5df3aab6c7fb.png",
+            "source": "entity-file",
+            "stem": "yybld_kaochangji",
+            "group": "block"
+          },
+          {
             "key": "yybld_kaochangji_empty",
             "identifier": "yybld:yybld_kaochangji_empty",
             "path": "textures/entity/yybld_kaochangji_empty",
@@ -11272,10 +11608,10 @@
         },
         "category": "facility",
         "category_name": "店内设备与陈列",
-        "model_count": 3,
+        "model_count": 4,
         "anim_count": 0,
-        "texture_count": 2,
-        "icon": null
+        "texture_count": 3,
+        "icon": "thumbs/yybld/f5186770afcf.png"
       },
       {
         "id": "yybld_tiezhi_huojia",
@@ -13144,6 +13480,288 @@
         "anim_count": 0,
         "texture_count": 0,
         "icon": null
+      },
+      {
+        "id": "grill_huoshanshi",
+        "identifier": "yybld:grill_huoshanshi",
+        "chinese_name": "便利店资产-grill_huoshanshi",
+        "models": [
+          {
+            "file_name": "yybld_kaochang.json",
+            "file_stem": "yybld_kaochang",
+            "file_key": "yybld_kaochang",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_kaochang.json",
+            "size_str": "32.0 KB",
+            "size_bytes": 32810,
+            "mtime": "2026-12-30 08:59:29",
+            "geometry_ids": [
+              "geometry.yybld_kaochang"
+            ],
+            "kind": "entity",
+            "stem": "yybld_kaochang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_grill_huoshanshi",
+            "identifier": "yybld:yybld_grill_huoshanshi",
+            "path": "textures/entity/yybld_grill_huoshanshi",
+            "file_name": "yybld_grill_huoshanshi.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_grill_huoshanshi.png",
+            "size_str": "582 B",
+            "size_bytes": 582,
+            "mtime": "2026-12-30 08:59:29",
+            "exists": true,
+            "thumb": "thumbs/yybld/3dede68af53a.png",
+            "source": "entity-file",
+            "stem": "yybld_grill_huoshanshi",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "facility",
+        "category_name": "店内设备与陈列",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
+        "id": "grill_yumi",
+        "identifier": "yybld:grill_yumi",
+        "chinese_name": "便利店资产-grill_yumi",
+        "models": [
+          {
+            "file_name": "yybld_kaochang.json",
+            "file_stem": "yybld_kaochang",
+            "file_key": "yybld_kaochang",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_kaochang.json",
+            "size_str": "32.0 KB",
+            "size_bytes": 32810,
+            "mtime": "2026-12-30 08:59:29",
+            "geometry_ids": [
+              "geometry.yybld_kaochang"
+            ],
+            "kind": "entity",
+            "stem": "yybld_kaochang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_grill_yumi",
+            "identifier": "yybld:yybld_grill_yumi",
+            "path": "textures/entity/yybld_grill_yumi",
+            "file_name": "yybld_grill_yumi.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_grill_yumi.png",
+            "size_str": "519 B",
+            "size_bytes": 519,
+            "mtime": "2026-12-30 08:59:29",
+            "exists": true,
+            "thumb": "thumbs/yybld/b9bde7ef9d75.png",
+            "source": "entity-file",
+            "stem": "yybld_grill_yumi",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "facility",
+        "category_name": "店内设备与陈列",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
+        "id": "grill_zhurou",
+        "identifier": "yybld:grill_zhurou",
+        "chinese_name": "便利店资产-grill_zhurou",
+        "models": [
+          {
+            "file_name": "yybld_kaochang.json",
+            "file_stem": "yybld_kaochang",
+            "file_key": "yybld_kaochang",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_kaochang.json",
+            "size_str": "32.0 KB",
+            "size_bytes": 32810,
+            "mtime": "2026-12-30 08:59:29",
+            "geometry_ids": [
+              "geometry.yybld_kaochang"
+            ],
+            "kind": "entity",
+            "stem": "yybld_kaochang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_grill_zhurou",
+            "identifier": "yybld:yybld_grill_zhurou",
+            "path": "textures/entity/yybld_grill_zhurou",
+            "file_name": "yybld_grill_zhurou.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_grill_zhurou.png",
+            "size_str": "486 B",
+            "size_bytes": 486,
+            "mtime": "2026-12-30 13:49:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/cbc0aaaba56c.png",
+            "source": "entity-file",
+            "stem": "yybld_grill_zhurou",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "facility",
+        "category_name": "店内设备与陈列",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_kongguoguitai",
+        "identifier": "yybld:yybld_guandongzhu_kongguoguitai",
+        "chinese_name": "关东煮锅柜台",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_kongguoguitai.json",
+            "file_stem": "yybld_guandongzhu_kongguoguitai",
+            "file_key": "yybld_guandongzhu_kongguoguitai",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_kongguoguitai.json",
+            "size_str": "237.1 KB",
+            "size_bytes": 242787,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_kongguoguitai"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_kongguoguitai",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [
+          {
+            "file_name": "yybld_guandongzhu_kongguoguitai.animation.json",
+            "file_stem": "yybld_guandongzhu_kongguoguitai",
+            "rel_path": "\\resource_pack\\animations\\yybld_guandongzhu_kongguoguitai.animation.json",
+            "size_str": "27.9 KB",
+            "size_bytes": 28586,
+            "mtime": "2026-12-29 02:28:57",
+            "animation_ids": [
+              "animation.yybld_guandongzhu_kongguoguitai.state_1_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_1_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_1_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_2_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_2_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_2_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_3_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_3_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_3_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_4_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_4_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_4_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_5_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_5_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_5_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_6_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_6_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_6_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_7_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_7_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_7_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_8_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_8_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_8_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_9_yuanwei",
+              "animation.yybld_guandongzhu_kongguoguitai.state_9_latang",
+              "animation.yybld_guandongzhu_kongguoguitai.state_9_gali",
+              "animation.yybld_guandongzhu_kongguoguitai.state_1_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_2_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_3_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_4_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_5_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_6_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_7_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_8_qingshui",
+              "animation.yybld_guandongzhu_kongguoguitai.state_9_qingshui"
+            ],
+            "prefix": "animation.yybld_guandongzhu_kongguoguitai.state_",
+            "stem": "yybld_guandongzhu_kongguoguitai",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_kongguoguitai",
+            "identifier": "yybld:yybld_guandongzhu_kongguoguitai",
+            "path": "textures/items/yybld_guandongzhu_kongguoguitai",
+            "file_name": "yybld_guandongzhu_kongguoguitai.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_kongguoguitai.png",
+            "size_str": "6.1 KB",
+            "size_bytes": 6216,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/9d54bcda09c2.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_kongguoguitai",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_kongguoguitai",
+            "identifier": "yybld:yybld_guandongzhu_kongguoguitai",
+            "path": "textures/entity/yybld_guandongzhu_kongguoguitai",
+            "file_name": "yybld_guandongzhu_kongguoguitai.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_kongguoguitai.png",
+            "size_str": "4.4 KB",
+            "size_bytes": 4466,
+            "mtime": "2026-12-30 19:09:27",
+            "exists": true,
+            "thumb": "thumbs/yybld/8d7bfb254e73.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_kongguoguitai",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "facility",
+        "category_name": "店内设备与陈列",
+        "model_count": 1,
+        "anim_count": 1,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/9d54bcda09c2.png"
       },
       {
         "id": "yybld_bingguidangban",
@@ -17423,6 +18041,500 @@
         "icon": "thumbs/yybld/5269c08ad614.png"
       },
       {
+        "id": "yybld_guandongzhu_cup_bailuobo",
+        "identifier": "yybld:yybld_guandongzhu_cup_bailuobo",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_bailuobo",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_bailuobo.json",
+            "file_stem": "yybld_guandongzhu_cup_bailuobo",
+            "file_key": "yybld_guandongzhu_cup_bailuobo",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_bailuobo.json",
+            "size_str": "85.1 KB",
+            "size_bytes": 87100,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_bailuobo"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_bailuobo",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_fudai",
+        "identifier": "yybld:yybld_guandongzhu_cup_fudai",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_fudai",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_fudai.json",
+            "file_stem": "yybld_guandongzhu_cup_fudai",
+            "file_key": "yybld_guandongzhu_cup_fudai",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_fudai.json",
+            "size_str": "120.1 KB",
+            "size_bytes": 123025,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_fudai"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_fudai",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_haidaijie",
+        "identifier": "yybld:yybld_guandongzhu_cup_haidaijie",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_haidaijie",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_haidaijie.json",
+            "file_stem": "yybld_guandongzhu_cup_haidaijie",
+            "file_key": "yybld_guandongzhu_cup_haidaijie",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_haidaijie.json",
+            "size_str": "65.5 KB",
+            "size_bytes": 67093,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_haidaijie"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_haidaijie",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_mingmenjuan",
+        "identifier": "yybld:yybld_guandongzhu_cup_mingmenjuan",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_mingmenjuan",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_mingmenjuan.json",
+            "file_stem": "yybld_guandongzhu_cup_mingmenjuan",
+            "file_key": "yybld_guandongzhu_cup_mingmenjuan",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_mingmenjuan.json",
+            "size_str": "97.0 KB",
+            "size_bytes": 99375,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_mingmenjuan"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_mingmenjuan",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_moyujie",
+        "identifier": "yybld:yybld_guandongzhu_cup_moyujie",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_moyujie",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_moyujie.json",
+            "file_stem": "yybld_guandongzhu_cup_moyujie",
+            "file_key": "yybld_guandongzhu_cup_moyujie",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_moyujie.json",
+            "size_str": "63.1 KB",
+            "size_bytes": 64587,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_moyujie"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_moyujie",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_niurouwan",
+        "identifier": "yybld:yybld_guandongzhu_cup_niurouwan",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_niurouwan",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_niurouwan.json",
+            "file_stem": "yybld_guandongzhu_cup_niurouwan",
+            "file_key": "yybld_guandongzhu_cup_niurouwan",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_niurouwan.json",
+            "size_str": "40.2 KB",
+            "size_bytes": 41117,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_niurouwan"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_niurouwan",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_tianyumi",
+        "identifier": "yybld:yybld_guandongzhu_cup_tianyumi",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_tianyumi",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_tianyumi.json",
+            "file_stem": "yybld_guandongzhu_cup_tianyumi",
+            "file_key": "yybld_guandongzhu_cup_tianyumi",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_tianyumi.json",
+            "size_str": "36.4 KB",
+            "size_bytes": 37228,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_tianyumi"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_tianyumi",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_xiangchang",
+        "identifier": "yybld:yybld_guandongzhu_cup_xiangchang",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_xiangchang",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_xiangchang.json",
+            "file_stem": "yybld_guandongzhu_cup_xiangchang",
+            "file_key": "yybld_guandongzhu_cup_xiangchang",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_xiangchang.json",
+            "size_str": "40.1 KB",
+            "size_bytes": 41094,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_xiangchang"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_xiangchang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_xianggu",
+        "identifier": "yybld:yybld_guandongzhu_cup_xianggu",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_xianggu",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_xianggu.json",
+            "file_stem": "yybld_guandongzhu_cup_xianggu",
+            "file_key": "yybld_guandongzhu_cup_xianggu",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_xianggu.json",
+            "size_str": "65.2 KB",
+            "size_bytes": 66763,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_xianggu"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_xianggu",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_yudoufu",
+        "identifier": "yybld:yybld_guandongzhu_cup_yudoufu",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_yudoufu",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_yudoufu.json",
+            "file_stem": "yybld_guandongzhu_cup_yudoufu",
+            "file_key": "yybld_guandongzhu_cup_yudoufu",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_yudoufu.json",
+            "size_str": "40.4 KB",
+            "size_bytes": 41347,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_yudoufu"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_yudoufu",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_yuwan",
+        "identifier": "yybld:yybld_guandongzhu_cup_yuwan",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_yuwan",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_yuwan.json",
+            "file_stem": "yybld_guandongzhu_cup_yuwan",
+            "file_key": "yybld_guandongzhu_cup_yuwan",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_yuwan.json",
+            "size_str": "39.9 KB",
+            "size_bytes": 40857,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_yuwan"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_yuwan",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_cup_zhulun",
+        "identifier": "yybld:yybld_guandongzhu_cup_zhulun",
+        "chinese_name": "便利店资产-yybld_guandongzhu_cup_zhulun",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_cup_zhulun.json",
+            "file_stem": "yybld_guandongzhu_cup_zhulun",
+            "file_key": "yybld_guandongzhu_cup_zhulun",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_cup_zhulun.json",
+            "size_str": "39.9 KB",
+            "size_bytes": 40898,
+            "mtime": "2026-12-30 17:24:58",
+            "geometry_ids": [
+              "geometry.cup_zhulun"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_cup_zhulun",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
+        "id": "yybld_guandongzhu_guodiliao",
+        "identifier": "yybld:yybld_guandongzhu_guodiliao",
+        "chinese_name": "便利店资产-yybld_guandongzhu_guodiliao",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_guodiliao_hand.json",
+            "file_stem": "yybld_guandongzhu_guodiliao_hand",
+            "file_key": "yybld_guandongzhu_guodiliao_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_guodiliao_hand.json",
+            "size_str": "29.3 KB",
+            "size_bytes": 30041,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_guodiliao_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_guodiliao",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 0,
+        "icon": null
+      },
+      {
         "id": "yybld_shelf_hybrid",
         "identifier": "yybld:yybld_shelf_hybrid",
         "chinese_name": "便利店资产-yybld_shelf_hybrid",
@@ -19535,6 +20647,228 @@
         "icon": null
       },
       {
+        "id": "yybld_kaochangji_empty_down",
+        "identifier": "yybld:yybld_kaochangji_empty_down",
+        "chinese_name": "便利店资产-yybld_kaochangji_empty_down",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochangji_empty_down",
+            "identifier": "yybld:yybld_kaochangji_empty_down",
+            "path": "textures/items/yybld_kaochangji_empty_down",
+            "file_name": "yybld_kaochangji_empty_down.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochangji_empty_down.png",
+            "size_str": "253 B",
+            "size_bytes": 253,
+            "mtime": "2026-12-30 17:06:45",
+            "exists": true,
+            "thumb": "thumbs/yybld/f5186770afcf.png",
+            "source": "terrain",
+            "stem": "yybld_kaochangji_empty_down",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/f5186770afcf.png"
+      },
+      {
+        "id": "yybld_kaochangji_empty_east",
+        "identifier": "yybld:yybld_kaochangji_empty_east",
+        "chinese_name": "便利店资产-yybld_kaochangji_empty_east",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochangji_empty_east",
+            "identifier": "yybld:yybld_kaochangji_empty_east",
+            "path": "textures/items/yybld_kaochangji_empty_east",
+            "file_name": "yybld_kaochangji_empty_east.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochangji_empty_east.png",
+            "size_str": "383 B",
+            "size_bytes": 383,
+            "mtime": "2026-12-30 17:06:45",
+            "exists": true,
+            "thumb": "thumbs/yybld/3d13b4043618.png",
+            "source": "terrain",
+            "stem": "yybld_kaochangji_empty_east",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/3d13b4043618.png"
+      },
+      {
+        "id": "yybld_kaochangji_empty_north",
+        "identifier": "yybld:yybld_kaochangji_empty_north",
+        "chinese_name": "便利店资产-yybld_kaochangji_empty_north",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochangji_empty_north",
+            "identifier": "yybld:yybld_kaochangji_empty_north",
+            "path": "textures/items/yybld_kaochangji_empty_north",
+            "file_name": "yybld_kaochangji_empty_north.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochangji_empty_north.png",
+            "size_str": "347 B",
+            "size_bytes": 347,
+            "mtime": "2026-12-30 17:06:45",
+            "exists": true,
+            "thumb": "thumbs/yybld/09b6f743fa3d.png",
+            "source": "terrain",
+            "stem": "yybld_kaochangji_empty_north",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/09b6f743fa3d.png"
+      },
+      {
+        "id": "yybld_kaochangji_empty_south",
+        "identifier": "yybld:yybld_kaochangji_empty_south",
+        "chinese_name": "便利店资产-yybld_kaochangji_empty_south",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochangji_empty_south",
+            "identifier": "yybld:yybld_kaochangji_empty_south",
+            "path": "textures/items/yybld_kaochangji_empty_south",
+            "file_name": "yybld_kaochangji_empty_south.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochangji_empty_south.png",
+            "size_str": "387 B",
+            "size_bytes": 387,
+            "mtime": "2026-12-30 17:06:45",
+            "exists": true,
+            "thumb": "thumbs/yybld/471d5f7986df.png",
+            "source": "terrain",
+            "stem": "yybld_kaochangji_empty_south",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/471d5f7986df.png"
+      },
+      {
+        "id": "yybld_kaochangji_empty_up",
+        "identifier": "yybld:yybld_kaochangji_empty_up",
+        "chinese_name": "便利店资产-yybld_kaochangji_empty_up",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochangji_empty_up",
+            "identifier": "yybld:yybld_kaochangji_empty_up",
+            "path": "textures/items/yybld_kaochangji_empty_up",
+            "file_name": "yybld_kaochangji_empty_up.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochangji_empty_up.png",
+            "size_str": "448 B",
+            "size_bytes": 448,
+            "mtime": "2026-12-30 17:06:45",
+            "exists": true,
+            "thumb": "thumbs/yybld/d3bf772dd5dc.png",
+            "source": "terrain",
+            "stem": "yybld_kaochangji_empty_up",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/d3bf772dd5dc.png"
+      },
+      {
+        "id": "yybld_kaochangji_empty_west",
+        "identifier": "yybld:yybld_kaochangji_empty_west",
+        "chinese_name": "便利店资产-yybld_kaochangji_empty_west",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_kaochangji_empty_west",
+            "identifier": "yybld:yybld_kaochangji_empty_west",
+            "path": "textures/items/yybld_kaochangji_empty_west",
+            "file_name": "yybld_kaochangji_empty_west.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_kaochangji_empty_west.png",
+            "size_str": "380 B",
+            "size_bytes": 380,
+            "mtime": "2026-12-30 17:06:45",
+            "exists": true,
+            "thumb": "thumbs/yybld/3f68d09b554f.png",
+            "source": "terrain",
+            "stem": "yybld_kaochangji_empty_west",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": false,
+          "food": false
+        },
+        "category": "decor",
+        "category_name": "装饰与建筑",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 1,
+        "icon": "thumbs/yybld/3f68d09b554f.png"
+      },
+      {
         "id": "yybld_tab_logo",
         "identifier": "yybld:yybld_tab_logo",
         "chinese_name": "便利店资产-yybld_tab_logo",
@@ -19720,6 +21054,1216 @@
         "icon": null
       },
       {
+        "id": "yybld_guandongzhu_bailuobo",
+        "identifier": "yybld:yybld_guandongzhu_bailuobo",
+        "chinese_name": "便利店资产-yybld_guandongzhu_bailuobo",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_bailuobo.json",
+            "file_stem": "yybld_guandongzhu_bailuobo",
+            "file_key": "yybld_guandongzhu_bailuobo",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_bailuobo.json",
+            "size_str": "88.2 KB",
+            "size_bytes": 90288,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_bailuobo"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_bailuobo",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_bailuobo_hand.json",
+            "file_stem": "yybld_guandongzhu_bailuobo_hand",
+            "file_key": "yybld_guandongzhu_bailuobo_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_bailuobo_hand.json",
+            "size_str": "93.4 KB",
+            "size_bytes": 95665,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_bailuobo_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_bailuobo",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_bailuobo",
+            "identifier": "yybld:yybld_guandongzhu_bailuobo",
+            "path": "textures/items/yybld_guandongzhu_bailuobo",
+            "file_name": "yybld_guandongzhu_bailuobo.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_bailuobo.png",
+            "size_str": "3.1 KB",
+            "size_bytes": 3158,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/cc521ec39a51.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_bailuobo",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_bailuobo",
+            "identifier": "yybld:yybld_guandongzhu_bailuobo",
+            "path": "textures/entity/yybld_guandongzhu_bailuobo",
+            "file_name": "yybld_guandongzhu_bailuobo.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_bailuobo.png",
+            "size_str": "2.5 KB",
+            "size_bytes": 2603,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/c2ca8a0060aa.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_bailuobo",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/cc521ec39a51.png"
+      },
+      {
+        "id": "yybld_guandongzhu_fudai",
+        "identifier": "yybld:yybld_guandongzhu_fudai",
+        "chinese_name": "便利店资产-yybld_guandongzhu_fudai",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_fudai.json",
+            "file_stem": "yybld_guandongzhu_fudai",
+            "file_key": "yybld_guandongzhu_fudai",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_fudai.json",
+            "size_str": "133.1 KB",
+            "size_bytes": 136336,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_fudai"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_fudai",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_fudai_hand.json",
+            "file_stem": "yybld_guandongzhu_fudai_hand",
+            "file_key": "yybld_guandongzhu_fudai_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_fudai_hand.json",
+            "size_str": "138.3 KB",
+            "size_bytes": 141645,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_fudai_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_fudai",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_fudai",
+            "identifier": "yybld:yybld_guandongzhu_fudai",
+            "path": "textures/items/yybld_guandongzhu_fudai",
+            "file_name": "yybld_guandongzhu_fudai.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_fudai.png",
+            "size_str": "4.1 KB",
+            "size_bytes": 4196,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/2170926633f1.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_fudai",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_fudai",
+            "identifier": "yybld:yybld_guandongzhu_fudai",
+            "path": "textures/entity/yybld_guandongzhu_fudai",
+            "file_name": "yybld_guandongzhu_fudai.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_fudai.png",
+            "size_str": "3.2 KB",
+            "size_bytes": 3248,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/1aa960b4cb4e.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_fudai",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/2170926633f1.png"
+      },
+      {
+        "id": "yybld_guandongzhu_haidaijie",
+        "identifier": "yybld:yybld_guandongzhu_haidaijie",
+        "chinese_name": "便利店资产-yybld_guandongzhu_haidaijie",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_haidaijie.json",
+            "file_stem": "yybld_guandongzhu_haidaijie",
+            "file_key": "yybld_guandongzhu_haidaijie",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_haidaijie.json",
+            "size_str": "71.1 KB",
+            "size_bytes": 72827,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_haidaijie"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_haidaijie",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_haidaijie_hand.json",
+            "file_stem": "yybld_guandongzhu_haidaijie_hand",
+            "file_key": "yybld_guandongzhu_haidaijie_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_haidaijie_hand.json",
+            "size_str": "77.5 KB",
+            "size_bytes": 79402,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_haidaijie_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_haidaijie",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_haidaijie",
+            "identifier": "yybld:yybld_guandongzhu_haidaijie",
+            "path": "textures/items/yybld_guandongzhu_haidaijie",
+            "file_name": "yybld_guandongzhu_haidaijie.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_haidaijie.png",
+            "size_str": "2.8 KB",
+            "size_bytes": 2849,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/2c46cccbd31b.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_haidaijie",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_haidaijie",
+            "identifier": "yybld:yybld_guandongzhu_haidaijie",
+            "path": "textures/entity/yybld_guandongzhu_haidaijie",
+            "file_name": "yybld_guandongzhu_haidaijie.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_haidaijie.png",
+            "size_str": "2.0 KB",
+            "size_bytes": 2006,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/b26ee35f1f9a.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_haidaijie",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/2c46cccbd31b.png"
+      },
+      {
+        "id": "yybld_guandongzhu_mingmenjuan",
+        "identifier": "yybld:yybld_guandongzhu_mingmenjuan",
+        "chinese_name": "便利店资产-yybld_guandongzhu_mingmenjuan",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_mingmenjuan.json",
+            "file_stem": "yybld_guandongzhu_mingmenjuan",
+            "file_key": "yybld_guandongzhu_mingmenjuan",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_mingmenjuan.json",
+            "size_str": "100.3 KB",
+            "size_bytes": 102697,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_mingmenjuan"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_mingmenjuan",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_mingmenjuan_hand.json",
+            "file_stem": "yybld_guandongzhu_mingmenjuan_hand",
+            "file_key": "yybld_guandongzhu_mingmenjuan_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_mingmenjuan_hand.json",
+            "size_str": "105.4 KB",
+            "size_bytes": 107913,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_mingmenjuan_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_mingmenjuan",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_mingmenjuan",
+            "identifier": "yybld:yybld_guandongzhu_mingmenjuan",
+            "path": "textures/items/yybld_guandongzhu_mingmenjuan",
+            "file_name": "yybld_guandongzhu_mingmenjuan.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_mingmenjuan.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3087,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/84a01c7d6b7f.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_mingmenjuan",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_mingmenjuan",
+            "identifier": "yybld:yybld_guandongzhu_mingmenjuan",
+            "path": "textures/entity/yybld_guandongzhu_mingmenjuan",
+            "file_name": "yybld_guandongzhu_mingmenjuan.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_mingmenjuan.png",
+            "size_str": "2.2 KB",
+            "size_bytes": 2243,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/50df7d4f1fca.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_mingmenjuan",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/84a01c7d6b7f.png"
+      },
+      {
+        "id": "yybld_guandongzhu_moyujie",
+        "identifier": "yybld:yybld_guandongzhu_moyujie",
+        "chinese_name": "便利店资产-yybld_guandongzhu_moyujie",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_moyujie.json",
+            "file_stem": "yybld_guandongzhu_moyujie",
+            "file_key": "yybld_guandongzhu_moyujie",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_moyujie.json",
+            "size_str": "68.2 KB",
+            "size_bytes": 69807,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_moyujie"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_moyujie",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_moyujie_hand.json",
+            "file_stem": "yybld_guandongzhu_moyujie_hand",
+            "file_key": "yybld_guandongzhu_moyujie_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_moyujie_hand.json",
+            "size_str": "73.5 KB",
+            "size_bytes": 75237,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_moyujie_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_moyujie",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_moyujie",
+            "identifier": "yybld:yybld_guandongzhu_moyujie",
+            "path": "textures/items/yybld_guandongzhu_moyujie",
+            "file_name": "yybld_guandongzhu_moyujie.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_moyujie.png",
+            "size_str": "2.1 KB",
+            "size_bytes": 2167,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/e87a77085622.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_moyujie",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_moyujie",
+            "identifier": "yybld:yybld_guandongzhu_moyujie",
+            "path": "textures/entity/yybld_guandongzhu_moyujie",
+            "file_name": "yybld_guandongzhu_moyujie.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_moyujie.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3042,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/0b51cce8555a.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_moyujie",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/e87a77085622.png"
+      },
+      {
+        "id": "yybld_guandongzhu_niurouwan",
+        "identifier": "yybld:yybld_guandongzhu_niurouwan",
+        "chinese_name": "便利店资产-yybld_guandongzhu_niurouwan",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_niurouwan.json",
+            "file_stem": "yybld_guandongzhu_niurouwan",
+            "file_key": "yybld_guandongzhu_niurouwan",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_niurouwan.json",
+            "size_str": "40.9 KB",
+            "size_bytes": 41911,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_niurouwan"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_niurouwan",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_niurouwan_hand.json",
+            "file_stem": "yybld_guandongzhu_niurouwan_hand",
+            "file_key": "yybld_guandongzhu_niurouwan_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_niurouwan_hand.json",
+            "size_str": "46.8 KB",
+            "size_bytes": 47924,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_niurouwan_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_niurouwan",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_niurouwan",
+            "identifier": "yybld:yybld_guandongzhu_niurouwan",
+            "path": "textures/items/yybld_guandongzhu_niurouwan",
+            "file_name": "yybld_guandongzhu_niurouwan.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_niurouwan.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3075,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/003a77ce0d06.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_niurouwan",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_niurouwan",
+            "identifier": "yybld:yybld_guandongzhu_niurouwan",
+            "path": "textures/entity/yybld_guandongzhu_niurouwan",
+            "file_name": "yybld_guandongzhu_niurouwan.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_niurouwan.png",
+            "size_str": "1.5 KB",
+            "size_bytes": 1571,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/42128afab53f.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_niurouwan",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/003a77ce0d06.png"
+      },
+      {
+        "id": "yybld_guandongzhu_tianyumi",
+        "identifier": "yybld:yybld_guandongzhu_tianyumi",
+        "chinese_name": "便利店资产-yybld_guandongzhu_tianyumi",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_tianyumi.json",
+            "file_stem": "yybld_guandongzhu_tianyumi",
+            "file_key": "yybld_guandongzhu_tianyumi",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_tianyumi.json",
+            "size_str": "37.7 KB",
+            "size_bytes": 38640,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_tianyumi"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_tianyumi",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_tianyumi_hand.json",
+            "file_stem": "yybld_guandongzhu_tianyumi_hand",
+            "file_key": "yybld_guandongzhu_tianyumi_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_tianyumi_hand.json",
+            "size_str": "43.6 KB",
+            "size_bytes": 44613,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_tianyumi_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_tianyumi",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_tianyumi",
+            "identifier": "yybld:yybld_guandongzhu_tianyumi",
+            "path": "textures/items/yybld_guandongzhu_tianyumi",
+            "file_name": "yybld_guandongzhu_tianyumi.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_tianyumi.png",
+            "size_str": "3.2 KB",
+            "size_bytes": 3259,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/db72445208c6.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_tianyumi",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_tianyumi",
+            "identifier": "yybld:yybld_guandongzhu_tianyumi",
+            "path": "textures/entity/yybld_guandongzhu_tianyumi",
+            "file_name": "yybld_guandongzhu_tianyumi.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_tianyumi.png",
+            "size_str": "2.1 KB",
+            "size_bytes": 2145,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/e29ad5b495d8.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_tianyumi",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/db72445208c6.png"
+      },
+      {
+        "id": "yybld_guandongzhu_xiangchang",
+        "identifier": "yybld:yybld_guandongzhu_xiangchang",
+        "chinese_name": "便利店资产-yybld_guandongzhu_xiangchang",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_xiangchang.json",
+            "file_stem": "yybld_guandongzhu_xiangchang",
+            "file_key": "yybld_guandongzhu_xiangchang",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_xiangchang.json",
+            "size_str": "40.9 KB",
+            "size_bytes": 41885,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_xiangchang"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_xiangchang",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_xiangchang_hand.json",
+            "file_stem": "yybld_guandongzhu_xiangchang_hand",
+            "file_key": "yybld_guandongzhu_xiangchang_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_xiangchang_hand.json",
+            "size_str": "46.8 KB",
+            "size_bytes": 47957,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_xiangchang_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_xiangchang",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_xiangchang",
+            "identifier": "yybld:yybld_guandongzhu_xiangchang",
+            "path": "textures/items/yybld_guandongzhu_xiangchang",
+            "file_name": "yybld_guandongzhu_xiangchang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_xiangchang.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3050,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/97e12a54df6f.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_xiangchang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_xiangchang",
+            "identifier": "yybld:yybld_guandongzhu_xiangchang",
+            "path": "textures/entity/yybld_guandongzhu_xiangchang",
+            "file_name": "yybld_guandongzhu_xiangchang.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_xiangchang.png",
+            "size_str": "1.5 KB",
+            "size_bytes": 1514,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/4462376f23af.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_xiangchang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/97e12a54df6f.png"
+      },
+      {
+        "id": "yybld_guandongzhu_xianggu",
+        "identifier": "yybld:yybld_guandongzhu_xianggu",
+        "chinese_name": "便利店资产-yybld_guandongzhu_xianggu",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_xianggu.json",
+            "file_stem": "yybld_guandongzhu_xianggu",
+            "file_key": "yybld_guandongzhu_xianggu",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_xianggu.json",
+            "size_str": "71.1 KB",
+            "size_bytes": 72784,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_xianggu"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_xianggu",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_xianggu_hand.json",
+            "file_stem": "yybld_guandongzhu_xianggu_hand",
+            "file_key": "yybld_guandongzhu_xianggu_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_xianggu_hand.json",
+            "size_str": "77.7 KB",
+            "size_bytes": 79550,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_xianggu_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_xianggu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_xianggu",
+            "identifier": "yybld:yybld_guandongzhu_xianggu",
+            "path": "textures/items/yybld_guandongzhu_xianggu",
+            "file_name": "yybld_guandongzhu_xianggu.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_xianggu.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3092,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/e76507c6a2a8.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_xianggu",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_xianggu",
+            "identifier": "yybld:yybld_guandongzhu_xianggu",
+            "path": "textures/entity/yybld_guandongzhu_xianggu",
+            "file_name": "yybld_guandongzhu_xianggu.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_xianggu.png",
+            "size_str": "1.8 KB",
+            "size_bytes": 1820,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/f336e316b632.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_xianggu",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/e76507c6a2a8.png"
+      },
+      {
+        "id": "yybld_guandongzhu_yudoufu",
+        "identifier": "yybld:yybld_guandongzhu_yudoufu",
+        "chinese_name": "便利店资产-yybld_guandongzhu_yudoufu",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_yudoufu.json",
+            "file_stem": "yybld_guandongzhu_yudoufu",
+            "file_key": "yybld_guandongzhu_yudoufu",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_yudoufu.json",
+            "size_str": "41.0 KB",
+            "size_bytes": 41968,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_yudoufu"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_yudoufu",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_yudoufu_hand.json",
+            "file_stem": "yybld_guandongzhu_yudoufu_hand",
+            "file_key": "yybld_guandongzhu_yudoufu_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_yudoufu_hand.json",
+            "size_str": "46.9 KB",
+            "size_bytes": 47986,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_yudoufu_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_yudoufu",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_yudoufu",
+            "identifier": "yybld:yybld_guandongzhu_yudoufu",
+            "path": "textures/items/yybld_guandongzhu_yudoufu",
+            "file_name": "yybld_guandongzhu_yudoufu.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_yudoufu.png",
+            "size_str": "3.5 KB",
+            "size_bytes": 3592,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/b4160e985924.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_yudoufu",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_yudoufu",
+            "identifier": "yybld:yybld_guandongzhu_yudoufu",
+            "path": "textures/entity/yybld_guandongzhu_yudoufu",
+            "file_name": "yybld_guandongzhu_yudoufu.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_yudoufu.png",
+            "size_str": "1.8 KB",
+            "size_bytes": 1868,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/fcbedd6b277f.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_yudoufu",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/b4160e985924.png"
+      },
+      {
+        "id": "yybld_guandongzhu_yuwan",
+        "identifier": "yybld:yybld_guandongzhu_yuwan",
+        "chinese_name": "便利店资产-yybld_guandongzhu_yuwan",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_yuwan.json",
+            "file_stem": "yybld_guandongzhu_yuwan",
+            "file_key": "yybld_guandongzhu_yuwan",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_yuwan.json",
+            "size_str": "40.9 KB",
+            "size_bytes": 41875,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_yuwan"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_yuwan",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_yuwan_hand.json",
+            "file_stem": "yybld_guandongzhu_yuwan_hand",
+            "file_key": "yybld_guandongzhu_yuwan_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_yuwan_hand.json",
+            "size_str": "46.6 KB",
+            "size_bytes": 47755,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_yuwan_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_yuwan",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_yuwan",
+            "identifier": "yybld:yybld_guandongzhu_yuwan",
+            "path": "textures/items/yybld_guandongzhu_yuwan",
+            "file_name": "yybld_guandongzhu_yuwan.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_yuwan.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3028,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/f3251785f9f8.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_yuwan",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_yuwan",
+            "identifier": "yybld:yybld_guandongzhu_yuwan",
+            "path": "textures/entity/yybld_guandongzhu_yuwan",
+            "file_name": "yybld_guandongzhu_yuwan.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_yuwan.png",
+            "size_str": "1.5 KB",
+            "size_bytes": 1575,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/40c846bc17e7.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_yuwan",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/f3251785f9f8.png"
+      },
+      {
+        "id": "yybld_guandongzhu_zhulun",
+        "identifier": "yybld:yybld_guandongzhu_zhulun",
+        "chinese_name": "便利店资产-yybld_guandongzhu_zhulun",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_zhulun.json",
+            "file_stem": "yybld_guandongzhu_zhulun",
+            "file_key": "yybld_guandongzhu_zhulun",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_zhulun.json",
+            "size_str": "40.9 KB",
+            "size_bytes": 41857,
+            "mtime": "2026-12-30 19:09:27",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_zhulun"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_zhulun",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_zhulun_hand.json",
+            "file_stem": "yybld_guandongzhu_zhulun_hand",
+            "file_key": "yybld_guandongzhu_zhulun_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_zhulun_hand.json",
+            "size_str": "46.8 KB",
+            "size_bytes": 47933,
+            "mtime": "2026-12-29 02:28:58",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_zhulun_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_zhulun",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_zhulun",
+            "identifier": "yybld:yybld_guandongzhu_zhulun",
+            "path": "textures/items/yybld_guandongzhu_zhulun",
+            "file_name": "yybld_guandongzhu_zhulun.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_zhulun.png",
+            "size_str": "3.0 KB",
+            "size_bytes": 3026,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/8c963d6e1200.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_zhulun",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_zhulun",
+            "identifier": "yybld:yybld_guandongzhu_zhulun",
+            "path": "textures/entity/yybld_guandongzhu_zhulun",
+            "file_name": "yybld_guandongzhu_zhulun.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_zhulun.png",
+            "size_str": "1.5 KB",
+            "size_bytes": 1533,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/6dfe04ac2c9d.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_zhulun",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/8c963d6e1200.png"
+      },
+      {
+        "id": "yybld_guandongzhu_kongzhibei",
+        "identifier": "yybld:yybld_guandongzhu_kongzhibei",
+        "chinese_name": "关东煮纸杯",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_kongzhibei.json",
+            "file_stem": "yybld_guandongzhu_kongzhibei",
+            "file_key": "yybld_guandongzhu_kongzhibei",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_kongzhibei.json",
+            "size_str": "35.1 KB",
+            "size_bytes": 35918,
+            "mtime": "2026-12-29 16:35:44",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_kongzhibei"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "tag": "normal",
+            "group": "block"
+          },
+          {
+            "file_name": "yybld_guandongzhu_kongzhibei_hand.json",
+            "file_stem": "yybld_guandongzhu_kongzhibei_hand",
+            "file_key": "yybld_guandongzhu_kongzhibei_hand",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_kongzhibei_hand.json",
+            "size_str": "96.3 KB",
+            "size_bytes": 98629,
+            "mtime": "2026-12-29 17:06:19",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_kongzhibei_hand"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "tag": "hand",
+            "group": "hand"
+          }
+        ],
+        "animations": [
+          {
+            "file_name": "yybld_guandongzhu_kongzhibei.animation.json",
+            "file_stem": "yybld_guandongzhu_kongzhibei",
+            "rel_path": "\\resource_pack\\animations\\yybld_guandongzhu_kongzhibei.animation.json",
+            "size_str": "3.0 KB",
+            "size_bytes": 3065,
+            "mtime": "2026-12-29 16:35:44",
+            "animation_ids": [
+              "animation.yybld_guandongzhu_kongzhibei.state_gali",
+              "animation.yybld_guandongzhu_kongzhibei.state_yuanwei",
+              "animation.yybld_guandongzhu_kongzhibei.state_latang",
+              "animation.yybld_guandongzhu_kongzhibei.state_kong",
+              "animation.yybld_guandongzhu_kongzhibei.shangsheng",
+              "animation.yybld_guandongzhu_kongzhibei.xiajiang"
+            ],
+            "prefix": "animation.yybld_guandongzhu_kongzhibei",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_kongzhibei",
+            "identifier": "yybld:yybld_guandongzhu_kongzhibei",
+            "path": "textures/items/yybld_guandongzhu_kongzhibei",
+            "file_name": "yybld_guandongzhu_kongzhibei.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_kongzhibei.png",
+            "size_str": "5.8 KB",
+            "size_bytes": 5912,
+            "mtime": "2026-12-29 16:35:44",
+            "exists": true,
+            "thumb": "thumbs/yybld/47b8cb09cb1c.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_kongzhibei",
+            "identifier": "yybld:yybld_guandongzhu_kongzhibei",
+            "path": "textures/entity/yybld_guandongzhu_kongzhibei",
+            "file_name": "yybld_guandongzhu_kongzhibei.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_kongzhibei.png",
+            "size_str": "1.2 KB",
+            "size_bytes": 1226,
+            "mtime": "2026-12-29 16:35:44",
+            "exists": true,
+            "thumb": "thumbs/yybld/c8a625a1aca1.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_kongzhibei_hand",
+            "identifier": "yybld:yybld_guandongzhu_kongzhibei_hand",
+            "path": "textures/entity/yybld_guandongzhu_kongzhibei_hand",
+            "file_name": "yybld_guandongzhu_kongzhibei_hand.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_kongzhibei_hand.png",
+            "size_str": "1.7 KB",
+            "size_bytes": 1693,
+            "mtime": "2026-12-29 16:35:44",
+            "exists": true,
+            "thumb": "thumbs/yybld/e1d142afa40a.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "group": "hand"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 2,
+        "anim_count": 1,
+        "texture_count": 3,
+        "icon": "thumbs/yybld/47b8cb09cb1c.png"
+      },
+      {
+        "id": "yybld_guandongzhu_tangbei",
+        "identifier": "yybld:yybld_guandongzhu_tangbei",
+        "chinese_name": "关东煮汤杯",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_kongzhibei.json",
+            "file_stem": "yybld_guandongzhu_kongzhibei",
+            "file_key": "yybld_guandongzhu_kongzhibei",
+            "rel_path": "\\resource_pack\\models\\entity\\yybld_guandongzhu_kongzhibei.json",
+            "size_str": "35.1 KB",
+            "size_bytes": 35918,
+            "mtime": "2026-12-29 16:35:44",
+            "geometry_ids": [
+              "geometry.yybld_guandongzhu_kongzhibei"
+            ],
+            "kind": "entity",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_kongzhibei",
+            "identifier": "yybld:yybld_guandongzhu_kongzhibei",
+            "path": "textures/items/yybld_guandongzhu_kongzhibei",
+            "file_name": "yybld_guandongzhu_kongzhibei.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_kongzhibei.png",
+            "size_str": "5.8 KB",
+            "size_bytes": 5912,
+            "mtime": "2026-12-29 16:35:44",
+            "exists": true,
+            "thumb": "thumbs/yybld/47b8cb09cb1c.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_kongzhibei",
+            "identifier": "yybld:yybld_guandongzhu_kongzhibei",
+            "path": "textures/entity/yybld_guandongzhu_kongzhibei",
+            "file_name": "yybld_guandongzhu_kongzhibei.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_kongzhibei.png",
+            "size_str": "1.2 KB",
+            "size_bytes": 1226,
+            "mtime": "2026-12-29 16:35:44",
+            "exists": true,
+            "thumb": "thumbs/yybld/c8a625a1aca1.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_kongzhibei",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": true,
+          "block_entity": true,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": null
+      },
+      {
         "id": "yybld_hat_shengdan",
         "identifier": "yybld:yybld_hat_shengdan",
         "chinese_name": "圣诞帽",
@@ -19856,6 +22400,990 @@
         "anim_count": 0,
         "texture_count": 3,
         "icon": "thumbs/yybld/8ab945ffd4b2.png"
+      },
+      {
+        "id": "yybld_guandongzhu_haidaijiebaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_haidaijiebaozhuang",
+        "chinese_name": "海带结串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_haidaijiebaozhuang.json",
+            "file_stem": "yybld_guandongzhu_haidaijiebaozhuang",
+            "file_key": "yybld_guandongzhu_haidaijiebaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_haidaijiebaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15867,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_haidaijiebaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_haidaijiebaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_haidaijiebaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_haidaijiebaozhuang",
+            "path": "textures/items/yybld_guandongzhu_haidaijiebaozhuang",
+            "file_name": "yybld_guandongzhu_haidaijiebaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_haidaijiebaozhuang.png",
+            "size_str": "6.0 KB",
+            "size_bytes": 6100,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/3f9e063ff119.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_haidaijiebaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_haidaijiebaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_haidaijiebaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_haidaijiebaozhuang",
+            "file_name": "yybld_guandongzhu_haidaijiebaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_haidaijiebaozhuang.png",
+            "size_str": "549 B",
+            "size_bytes": 549,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/27548dbe3ebd.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_haidaijiebaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/3f9e063ff119.png"
+      },
+      {
+        "id": "yybld_guandongzhu_niurouwanbaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_niurouwanbaozhuang",
+        "chinese_name": "牛肉丸串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_niurouwanbaozhuang.json",
+            "file_stem": "yybld_guandongzhu_niurouwanbaozhuang",
+            "file_key": "yybld_guandongzhu_niurouwanbaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_niurouwanbaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15867,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_niurouwanbaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_niurouwanbaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_niurouwanbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_niurouwanbaozhuang",
+            "path": "textures/items/yybld_guandongzhu_niurouwanbaozhuang",
+            "file_name": "yybld_guandongzhu_niurouwanbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_niurouwanbaozhuang.png",
+            "size_str": "5.6 KB",
+            "size_bytes": 5777,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/9669325ea945.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_niurouwanbaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_niurouwanbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_niurouwanbaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_niurouwanbaozhuang",
+            "file_name": "yybld_guandongzhu_niurouwanbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_niurouwanbaozhuang.png",
+            "size_str": "524 B",
+            "size_bytes": 524,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/4f14124256cd.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_niurouwanbaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/9669325ea945.png"
+      },
+      {
+        "id": "yybld_guandongzhu_tianyumibaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_tianyumibaozhuang",
+        "chinese_name": "甜玉米串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_tianyumibaozhuang.json",
+            "file_stem": "yybld_guandongzhu_tianyumibaozhuang",
+            "file_key": "yybld_guandongzhu_tianyumibaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_tianyumibaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15865,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_tianyumibaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_tianyumibaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_tianyumibaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_tianyumibaozhuang",
+            "path": "textures/items/yybld_guandongzhu_tianyumibaozhuang",
+            "file_name": "yybld_guandongzhu_tianyumibaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_tianyumibaozhuang.png",
+            "size_str": "5.7 KB",
+            "size_bytes": 5841,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/5ee1ebc749cd.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_tianyumibaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_tianyumibaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_tianyumibaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_tianyumibaozhuang",
+            "file_name": "yybld_guandongzhu_tianyumibaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_tianyumibaozhuang.png",
+            "size_str": "559 B",
+            "size_bytes": 559,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/c0fefb64d033.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_tianyumibaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/5ee1ebc749cd.png"
+      },
+      {
+        "id": "yybld_guandongzhu_bailuobobaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_bailuobobaozhuang",
+        "chinese_name": "白萝卜串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_bailuobobaozhuang.json",
+            "file_stem": "yybld_guandongzhu_bailuobobaozhuang",
+            "file_key": "yybld_guandongzhu_bailuobobaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_bailuobobaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15865,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_bailuobobaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_bailuobobaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_bailuobobaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_bailuobobaozhuang",
+            "path": "textures/items/yybld_guandongzhu_bailuobobaozhuang",
+            "file_name": "yybld_guandongzhu_bailuobobaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_bailuobobaozhuang.png",
+            "size_str": "5.6 KB",
+            "size_bytes": 5747,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/06b4b5b9c54b.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_bailuobobaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_bailuobobaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_bailuobobaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_bailuobobaozhuang",
+            "file_name": "yybld_guandongzhu_bailuobobaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_bailuobobaozhuang.png",
+            "size_str": "503 B",
+            "size_bytes": 503,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/ee87f1414c20.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_bailuobobaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/06b4b5b9c54b.png"
+      },
+      {
+        "id": "yybld_guandongzhu_fudaibaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_fudaibaozhuang",
+        "chinese_name": "福袋串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_fudaibaozhuang.json",
+            "file_stem": "yybld_guandongzhu_fudaibaozhuang",
+            "file_key": "yybld_guandongzhu_fudaibaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_fudaibaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15859,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_fudaibaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_fudaibaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_fudaibaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_fudaibaozhuang",
+            "path": "textures/items/yybld_guandongzhu_fudaibaozhuang",
+            "file_name": "yybld_guandongzhu_fudaibaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_fudaibaozhuang.png",
+            "size_str": "5.5 KB",
+            "size_bytes": 5668,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/523e44249800.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_fudaibaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_fudaibaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_fudaibaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_fudaibaozhuang",
+            "file_name": "yybld_guandongzhu_fudaibaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_fudaibaozhuang.png",
+            "size_str": "538 B",
+            "size_bytes": 538,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/5856c8ef9d3f.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_fudaibaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/523e44249800.png"
+      },
+      {
+        "id": "yybld_guandongzhu_zhulunbaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_zhulunbaozhuang",
+        "chinese_name": "竹轮串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_zhulunbaozhuang.json",
+            "file_stem": "yybld_guandongzhu_zhulunbaozhuang",
+            "file_key": "yybld_guandongzhu_zhulunbaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_zhulunbaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15861,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_zhulunbaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_zhulunbaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_zhulunbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_zhulunbaozhuang",
+            "path": "textures/items/yybld_guandongzhu_zhulunbaozhuang",
+            "file_name": "yybld_guandongzhu_zhulunbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_zhulunbaozhuang.png",
+            "size_str": "5.4 KB",
+            "size_bytes": 5488,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/46fc5aa5903a.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_zhulunbaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_zhulunbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_zhulunbaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_zhulunbaozhuang",
+            "file_name": "yybld_guandongzhu_zhulunbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_zhulunbaozhuang.png",
+            "size_str": "499 B",
+            "size_bytes": 499,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/8e4b85b6e4f1.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_zhulunbaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/46fc5aa5903a.png"
+      },
+      {
+        "id": "yybld_guandongzhu_xiangchangbaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_xiangchangbaozhuang",
+        "chinese_name": "香肠串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_xiangchangbaozhuang.json",
+            "file_stem": "yybld_guandongzhu_xiangchangbaozhuang",
+            "file_key": "yybld_guandongzhu_xiangchangbaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_xiangchangbaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15869,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_xiangchangbaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_xiangchangbaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_xiangchangbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_xiangchangbaozhuang",
+            "path": "textures/items/yybld_guandongzhu_xiangchangbaozhuang",
+            "file_name": "yybld_guandongzhu_xiangchangbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_xiangchangbaozhuang.png",
+            "size_str": "5.1 KB",
+            "size_bytes": 5195,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/523fadc6bab6.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_xiangchangbaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_xiangchangbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_xiangchangbaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_xiangchangbaozhuang",
+            "file_name": "yybld_guandongzhu_xiangchangbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_xiangchangbaozhuang.png",
+            "size_str": "503 B",
+            "size_bytes": 503,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/bba791eaa413.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_xiangchangbaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/523fadc6bab6.png"
+      },
+      {
+        "id": "yybld_guandongzhu_xianggubaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_xianggubaozhuang",
+        "chinese_name": "香菇串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_xianggubaozhuang.json",
+            "file_stem": "yybld_guandongzhu_xianggubaozhuang",
+            "file_key": "yybld_guandongzhu_xianggubaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_xianggubaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15863,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_xianggubaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_xianggubaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_xianggubaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_xianggubaozhuang",
+            "path": "textures/items/yybld_guandongzhu_xianggubaozhuang",
+            "file_name": "yybld_guandongzhu_xianggubaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_xianggubaozhuang.png",
+            "size_str": "5.5 KB",
+            "size_bytes": 5632,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/29c3c2af7595.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_xianggubaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_xianggubaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_xianggubaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_xianggubaozhuang",
+            "file_name": "yybld_guandongzhu_xianggubaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_xianggubaozhuang.png",
+            "size_str": "508 B",
+            "size_bytes": 508,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/7255760826ec.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_xianggubaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/29c3c2af7595.png"
+      },
+      {
+        "id": "yybld_guandongzhu_moyujiebaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_moyujiebaozhuang",
+        "chinese_name": "魔芋结串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_moyujiebaozhuang.json",
+            "file_stem": "yybld_guandongzhu_moyujiebaozhuang",
+            "file_key": "yybld_guandongzhu_moyujiebaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_moyujiebaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15863,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_moyujiebaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_moyujiebaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_moyujiebaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_moyujiebaozhuang",
+            "path": "textures/items/yybld_guandongzhu_moyujiebaozhuang",
+            "file_name": "yybld_guandongzhu_moyujiebaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_moyujiebaozhuang.png",
+            "size_str": "5.8 KB",
+            "size_bytes": 5930,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/cd1699d4acfa.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_moyujiebaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_moyujiebaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_moyujiebaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_moyujiebaozhuang",
+            "file_name": "yybld_guandongzhu_moyujiebaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_moyujiebaozhuang.png",
+            "size_str": "568 B",
+            "size_bytes": 568,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/cf9df3c2a082.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_moyujiebaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/cd1699d4acfa.png"
+      },
+      {
+        "id": "yybld_guandongzhu_yuwanbaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_yuwanbaozhuang",
+        "chinese_name": "鱼丸串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_yuwanbaozhuang.json",
+            "file_stem": "yybld_guandongzhu_yuwanbaozhuang",
+            "file_key": "yybld_guandongzhu_yuwanbaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_yuwanbaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15859,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_yuwanbaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_yuwanbaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_yuwanbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_yuwanbaozhuang",
+            "path": "textures/items/yybld_guandongzhu_yuwanbaozhuang",
+            "file_name": "yybld_guandongzhu_yuwanbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_yuwanbaozhuang.png",
+            "size_str": "5.4 KB",
+            "size_bytes": 5537,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/21118b6265ed.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_yuwanbaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_yuwanbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_yuwanbaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_yuwanbaozhuang",
+            "file_name": "yybld_guandongzhu_yuwanbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_yuwanbaozhuang.png",
+            "size_str": "490 B",
+            "size_bytes": 490,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/fb54367ffce2.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_yuwanbaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/21118b6265ed.png"
+      },
+      {
+        "id": "yybld_guandongzhu_yudoufubaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_yudoufubaozhuang",
+        "chinese_name": "鱼豆腐串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_yudoufubaozhuang.json",
+            "file_stem": "yybld_guandongzhu_yudoufubaozhuang",
+            "file_key": "yybld_guandongzhu_yudoufubaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_yudoufubaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15863,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_yudoufubaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_yudoufubaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_yudoufubaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_yudoufubaozhuang",
+            "path": "textures/items/yybld_guandongzhu_yudoufubaozhuang",
+            "file_name": "yybld_guandongzhu_yudoufubaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_yudoufubaozhuang.png",
+            "size_str": "5.7 KB",
+            "size_bytes": 5808,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/eb579717f6ef.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_yudoufubaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_yudoufubaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_yudoufubaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_yudoufubaozhuang",
+            "file_name": "yybld_guandongzhu_yudoufubaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_yudoufubaozhuang.png",
+            "size_str": "530 B",
+            "size_bytes": 530,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/82dd6a59c2ca.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_yudoufubaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/eb579717f6ef.png"
+      },
+      {
+        "id": "yybld_guandongzhu_mingmenjuanbaozhuang",
+        "identifier": "yybld:yybld_guandongzhu_mingmenjuanbaozhuang",
+        "chinese_name": "鸣门卷串袋装",
+        "models": [
+          {
+            "file_name": "yybld_guandongzhu_mingmenjuanbaozhuang.json",
+            "file_stem": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "file_key": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "rel_path": "\\resource_pack\\models\\netease_block\\yybld_guandongzhu_mingmenjuanbaozhuang.json",
+            "size_str": "15.5 KB",
+            "size_bytes": 15871,
+            "mtime": "2026-12-29 02:28:57",
+            "geometry_ids": [
+              "netease:block_geometry(yybld_guandongzhu_mingmenjuanbaozhuang)"
+            ],
+            "kind": "netease_block",
+            "stem": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "tag": "normal",
+            "group": "block"
+          }
+        ],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_mingmenjuanbaozhuang",
+            "path": "textures/items/yybld_guandongzhu_mingmenjuanbaozhuang",
+            "file_name": "yybld_guandongzhu_mingmenjuanbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_mingmenjuanbaozhuang.png",
+            "size_str": "5.9 KB",
+            "size_bytes": 6031,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/a86a25c61c4d.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "identifier": "yybld:yybld_guandongzhu_mingmenjuanbaozhuang",
+            "path": "textures/blocks/yybld_guandongzhu_mingmenjuanbaozhuang",
+            "file_name": "yybld_guandongzhu_mingmenjuanbaozhuang.png",
+            "rel_path": "\\resource_pack\\textures\\blocks\\yybld_guandongzhu_mingmenjuanbaozhuang.png",
+            "size_str": "522 B",
+            "size_bytes": 522,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/a5829876d533.png",
+            "source": "terrain",
+            "stem": "yybld_guandongzhu_mingmenjuanbaozhuang",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": true,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 1,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/a86a25c61c4d.png"
+      },
+      {
+        "id": "yybld_guandongzhu_galiguodiliao",
+        "identifier": "yybld:yybld_guandongzhu_galiguodiliao",
+        "chinese_name": "便利店资产-yybld_guandongzhu_galiguodiliao",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_galiguodiliao",
+            "identifier": "yybld:yybld_guandongzhu_galiguodiliao",
+            "path": "textures/items/yybld_guandongzhu_galiguodiliao",
+            "file_name": "yybld_guandongzhu_galiguodiliao.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_galiguodiliao.png",
+            "size_str": "6.6 KB",
+            "size_bytes": 6711,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/837a481784ad.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_galiguodiliao",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_galiguodiliao",
+            "identifier": "yybld:yybld_guandongzhu_galiguodiliao",
+            "path": "textures/entity/yybld_guandongzhu_galiguodiliao",
+            "file_name": "yybld_guandongzhu_galiguodiliao.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_galiguodiliao.png",
+            "size_str": "697 B",
+            "size_bytes": 697,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/72d7a51c54b6.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_galiguodiliao",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/837a481784ad.png"
+      },
+      {
+        "id": "yybld_guandongzhu_laweiguodiliao",
+        "identifier": "yybld:yybld_guandongzhu_laweiguodiliao",
+        "chinese_name": "便利店资产-yybld_guandongzhu_laweiguodiliao",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_laweiguodiliao",
+            "identifier": "yybld:yybld_guandongzhu_laweiguodiliao",
+            "path": "textures/items/yybld_guandongzhu_laweiguodiliao",
+            "file_name": "yybld_guandongzhu_laweiguodiliao.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_laweiguodiliao.png",
+            "size_str": "6.5 KB",
+            "size_bytes": 6639,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/a75a6cc92be4.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_laweiguodiliao",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_laweiguodiliao",
+            "identifier": "yybld:yybld_guandongzhu_laweiguodiliao",
+            "path": "textures/entity/yybld_guandongzhu_laweiguodiliao",
+            "file_name": "yybld_guandongzhu_laweiguodiliao.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_laweiguodiliao.png",
+            "size_str": "697 B",
+            "size_bytes": 697,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/e279d5d9d6a1.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_laweiguodiliao",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/a75a6cc92be4.png"
+      },
+      {
+        "id": "yybld_guandongzhu_yuanweiguodiliao",
+        "identifier": "yybld:yybld_guandongzhu_yuanweiguodiliao",
+        "chinese_name": "便利店资产-yybld_guandongzhu_yuanweiguodiliao",
+        "models": [],
+        "animations": [],
+        "textures": [
+          {
+            "key": "yybld_guandongzhu_yuanweiguodiliao",
+            "identifier": "yybld:yybld_guandongzhu_yuanweiguodiliao",
+            "path": "textures/items/yybld_guandongzhu_yuanweiguodiliao",
+            "file_name": "yybld_guandongzhu_yuanweiguodiliao.png",
+            "rel_path": "\\resource_pack\\textures\\items\\yybld_guandongzhu_yuanweiguodiliao.png",
+            "size_str": "6.5 KB",
+            "size_bytes": 6668,
+            "mtime": "2026-12-29 02:28:57",
+            "exists": true,
+            "thumb": "thumbs/yybld/d9f0f509c8da.png",
+            "source": "item",
+            "stem": "yybld_guandongzhu_yuanweiguodiliao",
+            "group": "block"
+          },
+          {
+            "key": "yybld_guandongzhu_yuanweiguodiliao",
+            "identifier": "yybld:yybld_guandongzhu_yuanweiguodiliao",
+            "path": "textures/entity/yybld_guandongzhu_yuanweiguodiliao",
+            "file_name": "yybld_guandongzhu_yuanweiguodiliao.png",
+            "rel_path": "\\resource_pack\\textures\\entity\\yybld_guandongzhu_yuanweiguodiliao.png",
+            "size_str": "694 B",
+            "size_bytes": 694,
+            "mtime": "2026-12-29 02:28:58",
+            "exists": true,
+            "thumb": "thumbs/yybld/94e6282a6b27.png",
+            "source": "entity-file",
+            "stem": "yybld_guandongzhu_yuanweiguodiliao",
+            "group": "block"
+          }
+        ],
+        "definitions": {
+          "client_entity": false,
+          "block_entity": false,
+          "block": false,
+          "item": true,
+          "food": false
+        },
+        "category": "prop",
+        "category_name": "物品道具",
+        "model_count": 0,
+        "anim_count": 0,
+        "texture_count": 2,
+        "icon": "thumbs/yybld/d9f0f509c8da.png"
       },
       {
         "id": "yybld_tiezhi_bianfu",
